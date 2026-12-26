@@ -1,0 +1,35 @@
+.f1-favorite-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  align-self: flex-start;
+  margin-top: -2px;
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: 0.5rem;
+  border: 1px solid theme('colors.slate.700', #334155);
+  background: transparent;
+  color: theme('colors.slate.400', #94a3b8);
+  cursor: pointer;
+  transition:
+    color 0.2s ease,
+    border-color 0.2s ease,
+    background 0.2s ease,
+    transform 0.1s ease;
+
+  &:hover {
+    color: theme('colors.amber.400', #fbbf24);
+    border-color: theme('colors.amber.500', #f59e0b);
+  }
+
+  &:active {
+    transform: scale(0.92);
+  }
+
+  &.is-active {
+    color: theme('colors.amber.400', #fbbf24);
+    border-color: theme('colors.amber.500', #f59e0b);
+    background: rgba(251, 191, 36, 0.08);
+  }
+}

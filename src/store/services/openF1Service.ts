@@ -1,12 +1,4 @@
-import {
-  createApi,
-  fetchBaseQuery,
-  retry,
-  type BaseQueryFn,
-  type FetchArgs,
-  type FetchBaseQueryError,
-} from '@reduxjs/toolkit/query/react';
-import type { LeaderboardEntry } from '../../types/leaderboard.types';
+import { createApi } from '@reduxjs/toolkit/query/react';
 import type {
   OpenF1Driver,
   OpenF1Interval,
@@ -22,34 +14,10 @@ import type {
   OpenF1Weather,
 } from '../../types/openf1.types';
 import { validateLeaderboardResponse } from '../../utils/leaderboard/validateLiveTiming';
+import type { LeaderboardEntry } from '../../types/leaderboard.types';
+import { makeResilientBaseQuery } from '@/services/api/resilientBaseQuery';
 
 const OPENF1_BASE_URL = import.meta.env.VITE_OPENF1_BASE_URL || 'https://api.openf1.org/v1';
-
-const rawBaseQuery = fetchBaseQuery({
-  baseUrl: OPENF1_BASE_URL,
-  timeout: 10000,
-});
-
-/**
- * OpenF1 is public and can rate-limit aggressively. Retrying 429 responses only
- * makes the situation worse, so fail fast on 429 and let the UI show a graceful
- * stale/partial data state.
- */
-const baseQueryWithRateLimitGuard: BaseQueryFn<
-  string | FetchArgs,
-  unknown,
-  FetchBaseQueryError
-> = async (args, api, extraOptions) => {
-  const result = await rawBaseQuery(args, api, extraOptions);
-
-  if (result.error?.status === 429) {
-    retry.fail(result.error, result.meta);
-  }
-
-  return result;
-};
-
-const baseQuery = retry(baseQueryWithRateLimitGuard, { maxRetries: 2 });
 
 const hasParams = (params?: OpenF1QueryParams) =>
   !!params && Object.values(params).some((value) => value !== undefined && value !== '');
@@ -98,7 +66,18 @@ export interface OpenF1DriverScopedQuery extends OpenF1SessionScopedQuery {
 
 export const openF1Service = createApi({
   reducerPath: 'openF1Service',
-  baseQuery,
+  // OpenF1 is public and rate-limits aggressively. The resilient base query
+  // adds a client-side token bucket + circuit breaker and fails fast on 429 so
+  // the UI can show a graceful stale/partial state instead of hammering the API.
+  baseQuery: makeResilientBaseQuery({
+    baseUrl: OPENF1_BASE_URL,
+    host: 'openf1',
+    timeout: 10_000,
+    cacheTtlMs: 2 * 60 * 1000,
+    rateLimit: { capacity: 8, refillMs: 1000 },
+    breaker: { threshold: 5, resetMs: 30_000 },
+    failFastOn429: true,
+  }),
   keepUnusedDataFor: 120,
   endpoints: (builder) => ({
     getMeetings: builder.query<OpenF1Meeting[], OpenF1QueryParams | void>({

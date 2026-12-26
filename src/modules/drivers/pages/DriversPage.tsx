@@ -11,7 +11,10 @@ import {
 import type { Driver } from '@/services/api/types/normalized.types';
 import { DriverCard } from '../components/DriverCard';
 import { Skeleton } from '@/components/atoms/skeleton';
+import { EmptyState } from '@/components/atoms/EmptyState';
 import { Button } from '@/components/atoms/button';
+import { useDebounce } from '@/hooks/useDebounce';
+import { Users } from 'lucide-react';
 import { Search, Filter, ArrowUpDown, X } from 'lucide-react';
 import './drivers.scss';
 import { CURRENT_SEASON_TOKEN } from '../../../utils/season';
@@ -21,10 +24,24 @@ export const DriversPage: React.FC = () => {
   const { searchQuery, selectedNationality, currentPage, itemsPerPage, sortBy, sortOrder } =
     useAppSelector((state) => state.drivers);
 
-  const { data: drivers = [], isLoading, isError } = useGetDriversQuery(CURRENT_SEASON_TOKEN);
+  // The public API paginates at 30 rows by default; request the full season so
+  // client-side search/filter/pagination operates on complete data. limit=1000
+  // is the API ceiling for a single page. (Checklist #5)
+  const {
+    data: drivers = [],
+    isLoading,
+    isError,
+  } = useGetDriversQuery({
+    year: CURRENT_SEASON_TOKEN,
+    limit: 1000,
+  });
+
+  // Debounce the value that drives filtering so we don't recompute the list on
+  // every keystroke. (Checklist #2)
+  const debouncedQuery = useDebounce(searchQuery, 300);
 
   const filteredAndSortedDrivers = useMemo(() => {
-    const normalizedQuery = searchQuery.trim().toLowerCase();
+    const normalizedQuery = debouncedQuery.trim().toLowerCase();
 
     const result = drivers.filter((driver) => {
       const matchesSearch =
@@ -50,7 +67,7 @@ export const DriversPage: React.FC = () => {
     });
 
     return result;
-  }, [drivers, searchQuery, selectedNationality, sortBy, sortOrder]);
+  }, [drivers, debouncedQuery, selectedNationality, sortBy, sortOrder]);
 
   const totalPages = Math.ceil(filteredAndSortedDrivers.length / itemsPerPage);
   const paginatedDrivers = filteredAndSortedDrivers.slice(
@@ -187,9 +204,11 @@ export const DriversPage: React.FC = () => {
       </div>
 
       {paginatedDrivers.length === 0 ? (
-        <div className="drivers-page__empty">
-          <p>No drivers found matching your criteria</p>
-        </div>
+        <EmptyState
+          icon={Users}
+          title="No drivers found"
+          description="Try a different name, code, or clear the nationality filter."
+        />
       ) : (
         <>
           <div className="drivers-page__grid">{paginatedDrivers.map(renderDriverCard)}</div>

@@ -7,15 +7,23 @@
 
 # Content-hashed assets are immutable — let browsers and the edge keep them
 # forever. This is what makes the vendor-chunk split actually pay off.
+#
+# Checklist item #7 — Brotli compression. Netlify's edge automatically
+# serves Brotli-compressed (.br) responses for text-based assets (JS/CSS/HTML/
+# JSON) when the client sends `Accept-Encoding: br`, and falls back to gzip or
+# identity otherwise. We set `Vary: Accept-Encoding` explicitly so shared
+# caches never hand a Brotli-encoded body to a client that cannot decode it.
 [[headers]]
   for = "/assets/*"
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
+    Vary = "Accept-Encoding"
 
 [[headers]]
   for = "/index.html"
   [headers.values]
     Cache-Control = "public, max-age=0, must-revalidate"
+    Vary = "Accept-Encoding"
 
 # SPA fallback. Harmless with HashRouter today, required when the app moves
 # to BrowserRouter.

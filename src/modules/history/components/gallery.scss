@@ -1,3 +1,13 @@
 .f1-gallery {
   /* Dynamic constraints */
+
+  &__img {
+    transition:
+      opacity 0.35s ease,
+      transform 0.5s ease;
+  }
+
+  .group:hover &__img {
+    transform: scale(1.05);
+  }
 }

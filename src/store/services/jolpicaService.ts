@@ -1,4 +1,4 @@
-import { createApi, fetchBaseQuery } from '@reduxjs/toolkit/query/react';
+import { createApi } from '@reduxjs/toolkit/query/react';
 import {
   transformConstructorStandings,
   transformDriverStandings,
@@ -20,13 +20,34 @@ import type {
   JolpicaScheduleResponse,
   JolpicaStandingsResponse,
 } from '@/types/jolpica.types';
+import { makeResilientBaseQuery } from '@/services/api/resilientBaseQuery';
 
 const JOLPICA_BASE_URL = import.meta.env.VITE_JOLPICA_BASE_URL || 'https://api.jolpi.ca/ergast/f1';
+
+/**
+ * Ergast/Jolpica paginates at the API layer with `limit`/`offset` (default
+ * limit is 30). We expose both so the SPA can either fetch a complete season
+ * (limit=1000) for client-side search/filter/pagination, or page through the
+ * API directly. Checklist item: #5 paginate the API results.
+ */
+export interface JolpicaListArgs {
+  year: string;
+  limit?: number;
+  offset?: number;
+}
 
 export interface JolpicaRaceRequest {
   year: string;
   round: string;
 }
+
+const buildListQuery = (path: string, args: JolpicaListArgs) => ({
+  url: `/${args.year}/${path}.json`,
+  params: {
+    ...(args.limit != null ? { limit: args.limit } : {}),
+    ...(args.offset != null ? { offset: args.offset } : {}),
+  },
+});
 
 const emptySchedule = (response: JolpicaScheduleResponse): Race[] =>
   transformRaces(response?.MRData?.RaceTable?.Races || []);
@@ -43,7 +64,14 @@ const emptyConstructorStandings = (response: JolpicaStandingsResponse): Construc
 
 export const jolpicaService = createApi({
   reducerPath: 'jolpicaService',
-  baseQuery: fetchBaseQuery({ baseUrl: JOLPICA_BASE_URL }),
+  baseQuery: makeResilientBaseQuery({
+    baseUrl: JOLPICA_BASE_URL,
+    host: 'jolpica',
+    timeout: 10_000,
+    cacheTtlMs: 5 * 60 * 1000,
+    rateLimit: { capacity: 12, refillMs: 1000 },
+    breaker: { threshold: 5, resetMs: 30_000 },
+  }),
   keepUnusedDataFor: 300,
   endpoints: (builder) => ({
     getSchedule: builder.query<Race[], string>({
@@ -61,14 +89,14 @@ export const jolpicaService = createApi({
     getRaceResults: builder.query<JolpicaRaceResultsResponse, JolpicaRaceRequest>({
       query: ({ year, round }) => `/${year}/${round}/results.json`,
     }),
-    getCircuits: builder.query<JolpicaCircuitsResponse, string>({
-      query: (year) => `/${year}/circuits.json`,
+    getCircuits: builder.query<JolpicaCircuitsResponse, JolpicaListArgs>({
+      query: (args) => buildListQuery('circuits', args),
     }),
     getPitStops: builder.query<JolpicaPitStopsResponse, JolpicaRaceRequest>({
       query: ({ year, round }) => `/${year}/${round}/pitstops.json`,
     }),
-    getDrivers: builder.query<Driver[], string>({
-      query: (year) => `/${year}/drivers.json`,
+    getDrivers: builder.query<Driver[], JolpicaListArgs>({
+      query: (args) => buildListQuery('drivers', args),
       transformResponse: (response: JolpicaDriversResponse) =>
         transformDrivers(response?.MRData?.DriverTable?.Drivers || []),
     }),
@@ -78,8 +106,8 @@ export const jolpicaService = createApi({
     getDriverResults: builder.query<JolpicaRaceResultsResponse, string>({
       query: (driverId) => `/drivers/${driverId}/results.json`,
     }),
-    getConstructors: builder.query<JolpicaConstructorsResponse, string>({
-      query: (year) => `/${year}/constructors.json`,
+    getConstructors: builder.query<JolpicaConstructorsResponse, JolpicaListArgs>({
+      query: (args) => buildListQuery('constructors', args),
     }),
     getConstructorResults: builder.query<
       JolpicaRaceResultsResponse & JolpicaConstructorsResponse,

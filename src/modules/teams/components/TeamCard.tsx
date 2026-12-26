@@ -1,6 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { Trophy, Award, Zap } from 'lucide-react';
+import { FavoriteButton } from '@/components/atoms/FavoriteButton';
 import './team-card.scss';
 
 interface TeamCardProps {
@@ -27,6 +28,7 @@ export const TeamCard: React.FC<TeamCardProps> = ({
           <h3 className="team-card__name">{name}</h3>
           <p className="team-card__nationality">{nationality}</p>
         </div>
+        <FavoriteButton type="team" id={constructorId} />
       </div>
 
       <div className="team-card__stats">

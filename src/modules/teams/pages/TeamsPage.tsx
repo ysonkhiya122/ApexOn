@@ -10,8 +10,10 @@ import {
 } from '../../../store/slices/teamsSlice';
 import { TeamCard } from '../components/TeamCard';
 import { Skeleton } from '@/components/atoms/skeleton';
+import { EmptyState } from '@/components/atoms/EmptyState';
 import { Button } from '@/components/atoms/button';
-import { Search, Filter, ArrowUpDown, X } from 'lucide-react';
+import { useDebounce } from '@/hooks/useDebounce';
+import { Search, Filter, ArrowUpDown, X, Gauge } from 'lucide-react';
 import './teams.scss';
 import { CURRENT_SEASON_TOKEN } from '../../../utils/season';
 
@@ -20,19 +22,27 @@ export const TeamsPage: React.FC = () => {
   const { searchQuery, selectedNationality, currentPage, itemsPerPage, sortBy, sortOrder } =
     useAppSelector((state) => state.teams);
 
-  const { data, isLoading, isError } = useGetConstructorsQuery(CURRENT_SEASON_TOKEN);
+  // Fetch the full season (limit=1000) — the API defaults to 30 rows, which
+  // truncated the constructor list. Checklist #5.
+  const { data, isLoading, isError } = useGetConstructorsQuery({
+    year: CURRENT_SEASON_TOKEN,
+    limit: 1000,
+  });
 
   const teams = useMemo(() => {
     if (!data?.MRData?.ConstructorTable?.Constructors) return [];
     return data.MRData.ConstructorTable.Constructors;
   }, [data]);
 
+  // Debounce search so the filter recomputes only after typing pauses. #2
+  const debouncedQuery = useDebounce(searchQuery, 300);
+
   const filteredAndSortedTeams = useMemo(() => {
     let result = [...teams];
 
     // Search filter
-    if (searchQuery) {
-      const query = searchQuery.toLowerCase();
+    if (debouncedQuery) {
+      const query = debouncedQuery.toLowerCase();
       result = result.filter(
         (t: any) =>
           t.name.toLowerCase().includes(query) || t.constructorId.toLowerCase().includes(query)
@@ -54,7 +64,7 @@ export const TeamsPage: React.FC = () => {
     });
 
     return result;
-  }, [teams, searchQuery, selectedNationality, sortBy, sortOrder]);
+  }, [teams, debouncedQuery, selectedNationality, sortBy, sortOrder]);
 
   // Pagination
   const totalPages = Math.ceil(filteredAndSortedTeams.length / itemsPerPage);
@@ -162,9 +172,11 @@ export const TeamsPage: React.FC = () => {
       </div>
 
       {paginatedTeams.length === 0 ? (
-        <div className="teams-page__empty">
-          <p>No teams found matching your criteria</p>
-        </div>
+        <EmptyState
+          icon={Gauge}
+          title="No teams found"
+          description="Try clearing the search or adjusting the nationality filter."
+        />
       ) : (
         <>
           <div className="teams-page__grid">
