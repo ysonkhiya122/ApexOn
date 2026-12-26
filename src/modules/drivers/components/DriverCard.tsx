@@ -1,6 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { Trophy, Award, Medal } from 'lucide-react';
+import { FavoriteButton } from '@/components/atoms/FavoriteButton';
 import './driver-card.scss';
 
 interface DriverCardProps {
@@ -40,6 +41,7 @@ export const DriverCard: React.FC<DriverCardProps> = ({
           <p className="driver-card__nationality">{nationality}</p>
           {team && <p className="driver-card__team">{team}</p>}
         </div>
+        <FavoriteButton type="driver" id={driverId} />
       </div>
 
       <div className="driver-card__stats">

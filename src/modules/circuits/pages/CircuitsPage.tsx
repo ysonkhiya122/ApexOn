@@ -10,8 +10,10 @@ import {
 } from '../../../store/slices/circuitsSlice';
 import { CircuitCard } from '../components/CircuitCard';
 import { Skeleton } from '@/components/atoms/skeleton';
+import { EmptyState } from '@/components/atoms/EmptyState';
 import { Button } from '@/components/atoms/button';
-import { Search, Filter, ArrowUpDown, X } from 'lucide-react';
+import { useDebounce } from '@/hooks/useDebounce';
+import { Search, Filter, ArrowUpDown, X, MapPin } from 'lucide-react';
 import './circuits.scss';
 import { CURRENT_SEASON_TOKEN } from '../../../utils/season';
 
@@ -20,19 +22,26 @@ export const CircuitsPage: React.FC = () => {
   const { searchQuery, selectedCountry, currentPage, itemsPerPage, sortBy, sortOrder } =
     useAppSelector((state) => state.circuits);
 
-  const { data, isLoading, isError } = useGetCircuitsQuery(CURRENT_SEASON_TOKEN);
+  // Fetch the full season (limit=1000) instead of the API's 30-row default. #5
+  const { data, isLoading, isError } = useGetCircuitsQuery({
+    year: CURRENT_SEASON_TOKEN,
+    limit: 1000,
+  });
 
   const circuits = useMemo(() => {
     if (!data?.MRData?.CircuitTable?.Circuits) return [];
     return data.MRData.CircuitTable.Circuits;
   }, [data]);
 
+  // Debounce the search filter. #2
+  const debouncedQuery = useDebounce(searchQuery, 300);
+
   const filteredAndSortedCircuits = useMemo(() => {
     let result = [...circuits];
 
     // Search filter
-    if (searchQuery) {
-      const query = searchQuery.toLowerCase();
+    if (debouncedQuery) {
+      const query = debouncedQuery.toLowerCase();
       result = result.filter(
         (c: any) =>
           c.circuitName.toLowerCase().includes(query) || c.circuitId.toLowerCase().includes(query)
@@ -56,7 +65,7 @@ export const CircuitsPage: React.FC = () => {
     });
 
     return result;
-  }, [circuits, searchQuery, selectedCountry, sortBy, sortOrder]);
+  }, [circuits, debouncedQuery, selectedCountry, sortBy, sortOrder]);
 
   // Pagination
   const totalPages = Math.ceil(filteredAndSortedCircuits.length / itemsPerPage);
@@ -165,9 +174,11 @@ export const CircuitsPage: React.FC = () => {
       </div>
 
       {paginatedCircuits.length === 0 ? (
-        <div className="circuits-page__empty">
-          <p>No circuits found matching your criteria</p>
-        </div>
+        <EmptyState
+          icon={MapPin}
+          title="No circuits found"
+          description="Try clearing the search or adjusting the country filter."
+        />
       ) : (
         <>
           <div className="circuits-page__grid">

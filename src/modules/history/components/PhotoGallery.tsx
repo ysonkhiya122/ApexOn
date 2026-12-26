@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { ChevronLeft, ChevronRight, Camera } from 'lucide-react';
+import { LazyImage } from '@/components/atoms/LazyImage';
 import './gallery.scss';
 
 interface PhotoItem {
@@ -49,10 +50,14 @@ export const PhotoGallery: React.FC = () => {
       </div>
 
       <div className="relative aspect-video rounded-lg overflow-hidden border border-slate-800 group shadow-inner">
-        <img
+        <LazyImage
           src={images[currentIndex].url}
+          webpSrc={`${images[currentIndex].url}&format=webp`}
           alt={images[currentIndex].title}
-          className="w-full h-full object-cover select-none transition-transform duration-500 group-hover:scale-105"
+          eager
+          aspectRatio="16 / 9"
+          placeholderColor="rgba(15, 23, 42, 0.6)"
+          className="f1-gallery__img"
         />
 
         <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-slate-950 p-4">

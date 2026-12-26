@@ -1,0 +1,36 @@
+.f1-page-transition {
+  animation: f1-page-in 0.28s ease both;
+
+  &--out {
+    animation: f1-page-out 0.18s ease both;
+  }
+}
+
+@keyframes f1-page-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes f1-page-out {
+  from {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .f1-page-transition,
+  .f1-page-transition--out {
+    animation: none;
+  }
+}
