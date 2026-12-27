@@ -219,7 +219,13 @@
     "lat": "47.3625",
     "lng": "4.89913",
     "wikiTitle": "Dijon-Prenois",
-    "wiki": null
+    "wiki": {
+      "title": "Dijon-Prenois",
+      "summary": "Dijon-Prenois is a 3.801 km (2.362 mi) motor racing circuit located in Prenois, near Dijon, France. The undulating track is noted for its fast, sweeping bends.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Dijon-Prenois_Circuit.svg/3840px-Dijon-Prenois_Circuit.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Dijon-Prenois"
+    }
   },
   {
     "id": "donington",
@@ -559,7 +565,13 @@
     "lat": "40.46528",
     "lng": "-3.61528",
     "wikiTitle": "Madring",
-    "wiki": null
+    "wiki": {
+      "title": "Madring",
+      "summary": "The Madring, officially Circuito de Madring, is a hybrid circuit around the IFEMA Exhibition Centre in Madrid, Spain. It hosts the Formula One Spanish Grand Prix, starting in 2026, displacing the Circuit de Barcelona-Catalunya, which had hosted the race since 1991. The Madring has a spectator capacity of 110,000.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Madring_%282026%29.svg/960px-Madring_%282026%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Madring"
+    }
   },
   {
     "id": "magny_cours",
@@ -611,7 +623,13 @@
     "lat": "43.7347",
     "lng": "7.42056",
     "wikiTitle": "Circuit_de_Monaco",
-    "wiki": null
+    "wiki": {
+      "title": "Circuit de Monaco",
+      "summary": "The Circuit de Monaco is a 3.337 km (2.074 mi) street circuit laid out on the city streets of Monte Carlo and La Condamine around the harbour of the Principality of Monaco. It is commonly, and even officially, referred to as \"Monte Carlo\" because it is largely inside the Monte Carlo neighbourhood of Monaco.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Monte_Carlo_Formula_1_track_map.svg/1920px-Monte_Carlo_Formula_1_track_map.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Circuit_de_Monaco"
+    }
   },
   {
     "id": "monsanto",

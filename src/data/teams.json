@@ -353,7 +353,13 @@
     "name": "BRP",
     "nationality": "British",
     "wikiTitle": "British_Racing_Partnership",
-    "wiki": null
+    "wiki": {
+      "title": "British Racing Partnership",
+      "summary": "British Racing Partnership (BRP) was a racing team, and latterly constructor, from the United Kingdom. It was established by Alfred Moss and Ken Gregory – Stirling Moss's father and former manager, respectively – in 1957 to run cars for Stirling, when not under contract with other firms, along with other up-and-coming drivers.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d5/British_Racing_Partnership_team_logo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/British_Racing_Partnership"
+    }
   },
   {
     "id": "bugatti",
@@ -373,14 +379,26 @@
     "name": "Aston Butterworth",
     "nationality": "British",
     "wikiTitle": "Aston_Butterworth",
-    "wiki": null
+    "wiki": {
+      "title": "Aston Butterworth",
+      "summary": "Aston Butterworth was a Formula Two constructor from the United Kingdom, which competed in the seasons 1952 and 1953 when the World Drivers' Championship was run to Formula Two regulations. The team participated in four World Championship Grands Prix.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/be/Aston_Butterworth_NB42_at_Crystal_Palace_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Aston_Butterworth"
+    }
   },
   {
     "id": "cadillac",
     "name": "Cadillac F1 Team",
     "nationality": "American",
     "wikiTitle": "Cadillac_in_Formula_One",
-    "wiki": null
+    "wiki": {
+      "title": "Cadillac in Formula One",
+      "summary": "The American car manufacturer General Motors (GM) has been a Formula One constructor under the luxury Cadillac brand as Cadillac Formula 1 Team since 2026 and is expected to become a power unit manufacturer from 2030. GM collaborates with American motorsport organization TWG Motorsports through the latter's British subsidiary, TWG Cadillac Formula 1 Team Limited.",
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/bc/Cadillac_Formula_1_Team_Logo_%282025%29.svg/500px-Cadillac_Formula_1_Team_Logo_%282025%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Cadillac_in_Formula_One"
+    }
   },
   {
     "id": "caterham",
@@ -961,7 +979,13 @@
     "name": "Gordini",
     "nationality": "French",
     "wikiTitle": "Gordini",
-    "wiki": null
+    "wiki": {
+      "title": "Gordini",
+      "summary": "Gordini is a division of Renault Sport Technologies. In the past, it was a sports car manufacturer and performance tuner, established in 1946 by Amédée Gordini (1899–1979), nicknamed \"Le Sorcier\". Gordini became a division of Renault in 1968 and of Renault Sport in 1976.",
+      "image": null,
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Gordini"
+    }
   },
   {
     "id": "haas",
@@ -1268,42 +1292,78 @@
     "name": "Lotus-Borgward",
     "nationality": "British",
     "wikiTitle": "Team_Lotus",
-    "wiki": null
+    "wiki": {
+      "title": "Team Lotus",
+      "summary": "Team Lotus was the motorsport sister company of English sports car manufacturer Lotus Cars. The team ran cars in many motorsport categories including Formula One, Formula Two, Formula Ford, Formula Junior, IndyCar, and sports car racing. Under the direction of founder and chief designer Colin Chapman, Lotus was responsible for many innovative and experimental developments in critical motorsport, in both technical and commercial arenas. More than thirty years after its last race, Team Lotus remained one of the most successful racing teams of all time, winning seven Formula One Constructors' Championships, six Drivers' Championships, and the Indianapolis 500 in the United States between 1962 and 1978.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/Senna_Brands_1986.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Team_Lotus"
+    }
   },
   {
     "id": "lotus-brm",
     "name": "Lotus-BRM",
     "nationality": "British",
     "wikiTitle": "Team_Lotus",
-    "wiki": null
+    "wiki": {
+      "title": "Team Lotus",
+      "summary": "Team Lotus was the motorsport sister company of English sports car manufacturer Lotus Cars. The team ran cars in many motorsport categories including Formula One, Formula Two, Formula Ford, Formula Junior, IndyCar, and sports car racing. Under the direction of founder and chief designer Colin Chapman, Lotus was responsible for many innovative and experimental developments in critical motorsport, in both technical and commercial arenas. More than thirty years after its last race, Team Lotus remained one of the most successful racing teams of all time, winning seven Formula One Constructors' Championships, six Drivers' Championships, and the Indianapolis 500 in the United States between 1962 and 1978.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/Senna_Brands_1986.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Team_Lotus"
+    }
   },
   {
     "id": "lotus-climax",
     "name": "Lotus-Climax",
     "nationality": "British",
     "wikiTitle": "Team_Lotus",
-    "wiki": null
+    "wiki": {
+      "title": "Team Lotus",
+      "summary": "Team Lotus was the motorsport sister company of English sports car manufacturer Lotus Cars. The team ran cars in many motorsport categories including Formula One, Formula Two, Formula Ford, Formula Junior, IndyCar, and sports car racing. Under the direction of founder and chief designer Colin Chapman, Lotus was responsible for many innovative and experimental developments in critical motorsport, in both technical and commercial arenas. More than thirty years after its last race, Team Lotus remained one of the most successful racing teams of all time, winning seven Formula One Constructors' Championships, six Drivers' Championships, and the Indianapolis 500 in the United States between 1962 and 1978.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/Senna_Brands_1986.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Team_Lotus"
+    }
   },
   {
     "id": "lotus-ford",
     "name": "Lotus-Ford",
     "nationality": "British",
     "wikiTitle": "Team_Lotus",
-    "wiki": null
+    "wiki": {
+      "title": "Team Lotus",
+      "summary": "Team Lotus was the motorsport sister company of English sports car manufacturer Lotus Cars. The team ran cars in many motorsport categories including Formula One, Formula Two, Formula Ford, Formula Junior, IndyCar, and sports car racing. Under the direction of founder and chief designer Colin Chapman, Lotus was responsible for many innovative and experimental developments in critical motorsport, in both technical and commercial arenas. More than thirty years after its last race, Team Lotus remained one of the most successful racing teams of all time, winning seven Formula One Constructors' Championships, six Drivers' Championships, and the Indianapolis 500 in the United States between 1962 and 1978.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/Senna_Brands_1986.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Team_Lotus"
+    }
   },
   {
     "id": "lotus-maserati",
     "name": "Lotus-Maserati",
     "nationality": "British",
     "wikiTitle": "Team_Lotus",
-    "wiki": null
+    "wiki": {
+      "title": "Team Lotus",
+      "summary": "Team Lotus was the motorsport sister company of English sports car manufacturer Lotus Cars. The team ran cars in many motorsport categories including Formula One, Formula Two, Formula Ford, Formula Junior, IndyCar, and sports car racing. Under the direction of founder and chief designer Colin Chapman, Lotus was responsible for many innovative and experimental developments in critical motorsport, in both technical and commercial arenas. More than thirty years after its last race, Team Lotus remained one of the most successful racing teams of all time, winning seven Formula One Constructors' Championships, six Drivers' Championships, and the Indianapolis 500 in the United States between 1962 and 1978.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/Senna_Brands_1986.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Team_Lotus"
+    }
   },
   {
     "id": "lotus-pw",
     "name": "Lotus-Pratt &amp; Whitney",
     "nationality": "British",
     "wikiTitle": "Team_Lotus",
-    "wiki": null
+    "wiki": {
+      "title": "Team Lotus",
+      "summary": "Team Lotus was the motorsport sister company of English sports car manufacturer Lotus Cars. The team ran cars in many motorsport categories including Formula One, Formula Two, Formula Ford, Formula Junior, IndyCar, and sports car racing. Under the direction of founder and chief designer Colin Chapman, Lotus was responsible for many innovative and experimental developments in critical motorsport, in both technical and commercial arenas. More than thirty years after its last race, Team Lotus remained one of the most successful racing teams of all time, winning seven Formula One Constructors' Championships, six Drivers' Championships, and the Indianapolis 500 in the United States between 1962 and 1978.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/Senna_Brands_1986.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Team_Lotus"
+    }
   },
   {
     "id": "lotus_f1",
@@ -1632,28 +1692,52 @@
     "name": "Pacific",
     "nationality": "British",
     "wikiTitle": "Pacific_Racing",
-    "wiki": null
+    "wiki": {
+      "title": "Pacific Racing",
+      "summary": "Pacific Racing was a motor racing team from the United Kingdom. Following success in lower formulae, the team took part in two full seasons of Formula One, in 1994 and 1995, entering 33 Grands Prix without any success.",
+      "image": null,
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Pacific_Racing"
+    }
   },
   {
     "id": "pankratz",
     "name": "Pankratz",
     "nationality": "American",
     "wikiTitle": "Pankratz",
-    "wiki": null
+    "wiki": {
+      "title": "Pankratz",
+      "summary": " \nPankratz was a racing car constructor. It was established by Bob Pankratz, a race driver. Pankratz cars competed in two FIA World Championship races - the 1954 and 1955 Indy 500.",
+      "image": null,
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Pankratz"
+    }
   },
   {
     "id": "parnelli",
     "name": "Parnelli",
     "nationality": "American",
     "wikiTitle": "Vel's_Parnelli_Jones_Racing",
-    "wiki": null
+    "wiki": {
+      "title": "Vel's Parnelli Jones Racing",
+      "summary": "Vel's Parnelli Jones Racing, commonly referred to simply as Parnelli or VPJ, was a motor racing constructor and team from the United States. The team was formed in 1969 by former USAC racer Parnelli Jones and his business partner Velko \"Vel\" Miletich. Parnelli was initially solely concerned with USAC racing, where success came quickly; their driver Al Unser won the Indianapolis 500 race in 1970, driving a VPJ Colt, after leading 190 of the 200 racing laps. Unser went on to win the USAC championship. Unser repeated the Indy 500 win in 1971 with a new Colt built without the left side chassis offset that had been made illegal by 1971 rules, ending the season in fourth place in the USAC drivers points while teammate Joe Leonard won the championship.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Vel%27s_Parnelli_Jones_car_badge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Vel's_Parnelli_Jones_Racing"
+    }
   },
   {
     "id": "pawl",
     "name": "Pawl",
     "nationality": "American",
     "wikiTitle": "Pawl_(constructor)",
-    "wiki": null
+    "wiki": {
+      "title": "Pawl (constructor)",
+      "summary": "Pawl was an American racing car constructor, who competed in three rounds of the FIA World Championship - the 1951, 1954 and 1955 Indy 500.",
+      "image": null,
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Pawl_(constructor)"
+    }
   },
   {
     "id": "penske",
@@ -1667,7 +1751,13 @@
     "name": "Phillips",
     "nationality": "American",
     "wikiTitle": "Phillips_(constructor)",
-    "wiki": null
+    "wiki": {
+      "title": "Phillips (constructor)",
+      "summary": "Phillips was an American racing car constructor. Phillips cars competed in seven FIA World Championship races - the 1954-1960 Indianapolis 500.",
+      "image": null,
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Phillips_(constructor)"
+    }
   },
   {
     "id": "politoys",
@@ -1805,14 +1895,26 @@
     "name": "Shadow",
     "nationality": "British",
     "wikiTitle": "Shadow_Racing_Cars",
-    "wiki": null
+    "wiki": {
+      "title": "Shadow Racing Cars",
+      "summary": "Shadow Racing Cars was a Formula One and sports car racing team and constructor.",
+      "image": "https://upload.wikimedia.org/wikipedia/en/c/c4/UOP_Shadow_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Shadow_Racing_Cars"
+    }
   },
   {
     "id": "shadow-ford",
     "name": "Shadow-Ford",
     "nationality": "British",
     "wikiTitle": "Shadow_Racing_Cars",
-    "wiki": null
+    "wiki": {
+      "title": "Shadow Racing Cars",
+      "summary": "Shadow Racing Cars was a Formula One and sports car racing team and constructor.",
+      "image": "https://upload.wikimedia.org/wikipedia/en/c/c4/UOP_Shadow_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Shadow_Racing_Cars"
+    }
   },
   {
     "id": "shadow-matra",
@@ -2101,21 +2203,39 @@
     "name": "Christensen",
     "nationality": "American",
     "wikiTitle": "Christensen_(constructor)",
-    "wiki": null
+    "wiki": {
+      "title": "Christensen (constructor)",
+      "summary": "Christensen was a racing car constructor. Christensen cars competed in two rounds of the FIA World Championship - the 1959 and 1960 Indianapolis 500 races. They raced at Indy until 1963, the year in which they had their best result, 13th position with Bob Christie at the wheel.",
+      "image": null,
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Christensen_(constructor)"
+    }
   },
   {
     "id": "virgin",
     "name": "Virgin",
     "nationality": "British",
     "wikiTitle": "Virgin_Racing",
-    "wiki": null
+    "wiki": {
+      "title": "Virgin Racing",
+      "summary": "Virgin Racing was a Formula One racing team which was under management of Manor Motorsport, Wirth Research and Richard Branson's Virgin Group and competed in 2010 with a British licence and in 2011 with a Russian licence. It scored no points and finished last in the Constructor's Championship for the two years the team competed.",
+      "image": "https://upload.wikimedia.org/wikipedia/en/8/8d/Virgin_Racing_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Virgin_Racing"
+    }
   },
   {
     "id": "watson",
     "name": "Watson",
     "nationality": "American",
     "wikiTitle": "A._J._Watson",
-    "wiki": null
+    "wiki": {
+      "title": "A. J. Watson",
+      "summary": "Abraham Jacob Watson was an American race car builder and chief mechanic. Competing from 1949 through 1984 in the Indianapolis 500, he won the race six times as a car builder. Rodger Ward won 18 races driving Watson cars.",
+      "image": null,
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/A._J._Watson"
+    }
   },
   {
     "id": "wetteroth",
@@ -2129,14 +2249,26 @@
     "name": "Williams",
     "nationality": "British",
     "wikiTitle": "Williams_Racing",
-    "wiki": null
+    "wiki": {
+      "title": "Williams Racing",
+      "summary": "Williams Grand Prix Engineering Limited, competing in 2026 as Atlassian Williams F1 Team, is a British Formula One team and constructor. It was founded by Frank Williams and Patrick Head. The team was formed in 1977 after Frank Williams's earlier unsuccessful F1 operation, Frank Williams Racing Cars. The team is based in Grove, Oxfordshire, on a 60-acre (24 ha) site.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Atlassian_Williams_F1_Team_logo.svg/500px-Atlassian_Williams_F1_Team_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Williams_Racing"
+    }
   },
   {
     "id": "wolf",
     "name": "Wolf",
     "nationality": "Canadian",
     "wikiTitle": "Walter_Wolf_Racing",
-    "wiki": null
+    "wiki": {
+      "title": "Walter Wolf Racing",
+      "summary": "Walter Wolf Racing was a Formula One constructor active from 1977 to 1979, in most races competing with one car only. Being one of the very few teams in Formula One history to win the first race the team entered, it scored three race victories overall and earned Jody Scheckter the runner-up world champion title of the 1977 season. After modest success in 1978, it completely fell back in 1979 and ceased activities after.",
+      "image": null,
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Walter_Wolf_Racing"
+    }
   },
   {
     "id": "zakspeed",
