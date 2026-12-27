@@ -16,7 +16,7 @@
     "validate": "npm run typecheck && npm run lint && npm run test && npm run format:check",
     "format:check": "prettier --check .",
     "format": "prettier --write .",
-    "fetch:enrichments": "node scripts/fetch-enrichments.mjs"
+    "fetch:enrichments": "node scripts/fetch-enrichments.mjs && prettier --write src/data/*.json"
   },
   "dependencies": {
     "@reduxjs/toolkit": "^2.11.2",
