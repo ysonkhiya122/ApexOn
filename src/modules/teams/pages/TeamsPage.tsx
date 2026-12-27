@@ -16,6 +16,7 @@ import { useDebounce } from '@/hooks/useDebounce';
 import { Search, Filter, ArrowUpDown, X, Gauge } from 'lucide-react';
 import './teams.scss';
 import { CURRENT_SEASON_TOKEN } from '../../../utils/season';
+import { getTeamEnrichment } from '../../../utils/enrichmentData';
 
 export const TeamsPage: React.FC = () => {
   const dispatch = useAppDispatch();
@@ -180,14 +181,18 @@ export const TeamsPage: React.FC = () => {
       ) : (
         <>
           <div className="teams-page__grid">
-            {paginatedTeams.map((team: any) => (
-              <TeamCard
-                key={team.constructorId}
-                constructorId={team.constructorId}
-                name={team.name}
-                nationality={team.nationality}
-              />
-            ))}
+            {paginatedTeams.map((team: any) => {
+              const enrichment = getTeamEnrichment(team.constructorId);
+              return (
+                <TeamCard
+                  key={team.constructorId}
+                  constructorId={team.constructorId}
+                  name={team.name}
+                  nationality={team.nationality}
+                  image={enrichment?.wiki?.image || undefined}
+                />
+              );
+            })}
           </div>
 
           {totalPages > 1 && (

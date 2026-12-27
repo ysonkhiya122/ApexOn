@@ -27,16 +27,31 @@ export const currentSeasonYear = (): number => {
 export const CURRENT_SEASON = String(currentSeasonYear());
 
 /**
- * Descending list of seasons for year pickers: newest first, back to 1950.
- * Replaces the `2026 - i` literal duplicated in Results and Schedule.
+ * The next season (the year after the current one). Jolpica/Ergast does not
+ * yet have a race calendar for it, so it is offered in the year picker as an
+ * "upcoming" option and pages render a dedicated "season upcoming" state instead
+ * of an empty grid or a hard error.
+ */
+export const UPCOMING_SEASON = String(currentSeasonYear() + 1);
+
+/**
+ * Descending list of seasons for year pickers: the upcoming season first
+ * (flagged), then the current season, then every historical season back to
+ * 1950. Replaces the `2026 - i` literal duplicated in Results and Schedule.
  */
 export const seasonOptions = (): Array<{ label: string; value: string }> => {
   const latest = currentSeasonYear();
-  return Array.from({ length: latest - FIRST_SEASON + 1 }, (_, i) => {
-    const year = String(latest - i);
-    return { label: year, value: year };
-  });
+  const options: Array<{ label: string; value: string }> = [
+    { label: `${UPCOMING_SEASON} (Upcoming)`, value: UPCOMING_SEASON },
+  ];
+  for (let year = latest; year >= FIRST_SEASON; year--) {
+    options.push({ label: String(year), value: String(year) });
+  }
+  return options;
 };
 
 export const isCurrentSeason = (season: string): boolean =>
   season === CURRENT_SEASON || season === CURRENT_SEASON_TOKEN;
+
+/** True when a selected season is the upcoming one (no data available yet). */
+export const isUpcomingSeason = (season: string): boolean => season === UPCOMING_SEASON;

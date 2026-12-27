@@ -1,10 +1,14 @@
 import React, { useState, useMemo } from 'react';
-import { useParams, useNavigate } from 'react-router-dom';
+import { useParams, useNavigate, Link } from 'react-router-dom';
 import { useGetConstructorResultsQuery } from '../../../store/services/jolpicaService';
 import { TeamStats } from '../components/TeamStats';
 import { Skeleton } from '@/components/atoms/skeleton';
 import { Button } from '@/components/atoms/button';
-import { ArrowLeft, Building2, Trophy, Users } from 'lucide-react';
+import { LazyImage } from '@/components/atoms/LazyImage';
+import { Avatar } from '@/components/atoms/Avatar';
+import { nationalityFlag } from '@/utils/flags';
+import { getTeamEnrichment } from '../../../utils/enrichmentData';
+import { ArrowLeft, Building2, Trophy, Users, Flag, Link2, Hash } from 'lucide-react';
 import './team-detail.scss';
 
 export const TeamDetail: React.FC = () => {
@@ -17,6 +21,10 @@ export const TeamDetail: React.FC = () => {
   const constructorInfo = useMemo(() => {
     return resultsData?.MRData?.ConstructorTable?.Constructors?.[0];
   }, [resultsData]);
+
+  const enrichment = useMemo(() => {
+    return teamId ? getTeamEnrichment(teamId) : undefined;
+  }, [teamId]);
 
   const championshipStats = useMemo(() => {
     if (!resultsData?.MRData?.RaceTable?.Races) {
@@ -48,7 +56,6 @@ export const TeamDetail: React.FC = () => {
       });
     });
 
-    // Count championships (seasons where they scored significant points)
     const championships = Array.from(seasonMap.values()).filter((s: any) => s.wins > 0).length;
 
     return {
@@ -95,6 +102,29 @@ export const TeamDetail: React.FC = () => {
     return Array.from(seasonMap.values()).sort((a, b) => b.season - a.season);
   }, [resultsData]);
 
+  // Build a de-duplicated list of drivers who drove for this team, deduplicated
+  // by driverId, preserving the most recent first.
+  const teamDrivers = useMemo(() => {
+    const races = resultsData?.MRData?.RaceTable?.Races;
+    if (!races) return [];
+
+    const seen = new Map<string, { driverId: string; name: string; nationality: string }>();
+    // Iterate from newest to oldest so the latest entry for each driver wins.
+    [...races].reverse().forEach((race: any) => {
+      race.Results?.forEach((result: any) => {
+        const d = result.Driver;
+        if (!d?.driverId || seen.has(d.driverId)) return;
+        seen.set(d.driverId, {
+          driverId: d.driverId,
+          name: `${d.givenName} ${d.familyName}`,
+          nationality: d.nationality,
+        });
+      });
+    });
+
+    return Array.from(seen.values());
+  }, [resultsData]);
+
   if (isLoading) {
     return (
       <div className="team-detail">
@@ -130,11 +160,36 @@ export const TeamDetail: React.FC = () => {
           Back to Teams
         </button>
         <div className="team-detail__title-section">
-          <h1 className="team-detail__title">{constructorInfo.name}</h1>
-          <p className="team-detail__subtitle">
-            <Building2 size={14} className="team-detail__icon" />
-            {constructorInfo.nationality}
-          </p>
+          <div className="team-detail__hero">
+            {enrichment?.wiki?.image ? (
+              <div className="team-detail__hero-image-wrap">
+                <LazyImage
+                  src={enrichment.wiki.image}
+                  alt={constructorInfo.name}
+                  className="team-detail__hero-image"
+                  aspectRatio="1 / 1"
+                  placeholderColor="rgba(15, 23, 42, 0.6)"
+                  eager
+                />
+              </div>
+            ) : (
+              <Avatar
+                name={constructorInfo.name}
+                nationality={constructorInfo.nationality}
+                size={96}
+              />
+            )}
+            <div className="team-detail__hero-text">
+              <h1 className="team-detail__title">{constructorInfo.name}</h1>
+              <p className="team-detail__subtitle">
+                <Flag size={14} className="team-detail__icon" />
+                {nationalityFlag(constructorInfo.nationality)} {constructorInfo.nationality}
+                <span className="team-detail__code">
+                  <Hash size={12} /> {constructorInfo.constructorId}
+                </span>
+              </p>
+            </div>
+          </div>
         </div>
       </div>
 
@@ -165,6 +220,12 @@ export const TeamDetail: React.FC = () => {
       <div className="team-detail__content">
         {activeTab === 'overview' && (
           <div className="team-detail__overview">
+            {enrichment?.wiki?.summary && (
+              <div className="team-detail__summary">
+                <p>{enrichment.wiki.summary}</p>
+              </div>
+            )}
+
             <TeamStats
               championships={championshipStats.championships}
               wins={championshipStats.wins}
@@ -179,7 +240,9 @@ export const TeamDetail: React.FC = () => {
               <div className="team-detail__info-grid">
                 <div className="team-detail__info-item">
                   <span className="team-detail__info-label">Nationality</span>
-                  <span className="team-detail__info-value">{constructorInfo.nationality}</span>
+                  <span className="team-detail__info-value">
+                    {nationalityFlag(constructorInfo.nationality)} {constructorInfo.nationality}
+                  </span>
                 </div>
                 <div className="team-detail__info-item">
                   <span className="team-detail__info-label">Constructor ID</span>
@@ -187,14 +250,14 @@ export const TeamDetail: React.FC = () => {
                 </div>
                 {constructorInfo.url && (
                   <div className="team-detail__info-item">
-                    <span className="team-detail__info-label">Website</span>
+                    <span className="team-detail__info-label">Reference</span>
                     <a
                       href={constructorInfo.url}
                       target="_blank"
                       rel="noreferrer"
                       className="team-detail__info-value team-detail__link"
                     >
-                      Visit Site →
+                      <Link2 size={13} /> Open Wikipedia
                     </a>
                   </div>
                 )}
@@ -239,13 +302,30 @@ export const TeamDetail: React.FC = () => {
 
         {activeTab === 'drivers' && (
           <div className="team-detail__drivers">
-            <h3 className="team-detail__section-title">Notable Drivers</h3>
-            <div className="team-detail__drivers-note">
-              <p>
-                Driver lineup data available through individual driver profiles. This feature is
-                under development.
-              </p>
-            </div>
+            <h3 className="team-detail__section-title">Drivers</h3>
+            {teamDrivers.length === 0 ? (
+              <div className="team-detail__drivers-note">
+                <p>No driver data available for this team.</p>
+              </div>
+            ) : (
+              <div className="team-detail__drivers-grid">
+                {teamDrivers.map((d) => (
+                  <Link
+                    key={d.driverId}
+                    to={`/drivers/${d.driverId}`}
+                    className="team-detail__driver-card"
+                  >
+                    <Avatar name={d.name} nationality={d.nationality} size={56} />
+                    <div className="team-detail__driver-info">
+                      <span className="team-detail__driver-name">{d.name}</span>
+                      <span className="team-detail__driver-flag">
+                        {nationalityFlag(d.nationality)} {d.nationality}
+                      </span>
+                    </div>
+                  </Link>
+                ))}
+              </div>
+            )}
           </div>
         )}
       </div>

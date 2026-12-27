@@ -13,6 +13,7 @@ import { DriverCard } from '../components/DriverCard';
 import { Skeleton } from '@/components/atoms/skeleton';
 import { EmptyState } from '@/components/atoms/EmptyState';
 import { Button } from '@/components/atoms/button';
+import { getDriverEnrichment } from '../../../utils/enrichmentData';
 import { useDebounce } from '@/hooks/useDebounce';
 import { Users } from 'lucide-react';
 import { Search, Filter, ArrowUpDown, X } from 'lucide-react';
@@ -95,16 +96,20 @@ export const DriversPage: React.FC = () => {
     dispatch(setCurrentPage(1));
   };
 
-  const renderDriverCard = (driver: Driver) => (
-    <DriverCard
-      key={driver.id}
-      driverId={driver.id}
-      givenName={driver.firstName}
-      familyName={driver.lastName}
-      nationality={driver.nationality}
-      permanentNumber={driver.number || undefined}
-    />
-  );
+  const renderDriverCard = (driver: Driver) => {
+    const enrichment = getDriverEnrichment(driver.id);
+    return (
+      <DriverCard
+        key={driver.id}
+        driverId={driver.id}
+        givenName={driver.firstName}
+        familyName={driver.lastName}
+        nationality={driver.nationality}
+        permanentNumber={driver.number || undefined}
+        image={enrichment?.wiki?.image || undefined}
+      />
+    );
+  };
 
   if (isLoading) {
     return (

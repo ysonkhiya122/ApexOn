@@ -53,6 +53,16 @@ export default tseslint.config(
     languageOptions: { globals: globals.node },
   },
 
+  // Build-time scripts (e.g. fetch-enrichments.mjs) run in Node and use
+  // Node globals like fetch, URL, setTimeout, console, and process.
+  {
+    files: ['scripts/**/*.{js,mjs}'],
+    languageOptions: {
+      ecmaVersion: 2022,
+      globals: { ...globals.node },
+    },
+  },
+
   // Pit-wall radio is raw audio; the upstream feed publishes no caption or
   // transcript track, so a <track> element would be an empty promise.
   {

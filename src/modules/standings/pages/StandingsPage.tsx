@@ -5,10 +5,12 @@ import {
   useGetConstructorStandingsQuery,
 } from '../../../store/services/jolpicaService';
 import { setSelectedSeason, setStandingsType } from '../../../store/slices/standingsSlice';
+import { seasonOptions, isUpcomingSeason } from '../../../utils/season';
 import { StandingsTable } from '../components/StandingsTable';
 import { Skeleton } from '@/components/atoms/skeleton';
+import { EmptyState } from '@/components/atoms/EmptyState';
 import { DropdownFilter } from '@/components/molecules/dropdown-filter';
-import { Trophy, Award } from 'lucide-react';
+import { Trophy, Award, CalendarDays } from 'lucide-react';
 import './standings.scss';
 
 export const StandingsPage: React.FC = () => {
@@ -26,13 +28,7 @@ export const StandingsPage: React.FC = () => {
     isError: constructorError,
   } = useGetConstructorStandingsQuery(selectedSeason);
 
-  const seasonOptions = useMemo(() => {
-    const currentYear = new Date().getFullYear();
-    return Array.from({ length: currentYear - 1950 + 2 }, (_, i) => {
-      const year = (currentYear + 1 - i).toString();
-      return { value: year, label: year };
-    });
-  }, []);
+  const upcoming = isUpcomingSeason(selectedSeason);
 
   const driverStandings = useMemo(() => {
     return driverData || [];
@@ -82,7 +78,7 @@ export const StandingsPage: React.FC = () => {
         <DropdownFilter
           label="Season"
           value={selectedSeason}
-          options={seasonOptions}
+          options={seasonOptions()}
           onChange={(val) => dispatch(setSelectedSeason(val))}
           className="standings-page__select"
         />
@@ -106,9 +102,17 @@ export const StandingsPage: React.FC = () => {
       </div>
 
       {standings.length === 0 ? (
-        <div className="standings-page__empty">
-          <p>No standings data available for {selectedSeason}</p>
-        </div>
+        upcoming ? (
+          <EmptyState
+            icon={CalendarDays}
+            title={`${selectedSeason} season upcoming`}
+            description="Championship standings are not published until the season begins. Select the current season to view live standings."
+          />
+        ) : (
+          <div className="standings-page__empty">
+            <p>No standings data available for {selectedSeason}</p>
+          </div>
+        )
       ) : (
         <StandingsTable type={standingsType} standings={standings} />
       )}
