@@ -1,5 +1,5 @@
 import React, { useState, useMemo } from 'react';
-import { useParams, useNavigate } from 'react-router-dom';
+import { useParams, useNavigate, Link } from 'react-router-dom';
 import {
   useGetDriverDetailsQuery,
   useGetDriverResultsQuery,
@@ -7,7 +7,11 @@ import {
 import { DriverStats } from '../components/DriverStats';
 import { Skeleton } from '@/components/atoms/skeleton';
 import { Button } from '@/components/atoms/button';
-import { ArrowLeft, User, Calendar, Award } from 'lucide-react';
+import { LazyImage } from '@/components/atoms/LazyImage';
+import { Avatar } from '@/components/atoms/Avatar';
+import { nationalityFlag } from '@/utils/flags';
+import { getDriverEnrichment } from '../../../utils/enrichmentData';
+import { ArrowLeft, User, Calendar, Award, Flag, Hash, Link2 } from 'lucide-react';
 import './driver-detail.scss';
 
 const DriverDetail: React.FC = () => {
@@ -25,6 +29,10 @@ const DriverDetail: React.FC = () => {
   const driver = useMemo(() => {
     return driverData?.MRData?.DriverTable?.Drivers?.[0];
   }, [driverData]);
+
+  const enrichment = useMemo(() => {
+    return driverId ? getDriverEnrichment(driverId) : undefined;
+  }, [driverId]);
 
   const careerStats = useMemo(() => {
     if (!resultsData?.MRData?.RaceTable?.Races) {
@@ -51,6 +59,14 @@ const DriverDetail: React.FC = () => {
     return { wins, podiums, points, poles, fastestLaps };
   }, [resultsData]);
 
+  // Derive the most recent team from the latest season's results.
+  const currentTeam = useMemo(() => {
+    const races = resultsData?.MRData?.RaceTable?.Races;
+    if (!races || races.length === 0) return '';
+    const latest = races[races.length - 1];
+    return latest.Results?.[0]?.Constructor?.name || '';
+  }, [resultsData]);
+
   const seasonResults = useMemo(() => {
     if (!resultsData?.MRData?.RaceTable?.Races) return [];
 
@@ -65,11 +81,13 @@ const DriverDetail: React.FC = () => {
             points: 0,
             position: '-',
             races: 0,
+            wins: 0,
           });
         }
         const seasonData = seasonMap.get(season);
         seasonData.points += parseFloat(result.points || 0);
         seasonData.races += 1;
+        if (result.position === '1') seasonData.wins += 1;
         if (
           result.position !== '\\N' &&
           (!seasonData.position || parseInt(result.position) < parseInt(seasonData.position))
@@ -109,6 +127,8 @@ const DriverDetail: React.FC = () => {
     );
   }
 
+  const fullName = `${driver.givenName} ${driver.familyName}`;
+
   return (
     <div className="driver-detail">
       <div className="driver-detail__header">
@@ -117,16 +137,41 @@ const DriverDetail: React.FC = () => {
           Back to Drivers
         </button>
         <div className="driver-detail__title-section">
-          <h1 className="driver-detail__title">
-            {driver.givenName} {driver.familyName}
-          </h1>
-          <p className="driver-detail__subtitle">
-            <User size={14} className="driver-detail__icon" />
-            {driver.nationality}
-            {driver.permanentNumber && (
-              <span className="driver-detail__number">#{driver.permanentNumber}</span>
+          <div className="driver-detail__hero">
+            {enrichment?.wiki?.image ? (
+              <div className="driver-detail__hero-image-wrap">
+                <LazyImage
+                  src={enrichment.wiki.image}
+                  alt={fullName}
+                  className="driver-detail__hero-image"
+                  aspectRatio="1 / 1"
+                  placeholderColor="rgba(15, 23, 42, 0.6)"
+                  eager
+                />
+              </div>
+            ) : (
+              <Avatar name={fullName} nationality={driver.nationality} size={96} />
             )}
-          </p>
+            <div className="driver-detail__hero-text">
+              <h1 className="driver-detail__title">{fullName}</h1>
+              <p className="driver-detail__subtitle">
+                <Flag size={14} className="driver-detail__icon" />
+                {nationalityFlag(driver.nationality)} {driver.nationality}
+                {driver.permanentNumber && (
+                  <span className="driver-detail__number">
+                    <Hash size={12} /> {driver.permanentNumber}
+                  </span>
+                )}
+                {driver.code && <span className="driver-detail__code">{driver.code}</span>}
+              </p>
+              {currentTeam && (
+                <p className="driver-detail__team">
+                  <User size={14} className="driver-detail__icon" />
+                  {currentTeam}
+                </p>
+              )}
+            </div>
+          </div>
         </div>
       </div>
 
@@ -157,6 +202,12 @@ const DriverDetail: React.FC = () => {
       <div className="driver-detail__content">
         {activeTab === 'overview' && (
           <div className="driver-detail__overview">
+            {enrichment?.wiki?.summary && (
+              <div className="driver-detail__summary">
+                <p>{enrichment.wiki.summary}</p>
+              </div>
+            )}
+
             <DriverStats
               wins={careerStats.wins}
               podiums={careerStats.podiums}
@@ -171,16 +222,46 @@ const DriverDetail: React.FC = () => {
               <div className="driver-detail__info-grid">
                 <div className="driver-detail__info-item">
                   <span className="driver-detail__info-label">Nationality</span>
-                  <span className="driver-detail__info-value">{driver.nationality}</span>
+                  <span className="driver-detail__info-value">
+                    {nationalityFlag(driver.nationality)} {driver.nationality}
+                  </span>
                 </div>
                 <div className="driver-detail__info-item">
                   <span className="driver-detail__info-label">Date of Birth</span>
                   <span className="driver-detail__info-value">{driver.dateOfBirth}</span>
                 </div>
+                <div className="driver-detail__info-item">
+                  <span className="driver-detail__info-label">Driver Code</span>
+                  <span className="driver-detail__info-value">{driver.code || '—'}</span>
+                </div>
                 {driver.permanentNumber && (
                   <div className="driver-detail__info-item">
                     <span className="driver-detail__info-label">Permanent Number</span>
-                    <span className="driver-detail__info-value">{driver.permanentNumber}</span>
+                    <span className="driver-detail__info-value">#{driver.permanentNumber}</span>
+                  </div>
+                )}
+                {currentTeam && (
+                  <div className="driver-detail__info-item">
+                    <span className="driver-detail__info-label">Current Team</span>
+                    <Link
+                      to={`/teams/${driverId}`}
+                      className="driver-detail__info-value driver-detail__link"
+                    >
+                      {currentTeam}
+                    </Link>
+                  </div>
+                )}
+                {driver.url && (
+                  <div className="driver-detail__info-item">
+                    <span className="driver-detail__info-label">Reference</span>
+                    <a
+                      href={driver.url}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="driver-detail__info-value driver-detail__link"
+                    >
+                      <Link2 size={13} /> Open Wikipedia
+                    </a>
                   </div>
                 )}
               </div>
@@ -205,6 +286,7 @@ const DriverDetail: React.FC = () => {
                       <th>Season</th>
                       <th>Team</th>
                       <th>Points</th>
+                      <th>Wins</th>
                       <th>Best Position</th>
                       <th>Races</th>
                     </tr>
@@ -215,6 +297,7 @@ const DriverDetail: React.FC = () => {
                         <td>{season.season}</td>
                         <td>{season.team}</td>
                         <td className="driver-detail__points">{season.points}</td>
+                        <td>{season.wins}</td>
                         <td>{season.position}</td>
                         <td>{season.races}</td>
                       </tr>
@@ -237,7 +320,9 @@ const DriverDetail: React.FC = () => {
               grandsPrix={seasonResults.reduce((acc, s) => acc + s.races, 0)}
             />
             <div className="driver-detail__stat-note">
-              <p>Statistics calculated from available race data in the Ergast API database.</p>
+              <p>
+                Statistics calculated from available race data in the Ergast/Jolpica API database.
+              </p>
             </div>
           </div>
         )}

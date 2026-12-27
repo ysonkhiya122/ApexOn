@@ -1,10 +1,13 @@
 import React, { useState, useMemo } from 'react';
-import { useParams, useNavigate } from 'react-router-dom';
+import { useParams, useNavigate, Link } from 'react-router-dom';
 import { useGetCircuitResultsQuery } from '../../../store/services/jolpicaService';
 import { CircuitInfo } from '../components/CircuitInfo';
 import { Skeleton } from '@/components/atoms/skeleton';
 import { Button } from '@/components/atoms/button';
-import { ArrowLeft, MapPin, Trophy, Timer } from 'lucide-react';
+import { LazyImage } from '@/components/atoms/LazyImage';
+import { Avatar } from '@/components/atoms/Avatar';
+import { getCircuitEnrichment, getDriverEnrichment } from '../../../utils/enrichmentData';
+import { ArrowLeft, MapPin, Trophy, Timer, Calendar, Link2 } from 'lucide-react';
 import './circuit-detail.scss';
 
 export const CircuitDetail: React.FC = () => {
@@ -19,6 +22,10 @@ export const CircuitDetail: React.FC = () => {
   const circuitInfo = useMemo(() => {
     return resultsData?.MRData?.CircuitTable?.Circuits?.[0];
   }, [resultsData]);
+
+  const enrichment = useMemo(() => {
+    return circuitId ? getCircuitEnrichment(circuitId) : undefined;
+  }, [circuitId]);
 
   const raceHistory = useMemo(() => {
     if (!resultsData?.MRData?.RaceTable?.Races) return [];
@@ -80,11 +87,32 @@ export const CircuitDetail: React.FC = () => {
           Back to Circuits
         </button>
         <div className="circuit-detail__title-section">
-          <h1 className="circuit-detail__title">{circuitInfo.circuitName}</h1>
-          <p className="circuit-detail__subtitle">
-            <MapPin size={14} className="circuit-detail__icon" />
-            {circuitInfo.Location?.locality}, {circuitInfo.Location?.country}
-          </p>
+          {enrichment?.wiki?.image && (
+            <LazyImage
+              src={enrichment.wiki.image}
+              alt={circuitInfo.circuitName}
+              className="circuit-detail__hero-image"
+              aspectRatio="21 / 9"
+              placeholderColor="rgba(15, 23, 42, 0.6)"
+            />
+          )}
+          <div className="circuit-detail__hero-content">
+            <h1 className="circuit-detail__title">{circuitInfo.circuitName}</h1>
+            <p className="circuit-detail__subtitle">
+              <MapPin size={14} className="circuit-detail__icon" />
+              {circuitInfo.Location?.locality}, {circuitInfo.Location?.country}
+              {enrichment?.wiki?.url && (
+                <a
+                  href={enrichment.wiki.url}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="circuit-detail__wiki-link"
+                >
+                  <Link2 size={12} /> Wikipedia
+                </a>
+              )}
+            </p>
+          </div>
         </div>
       </div>
 
@@ -115,6 +143,12 @@ export const CircuitDetail: React.FC = () => {
       <div className="circuit-detail__content">
         {activeTab === 'overview' && (
           <div className="circuit-detail__overview">
+            {enrichment?.wiki?.summary && (
+              <div className="circuit-detail__summary">
+                <p>{enrichment.wiki.summary}</p>
+              </div>
+            )}
+
             <CircuitInfo
               location={circuitInfo.Location}
               firstGrandPrix={
@@ -130,9 +164,17 @@ export const CircuitDetail: React.FC = () => {
               <div className="circuit-detail__recent">
                 <h3 className="circuit-detail__section-title">Most Recent Race</h3>
                 <div className="circuit-detail__recent-card">
-                  <div className="circuit-detail__recent-season">{raceHistory[0].season}</div>
-                  <div className="circuit-detail__recent-race">{raceHistory[0].raceName}</div>
+                  <div className="circuit-detail__recent-header">
+                    <div className="circuit-detail__recent-season">{raceHistory[0].season}</div>
+                    <div className="circuit-detail__recent-race">{raceHistory[0].raceName}</div>
+                  </div>
+                  {raceHistory[0].date && (
+                    <div className="circuit-detail__recent-date">
+                      <Calendar size={12} /> {raceHistory[0].date}
+                    </div>
+                  )}
                   <div className="circuit-detail__recent-winner">
+                    <Trophy size={14} className="circuit-detail__icon" />
                     Winner: {raceHistory[0].Results?.[0]?.Driver?.givenName}{' '}
                     {raceHistory[0].Results?.[0]?.Driver?.familyName}
                   </div>
@@ -220,13 +262,29 @@ export const CircuitDetail: React.FC = () => {
                   <Trophy size={24} className="circuit-detail__record-icon" />
                   <h4 className="circuit-detail__record-title">Most Wins at This Circuit</h4>
                   <div className="circuit-detail__record-list">
-                    {driverWins.map(([driverId, wins]: [string, number], idx: number) => (
-                      <div key={driverId} className="circuit-detail__record-item">
-                        <span className="circuit-detail__record-pos">{idx + 1}.</span>
-                        <span className="circuit-detail__record-driver">{driverId}</span>
-                        <span className="circuit-detail__record-count">{wins} wins</span>
-                      </div>
-                    ))}
+                    {driverWins.map(([driverId, wins]: [string, number], idx: number) => {
+                      const driverEnrich = getDriverEnrichment(driverId);
+                      const driverName = driverEnrich?.name || driverId;
+                      const driverNat = driverEnrich?.nationality || '';
+                      const driverImg = driverEnrich?.wiki?.image || undefined;
+                      return (
+                        <Link
+                          key={driverId}
+                          to={`/drivers/${driverId}`}
+                          className="circuit-detail__record-item"
+                        >
+                          <span className="circuit-detail__record-pos">{idx + 1}.</span>
+                          <Avatar
+                            name={driverName}
+                            nationality={driverNat}
+                            src={driverImg}
+                            size={28}
+                          />
+                          <span className="circuit-detail__record-driver">{driverName}</span>
+                          <span className="circuit-detail__record-count">{wins} wins</span>
+                        </Link>
+                      );
+                    })}
                   </div>
                 </div>
               </div>

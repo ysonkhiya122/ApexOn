@@ -15,7 +15,8 @@
     "test:coverage": "vitest run --coverage",
     "validate": "npm run typecheck && npm run lint && npm run test && npm run format:check",
     "format:check": "prettier --check .",
-    "format": "prettier --write ."
+    "format": "prettier --write .",
+    "fetch:enrichments": "node scripts/fetch-enrichments.mjs"
   },
   "dependencies": {
     "@reduxjs/toolkit": "^2.11.2",

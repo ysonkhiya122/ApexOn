@@ -1,0 +1,2148 @@
+[
+  {
+    "id": "adams",
+    "name": "Adams",
+    "nationality": "American",
+    "wikiTitle": "Adams_(constructor)",
+    "wiki": {
+      "title": "Adams (constructor)",
+      "summary": "Adams was an American racing car constructor named after Clyde Adams. Adams had left his native Texas and moved to Los Angeles at the age of 20. Adams started working for Harry Miller, and built a reputation as a first-class metalworker. When Miller's business collapsed in the aftermath of the Great Depression, Adams set up his own business. He worked on a range of Indianapolis 500 vehicles from 1930 to 1950, as well as several speedcars.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/B._Levrett_in_Adams_Offenhauser_Palmer_Special%2C_1950-05-30_Indianapolis_500.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Adams_(constructor)"
+    }
+  },
+  {
+    "id": "afm",
+    "name": "AFM",
+    "nationality": "German",
+    "wikiTitle": "Alex_von_Falkenhausen_Motorenbau",
+    "wiki": {
+      "title": "Alex von Falkenhausen Motorenbau",
+      "summary": "Alex von Falkenhausen Motorenbau (AFM) (but some sources claim the M stood for Munich) was a German racing car constructor. The team was started by Alexander von Falkenhausen, who was in the 1930s an important engineer in the development of BMW's model 328, along with Alfred Boning, Ernst Loof and Fritz Fiedler. The 328 was a dominant sports car in late 1930s Europe and winner of the 1940 Mille Miglia race in Brescia, Italy.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/AFM_badge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Alex_von_Falkenhausen_Motorenbau"
+    }
+  },
+  {
+    "id": "ags",
+    "name": "AGS",
+    "nationality": "French",
+    "wikiTitle": "Automobiles_Gonfaronnaises_Sportives",
+    "wiki": {
+      "title": "Automobiles Gonfaronnaises Sportives",
+      "summary": "Automobiles Gonfaronnaises Sportives was a small French racecar constructor that competed in various racing categories over a period of thirty years, including Formula One from 1986 to 1991.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/Automobiles_Gonfaronnaises_Sportives_%28France%29_1986-1981.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Automobiles_Gonfaronnaises_Sportives"
+    }
+  },
+  {
+    "id": "alfa",
+    "name": "Alfa Romeo",
+    "nationality": "Swiss",
+    "wikiTitle": "Alfa_Romeo_in_Formula_One",
+    "wiki": {
+      "title": "Alfa Romeo in Formula One",
+      "summary": "Italian motor manufacturer Alfa Romeo has participated multiple times in Formula One. The brand has competed in motor racing as both a constructor and engine supplier sporadically between 1950 and 1987, and later as a commercial partner between 2015 and 2023. The company's works drivers won the first two World Drivers' Championships in the pre-war Alfetta: Nino Farina in 1950 and Juan Manuel Fangio in 1951. Following these successes, Alfa Romeo withdrew from Formula One.",
+      "image": null,
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_in_Formula_One"
+    }
+  },
+  {
+    "id": "alphatauri",
+    "name": "AlphaTauri",
+    "nationality": "Italian",
+    "wikiTitle": "Scuderia_AlphaTauri",
+    "wiki": {
+      "title": "Scuderia AlphaTauri",
+      "summary": "Scuderia AlphaTauri S.p.A., commonly known as AlphaTauri, was an Italian Formula One racing team and constructor that competed from 2020 to 2023. It was one of two Formula One constructors owned by Austrian conglomerate Red Bull GmbH, the other being Red Bull Racing. The constructor was rebranded for the 2020 Formula One World Championship from \"Toro Rosso\" to \"AlphaTauri\" in order to promote Red Bull's AlphaTauri fashion brand. The team was rebranded as RB in 2024.",
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/09/Scuderia_Alpha-Tauri.svg/500px-Scuderia_Alpha-Tauri.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Scuderia_AlphaTauri"
+    }
+  },
+  {
+    "id": "alpine",
+    "name": "Alpine F1 Team",
+    "nationality": "French",
+    "wikiTitle": "Alpine_F1_Team",
+    "wiki": {
+      "title": "Alpine F1 Team",
+      "summary": "Alpine Racing Limited, currently racing as BWT Alpine Formula One Team for sponsorship reasons, is the name under which the Enstone-based Formula One team has been competing since the start of the 2021 Formula One World Championship. Formerly named Renault F1 Team and owned by the French automotive company Groupe Renault as well as Renault–Nissan–Mitsubishi Alliance, the team was rebranded for 2021 to promote Renault's sports car brand, Alpine, and continued to serve as Renault's works team, a position the team kept until Renault pulled out of Formula One at the end of 2025.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4a/BWT_Alpine_F1_Team_Logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Alpine_F1_Team"
+    }
+  },
+  {
+    "id": "alta",
+    "name": "Alta",
+    "nationality": "British",
+    "wikiTitle": "Alta_Car_and_Engineering_Company",
+    "wiki": {
+      "title": "Alta Car and Engineering Company",
+      "summary": "The Alta Car and Engineering Company was a British sports and racing car manufacturer, commonly known simply as Alta. Their cars contested five FIA World Championship races between 1950 and 1952, as well as Grand Prix events prior to this. They also supplied engines to a small number of other constructors, most notably the Connaught and HWM teams.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6b/1928_Alta_Supercharged_Sports_Prototype_HCC24.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Alta_Car_and_Engineering_Company"
+    }
+  },
+  {
+    "id": "amon",
+    "name": "Amon",
+    "nationality": "New Zealander",
+    "wikiTitle": "Chris_Amon_Racing",
+    "wiki": {
+      "title": "Chris Amon Racing",
+      "summary": "Chris Amon Racing, also known simply as Amon, was a Formula One team established by New Zealand driver Chris Amon. It competed as a privateer team in the 1966 Italian Grand Prix, then as a constructor in its own right in the 1974 Formula One season.",
+      "image": "https://upload.wikimedia.org/wikipedia/en/f/fc/Amon_%28Formula_One_team%29_%28logo%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Chris_Amon_Racing"
+    }
+  },
+  {
+    "id": "apollon",
+    "name": "Apollon",
+    "nationality": "Swiss",
+    "wikiTitle": "Apollon_(Formula_One)",
+    "wiki": {
+      "title": "Apollon (Formula One)",
+      "summary": "Apollon was a Formula One racing car constructor from Switzerland. The team participated in one Formula One World Championship Grand Prix but failed to qualify. The team was formed by Loris Kessel, who also drove for the team.",
+      "image": null,
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Apollon_(Formula_One)"
+    }
+  },
+  {
+    "id": "arrows",
+    "name": "Arrows",
+    "nationality": "British",
+    "wikiTitle": "Arrows_Grand_Prix_International",
+    "wiki": {
+      "title": "Arrows Grand Prix International",
+      "summary": "Arrows Grand Prix International was a British Formula One team active from 1978 to 2002. It was known as Footwork from 1991 to 1996.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/62/Arrows_Grand_Prix_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Arrows_Grand_Prix_International"
+    }
+  },
+  {
+    "id": "arzani-volpini",
+    "name": "Arzani-Volpini",
+    "nationality": "Italian",
+    "wikiTitle": "Arzani-Volpini",
+    "wiki": {
+      "title": "Arzani-Volpini",
+      "summary": "Arzani-Volpini was an Italian Formula One constructor, established by Gian Paolo Volpini and engine-builder Egidio Arzani.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Arzani-Volpini_%28Italy%29_1955.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Arzani-Volpini"
+    }
+  },
+  {
+    "id": "aston_martin",
+    "name": "Aston Martin",
+    "nationality": "British",
+    "wikiTitle": "Aston_Martin_in_Formula_One",
+    "wiki": {
+      "title": "Aston Martin in Formula One",
+      "summary": "Aston Martin is a British car manufacturer that has participated in Formula One in various iterations. The current team is represented by AMR GP Limited and is competing as Aston Martin Aramco F1 Team.",
+      "image": "https://upload.wikimedia.org/wikipedia/en/1/15/Aston_Martin_Aramco_2024_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Aston_Martin_in_Formula_One"
+    }
+  },
+  {
+    "id": "ats",
+    "name": "ATS",
+    "nationality": "Italian",
+    "wikiTitle": "ATS_Wheels",
+    "wiki": {
+      "title": "ATS Wheels",
+      "summary": "ATS is a German company that manufactures alloy wheels for road and racing cars. It is based in Bad Dürkheim near the Hockenheimring race circuit. ATS had a Formula One racing team that was active from 1977 to 1984. The company later acted as a main sponsor for the ATS Formel 3 Cup from 2003 until its last season in 2014.",
+      "image": null,
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/ATS_Wheels"
+    }
+  },
+  {
+    "id": "audi",
+    "name": "Audi",
+    "nationality": "German",
+    "wikiTitle": "Audi_in_Formula_One",
+    "wiki": null
+  },
+  {
+    "id": "bar",
+    "name": "BAR",
+    "nationality": "British",
+    "wikiTitle": "British_American_Racing",
+    "wiki": null
+  },
+  {
+    "id": "behra-porsche",
+    "name": "Behra-Porsche",
+    "nationality": "Italian",
+    "wikiTitle": "Behra-Porsche",
+    "wiki": null
+  },
+  {
+    "id": "bellasi",
+    "name": "Bellasi",
+    "nationality": "Swiss",
+    "wikiTitle": "Bellasi",
+    "wiki": {
+      "title": "Bellasi",
+      "summary": "Bellasi is a Swiss-Italian motorsport company specialized in manufacturing composite parts for racing cars. From 1970 to 1971 it was a Formula One constructor. They participated in six grands prix, entering a total of six cars, and also won the St. Ursanne-Les Rangiers and the Kerenzerberg Hillclimb with driver Silvio Moser.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Bellasi_%28Italy%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Bellasi"
+    }
+  },
+  {
+    "id": "benetton",
+    "name": "Benetton",
+    "nationality": "Italian",
+    "wikiTitle": "Benetton_Formula",
+    "wiki": null
+  },
+  {
+    "id": "bmw",
+    "name": "BMW",
+    "nationality": "German",
+    "wikiTitle": "BMW",
+    "wiki": {
+      "title": "BMW",
+      "summary": "Bayerische Motoren Werke AG, trading as BMW Group, is a German multinational conglomerate manufacturer of luxury vehicles and motorcycles headquartered in Munich, Germany. The moniker \"BMW\" first came into use when the German firm Rapp Motorenwerke changed its name to Bayerische Motoren Werke GmbH in 1917. Thereafter, in 1922, the name and assets of BMW GmbH were transferred to the aircraft manufacturer Bayerische Flugzeugwerke AG, thereby giving rise to the company known today as BMW AG.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Logo_BMW_Group_2021.svg/960px-Logo_BMW_Group_2021.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/BMW"
+    }
+  },
+  {
+    "id": "bmw_sauber",
+    "name": "BMW Sauber",
+    "nationality": "German",
+    "wikiTitle": "BMW_in_Formula_One",
+    "wiki": null
+  },
+  {
+    "id": "boro",
+    "name": "Boro",
+    "nationality": "Dutch",
+    "wikiTitle": "Boro_(Formula_One)",
+    "wiki": null
+  },
+  {
+    "id": "brabham",
+    "name": "Brabham",
+    "nationality": "British",
+    "wikiTitle": "Brabham",
+    "wiki": {
+      "title": "Brabham",
+      "summary": "Motor Racing Developments Ltd., commonly known as Brabham, was a British racing car manufacturer and Formula One racing team. It was founded in 1962 by the Australian driver Jack Brabham and the British-Australian designer Ron Tauranac. The team had a successful thirty-year history, winning four FIA Formula One World Drivers' Championships and two World Constructors' Championships.",
+      "image": "https://upload.wikimedia.org/wikipedia/en/5/53/Brabham91.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Brabham"
+    }
+  },
+  {
+    "id": "brabham-alfa_romeo",
+    "name": "Brabham-Alfa Romeo",
+    "nationality": "British",
+    "wikiTitle": "Brabham",
+    "wiki": {
+      "title": "Brabham",
+      "summary": "Motor Racing Developments Ltd., commonly known as Brabham, was a British racing car manufacturer and Formula One racing team. It was founded in 1962 by the Australian driver Jack Brabham and the British-Australian designer Ron Tauranac. The team had a successful thirty-year history, winning four FIA Formula One World Drivers' Championships and two World Constructors' Championships.",
+      "image": "https://upload.wikimedia.org/wikipedia/en/5/53/Brabham91.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Brabham"
+    }
+  },
+  {
+    "id": "brabham-brm",
+    "name": "Brabham-BRM",
+    "nationality": "British",
+    "wikiTitle": "Brabham",
+    "wiki": {
+      "title": "Brabham",
+      "summary": "Motor Racing Developments Ltd., commonly known as Brabham, was a British racing car manufacturer and Formula One racing team. It was founded in 1962 by the Australian driver Jack Brabham and the British-Australian designer Ron Tauranac. The team had a successful thirty-year history, winning four FIA Formula One World Drivers' Championships and two World Constructors' Championships.",
+      "image": "https://upload.wikimedia.org/wikipedia/en/5/53/Brabham91.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Brabham"
+    }
+  },
+  {
+    "id": "brabham-climax",
+    "name": "Brabham-Climax",
+    "nationality": "British",
+    "wikiTitle": "Brabham",
+    "wiki": {
+      "title": "Brabham",
+      "summary": "Motor Racing Developments Ltd., commonly known as Brabham, was a British racing car manufacturer and Formula One racing team. It was founded in 1962 by the Australian driver Jack Brabham and the British-Australian designer Ron Tauranac. The team had a successful thirty-year history, winning four FIA Formula One World Drivers' Championships and two World Constructors' Championships.",
+      "image": "https://upload.wikimedia.org/wikipedia/en/5/53/Brabham91.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Brabham"
+    }
+  },
+  {
+    "id": "brabham-ford",
+    "name": "Brabham-Ford",
+    "nationality": "British",
+    "wikiTitle": "Brabham",
+    "wiki": {
+      "title": "Brabham",
+      "summary": "Motor Racing Developments Ltd., commonly known as Brabham, was a British racing car manufacturer and Formula One racing team. It was founded in 1962 by the Australian driver Jack Brabham and the British-Australian designer Ron Tauranac. The team had a successful thirty-year history, winning four FIA Formula One World Drivers' Championships and two World Constructors' Championships.",
+      "image": "https://upload.wikimedia.org/wikipedia/en/5/53/Brabham91.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Brabham"
+    }
+  },
+  {
+    "id": "brabham-repco",
+    "name": "Brabham-Repco",
+    "nationality": "British",
+    "wikiTitle": "Brabham",
+    "wiki": {
+      "title": "Brabham",
+      "summary": "Motor Racing Developments Ltd., commonly known as Brabham, was a British racing car manufacturer and Formula One racing team. It was founded in 1962 by the Australian driver Jack Brabham and the British-Australian designer Ron Tauranac. The team had a successful thirty-year history, winning four FIA Formula One World Drivers' Championships and two World Constructors' Championships.",
+      "image": "https://upload.wikimedia.org/wikipedia/en/5/53/Brabham91.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Brabham"
+    }
+  },
+  {
+    "id": "brawn",
+    "name": "Brawn",
+    "nationality": "British",
+    "wikiTitle": "Brawn_GP",
+    "wiki": {
+      "title": "Brawn GP",
+      "summary": "Brawn GP was a Formula One constructor which competed in the 2009 Formula One World Championship, with drivers Jenson Button and Rubens Barrichello. The team was formed in 2009 by a management buyout led by Ross Brawn of the Honda Racing F1 Team, after Honda announced their withdrawal from the sport in December 2008 due to the 2008 financial crisis, while other teams like Toyota and BMW Sauber raced in F1 until the end of the 2009 season, also choosing to depart from the sport. The team is famous for its symbolic £1 sale from Hiroshi Oshima to Ross Brawn. The team started development of their car in early 2008, when still owned by Honda. The car was originally named the RA109 until the team rebranded to Brawn GP, to which the car was redesigned to fit the Mercedes engine and was subsequently renamed the BGP-001. For the 2009 season, Honda provided a $100 million budget, while Mercedes provided engines under a customer relationship. This evolved into a buyout of the team in November 2009 by Mercedes.",
+      "image": null,
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Brawn_GP"
+    }
+  },
+  {
+    "id": "brm",
+    "name": "BRM",
+    "nationality": "British",
+    "wikiTitle": "British_Racing_Motors",
+    "wiki": null
+  },
+  {
+    "id": "brm-ford",
+    "name": "BRM-Ford",
+    "nationality": "British",
+    "wikiTitle": "British_Racing_Motors",
+    "wiki": null
+  },
+  {
+    "id": "bromme",
+    "name": "Bromme",
+    "nationality": "American",
+    "wikiTitle": "Bromme",
+    "wiki": null
+  },
+  {
+    "id": "brp",
+    "name": "BRP",
+    "nationality": "British",
+    "wikiTitle": "British_Racing_Partnership",
+    "wiki": null
+  },
+  {
+    "id": "bugatti",
+    "name": "Bugatti",
+    "nationality": "French",
+    "wikiTitle": "Bugatti",
+    "wiki": {
+      "title": "Bugatti",
+      "summary": "Automobiles Ettore Bugatti was a French manufacturer of high-performance automobiles. The company was founded in 1909 in the then-German city of Molsheim, Alsace, by the Italian-born industrial designer Ettore Bugatti. The cars were known for their design beauty and numerous race victories. Famous Bugatti automobiles include the Type 35 Grand Prix cars, the Type 41 \"Royale\", the Type 57 \"Atlantic\" and the Type 55 sports car.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Bugatti_logo.svg/3840px-Bugatti_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Bugatti"
+    }
+  },
+  {
+    "id": "butterworth",
+    "name": "Aston Butterworth",
+    "nationality": "British",
+    "wikiTitle": "Aston_Butterworth",
+    "wiki": null
+  },
+  {
+    "id": "cadillac",
+    "name": "Cadillac F1 Team",
+    "nationality": "American",
+    "wikiTitle": "Cadillac_in_Formula_One",
+    "wiki": null
+  },
+  {
+    "id": "caterham",
+    "name": "Caterham",
+    "nationality": "Malaysian",
+    "wikiTitle": "Caterham_F1",
+    "wiki": {
+      "title": "Caterham F1",
+      "summary": "The Caterham F1 Team was a Malaysian, later British owned Formula One team based in the United Kingdom which raced under a Malaysian licence. The Caterham brand competed in the Formula One World Championship from 2012 to 2014, following the acquisition of British sportscar manufacturer Caterham Cars by former owner and team principal Tony Fernandes, forming the Caterham Group.",
+      "image": null,
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Caterham_F1"
+    }
+  },
+  {
+    "id": "cisitalia",
+    "name": "Cisitalia",
+    "nationality": "Italian",
+    "wikiTitle": "Cisitalia",
+    "wiki": {
+      "title": "Cisitalia",
+      "summary": "Cisitalia was an Italian sports and racing car brand named after \"Compagnia Industriale Sportiva Italia\", a business conglomerate founded in Turin in 1946 by industrialist and sportsman Piero Dusio. One of the most memorable cars manufactured by the company was the 202 GT from 1946, which earned praise for its design and sold about 170 units.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Emblem_Cisitalia.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Cisitalia"
+    }
+  },
+  {
+    "id": "coloni",
+    "name": "Coloni",
+    "nationality": "Italian",
+    "wikiTitle": "Scuderia_Coloni",
+    "wiki": {
+      "title": "Scuderia Coloni",
+      "summary": "Coloni Motorsport, also known as Scuderia Coloni, was an auto racing team from Italy. Founded by former racing driver Enzo Coloni in 1983, the team participated in Formula Three between 1983 and 1986, before racing in Formula One as Enzo Coloni Racing Car Systems between 1987 and 1991. They made 82 attempts to take part in a Formula One race but only qualified 14 times. After exiting Formula One, under the management of Enzo Coloni's son Paolo, the team was successful in Formula Three, Formula 3000 and GP2. Between 2006 and 2009 the team ran under the name of Fisichella Motor Sport, with support from Formula One driver Giancarlo Fisichella and his manager Enrico Zanarini.",
+      "image": "https://upload.wikimedia.org/wikipedia/en/9/93/Logo_scuderia_coloni.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Scuderia_Coloni"
+    }
+  },
+  {
+    "id": "connaught",
+    "name": "Connaught",
+    "nationality": "British",
+    "wikiTitle": "Connaught_Engineering",
+    "wiki": {
+      "title": "Connaught Engineering",
+      "summary": "Connaught Engineering, often referred to simply as Connaught, was a Formula One, Formula Two and other sports car divisions constructor from the United Kingdom. Their cars participated in 18 Grands Prix, entering a total of 52 races with their A, B, and C Type Formula 2 and Formula 1 Grand Prix Cars. They achieved 1 podium and scored 17 championship points. The name Connaught is said to derive from abbreviating Continental Autos, the garage in Send, Surrey, where the cars were built and which specialised in sales and repair of European sports cars such as Bugatti, but given the spelling may reference the Irish province of Connaught.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Connaught_badge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Connaught_Engineering"
+    }
+  },
+  {
+    "id": "connew",
+    "name": "Connew",
+    "nationality": "British",
+    "wikiTitle": "Connew",
+    "wiki": {
+      "title": "Connew",
+      "summary": "Connew Racing Team, commonly known as Connew, was a short lived British Formula One constructor. Founded in 1971 by Peter Connew, the team constructed a single car, the PC1. The first monococque had to be aborted due to a change in regulations and the second tub was known as PC2. However, record books show the car driven by Migault and others as PC1. The intent was to compete in the Formula One World Championship in 1972, but a lack of financial and technical resources meant that the car only managed to start in one championship race, the 1972 Austrian Grand Prix, with French driver François Migault at the wheel. Following the Austrian race, the car competed in a handful of non-championship races before being converted to meet Formula 5000 specifications for the 1973 season. The chassis was damaged beyond repair during the season finale at Brands Hatch and the team closed.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Connew_PC1_chassis_plate.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Connew"
+    }
+  },
+  {
+    "id": "cooper",
+    "name": "Cooper",
+    "nationality": "British",
+    "wikiTitle": "Cooper_Car_Company",
+    "wiki": {
+      "title": "Cooper Car Company",
+      "summary": "The Cooper Car Company was a British car manufacturer founded in December 1947 by Charles Cooper and his son John Cooper. Together with John's boyhood friend, Eric Brandon, they began by building racing cars in Charles's small garage in Surbiton, Surrey, England, in 1946. Through the 1950s and early 1960s they reached motor racing's highest levels as their mid-engined, single-seat cars competed in both Formula One and the Indianapolis 500, and their Mini Cooper dominated rally racing. The Cooper name lives on in the Cooper versions of the Mini production cars that are built in England, but is now owned and marketed by BMW.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Cooper_car_company.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Cooper_Car_Company"
+    }
+  },
+  {
+    "id": "cooper-alfa_romeo",
+    "name": "Cooper-Alfa Romeo",
+    "nationality": "British",
+    "wikiTitle": "Cooper_Car_Company",
+    "wiki": {
+      "title": "Cooper Car Company",
+      "summary": "The Cooper Car Company was a British car manufacturer founded in December 1947 by Charles Cooper and his son John Cooper. Together with John's boyhood friend, Eric Brandon, they began by building racing cars in Charles's small garage in Surbiton, Surrey, England, in 1946. Through the 1950s and early 1960s they reached motor racing's highest levels as their mid-engined, single-seat cars competed in both Formula One and the Indianapolis 500, and their Mini Cooper dominated rally racing. The Cooper name lives on in the Cooper versions of the Mini production cars that are built in England, but is now owned and marketed by BMW.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Cooper_car_company.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Cooper_Car_Company"
+    }
+  },
+  {
+    "id": "cooper-ats",
+    "name": "Cooper-ATS",
+    "nationality": "British",
+    "wikiTitle": "Cooper_Car_Company",
+    "wiki": {
+      "title": "Cooper Car Company",
+      "summary": "The Cooper Car Company was a British car manufacturer founded in December 1947 by Charles Cooper and his son John Cooper. Together with John's boyhood friend, Eric Brandon, they began by building racing cars in Charles's small garage in Surbiton, Surrey, England, in 1946. Through the 1950s and early 1960s they reached motor racing's highest levels as their mid-engined, single-seat cars competed in both Formula One and the Indianapolis 500, and their Mini Cooper dominated rally racing. The Cooper name lives on in the Cooper versions of the Mini production cars that are built in England, but is now owned and marketed by BMW.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Cooper_car_company.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Cooper_Car_Company"
+    }
+  },
+  {
+    "id": "cooper-borgward",
+    "name": "Cooper-Borgward",
+    "nationality": "British",
+    "wikiTitle": "Cooper_Car_Company",
+    "wiki": {
+      "title": "Cooper Car Company",
+      "summary": "The Cooper Car Company was a British car manufacturer founded in December 1947 by Charles Cooper and his son John Cooper. Together with John's boyhood friend, Eric Brandon, they began by building racing cars in Charles's small garage in Surbiton, Surrey, England, in 1946. Through the 1950s and early 1960s they reached motor racing's highest levels as their mid-engined, single-seat cars competed in both Formula One and the Indianapolis 500, and their Mini Cooper dominated rally racing. The Cooper name lives on in the Cooper versions of the Mini production cars that are built in England, but is now owned and marketed by BMW.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Cooper_car_company.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Cooper_Car_Company"
+    }
+  },
+  {
+    "id": "cooper-brm",
+    "name": "Cooper-BRM",
+    "nationality": "British",
+    "wikiTitle": "Cooper_Car_Company",
+    "wiki": {
+      "title": "Cooper Car Company",
+      "summary": "The Cooper Car Company was a British car manufacturer founded in December 1947 by Charles Cooper and his son John Cooper. Together with John's boyhood friend, Eric Brandon, they began by building racing cars in Charles's small garage in Surbiton, Surrey, England, in 1946. Through the 1950s and early 1960s they reached motor racing's highest levels as their mid-engined, single-seat cars competed in both Formula One and the Indianapolis 500, and their Mini Cooper dominated rally racing. The Cooper name lives on in the Cooper versions of the Mini production cars that are built in England, but is now owned and marketed by BMW.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Cooper_car_company.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Cooper_Car_Company"
+    }
+  },
+  {
+    "id": "cooper-castellotti",
+    "name": "Cooper-Castellotti",
+    "nationality": "British",
+    "wikiTitle": "Cooper_Car_Company",
+    "wiki": {
+      "title": "Cooper Car Company",
+      "summary": "The Cooper Car Company was a British car manufacturer founded in December 1947 by Charles Cooper and his son John Cooper. Together with John's boyhood friend, Eric Brandon, they began by building racing cars in Charles's small garage in Surbiton, Surrey, England, in 1946. Through the 1950s and early 1960s they reached motor racing's highest levels as their mid-engined, single-seat cars competed in both Formula One and the Indianapolis 500, and their Mini Cooper dominated rally racing. The Cooper name lives on in the Cooper versions of the Mini production cars that are built in England, but is now owned and marketed by BMW.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Cooper_car_company.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Cooper_Car_Company"
+    }
+  },
+  {
+    "id": "cooper-climax",
+    "name": "Cooper-Climax",
+    "nationality": "British",
+    "wikiTitle": "Cooper_Car_Company",
+    "wiki": {
+      "title": "Cooper Car Company",
+      "summary": "The Cooper Car Company was a British car manufacturer founded in December 1947 by Charles Cooper and his son John Cooper. Together with John's boyhood friend, Eric Brandon, they began by building racing cars in Charles's small garage in Surbiton, Surrey, England, in 1946. Through the 1950s and early 1960s they reached motor racing's highest levels as their mid-engined, single-seat cars competed in both Formula One and the Indianapolis 500, and their Mini Cooper dominated rally racing. The Cooper name lives on in the Cooper versions of the Mini production cars that are built in England, but is now owned and marketed by BMW.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Cooper_car_company.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Cooper_Car_Company"
+    }
+  },
+  {
+    "id": "cooper-ferrari",
+    "name": "Cooper-Ferrari",
+    "nationality": "British",
+    "wikiTitle": "Cooper_Car_Company",
+    "wiki": {
+      "title": "Cooper Car Company",
+      "summary": "The Cooper Car Company was a British car manufacturer founded in December 1947 by Charles Cooper and his son John Cooper. Together with John's boyhood friend, Eric Brandon, they began by building racing cars in Charles's small garage in Surbiton, Surrey, England, in 1946. Through the 1950s and early 1960s they reached motor racing's highest levels as their mid-engined, single-seat cars competed in both Formula One and the Indianapolis 500, and their Mini Cooper dominated rally racing. The Cooper name lives on in the Cooper versions of the Mini production cars that are built in England, but is now owned and marketed by BMW.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Cooper_car_company.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Cooper_Car_Company"
+    }
+  },
+  {
+    "id": "cooper-ford",
+    "name": "Cooper-Ford",
+    "nationality": "British",
+    "wikiTitle": "Cooper_Car_Company",
+    "wiki": {
+      "title": "Cooper Car Company",
+      "summary": "The Cooper Car Company was a British car manufacturer founded in December 1947 by Charles Cooper and his son John Cooper. Together with John's boyhood friend, Eric Brandon, they began by building racing cars in Charles's small garage in Surbiton, Surrey, England, in 1946. Through the 1950s and early 1960s they reached motor racing's highest levels as their mid-engined, single-seat cars competed in both Formula One and the Indianapolis 500, and their Mini Cooper dominated rally racing. The Cooper name lives on in the Cooper versions of the Mini production cars that are built in England, but is now owned and marketed by BMW.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Cooper_car_company.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Cooper_Car_Company"
+    }
+  },
+  {
+    "id": "cooper-maserati",
+    "name": "Cooper-Maserati",
+    "nationality": "British",
+    "wikiTitle": "Cooper_Car_Company",
+    "wiki": {
+      "title": "Cooper Car Company",
+      "summary": "The Cooper Car Company was a British car manufacturer founded in December 1947 by Charles Cooper and his son John Cooper. Together with John's boyhood friend, Eric Brandon, they began by building racing cars in Charles's small garage in Surbiton, Surrey, England, in 1946. Through the 1950s and early 1960s they reached motor racing's highest levels as their mid-engined, single-seat cars competed in both Formula One and the Indianapolis 500, and their Mini Cooper dominated rally racing. The Cooper name lives on in the Cooper versions of the Mini production cars that are built in England, but is now owned and marketed by BMW.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Cooper_car_company.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Cooper_Car_Company"
+    }
+  },
+  {
+    "id": "cooper-osca",
+    "name": "Cooper-OSCA",
+    "nationality": "British",
+    "wikiTitle": "Cooper_Car_Company",
+    "wiki": {
+      "title": "Cooper Car Company",
+      "summary": "The Cooper Car Company was a British car manufacturer founded in December 1947 by Charles Cooper and his son John Cooper. Together with John's boyhood friend, Eric Brandon, they began by building racing cars in Charles's small garage in Surbiton, Surrey, England, in 1946. Through the 1950s and early 1960s they reached motor racing's highest levels as their mid-engined, single-seat cars competed in both Formula One and the Indianapolis 500, and their Mini Cooper dominated rally racing. The Cooper name lives on in the Cooper versions of the Mini production cars that are built in England, but is now owned and marketed by BMW.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Cooper_car_company.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Cooper_Car_Company"
+    }
+  },
+  {
+    "id": "dallara",
+    "name": "Dallara",
+    "nationality": "Italian",
+    "wikiTitle": "Dallara",
+    "wiki": {
+      "title": "Dallara",
+      "summary": "Dallara Group S.r.l. is an Italian multinational manufacturer of racing cars. Founded in 1972 by Giampaolo Dallara, Dallara is the sole manufacturer of racing cars for the IndyCar Series, Indy NXT, FIA Formula 2, FIA Formula 3 and Super Formula Championships. The company also produces cars for endurance races such as the 24 Hours of Le Mans and the 24 Hours of Daytona.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Bruno_Senna_2006_Australian_Grand_Prix-3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Dallara"
+    }
+  },
+  {
+    "id": "de_tomaso-alfa_romeo",
+    "name": "De Tomaso-Alfa Romeo",
+    "nationality": "Italian",
+    "wikiTitle": "De_Tomaso",
+    "wiki": {
+      "title": "De Tomaso",
+      "summary": "De Tomaso Automobili Ltd. is an Italian car-manufacturing company. It was founded in 1959 by the Argentine Alejandro de Tomaso in Modena. It originally produced various sports prototypes and auto racing vehicles, including a Formula One car for Frank Williams Racing Cars in 1970. Most of the automaker's funding came from Amory Haskell Jr.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Detomaso_automobili_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/De_Tomaso"
+    }
+  },
+  {
+    "id": "de_tomaso-ferrari",
+    "name": "De Tomaso-Ferrari",
+    "nationality": "Italian",
+    "wikiTitle": "De_Tomaso",
+    "wiki": {
+      "title": "De Tomaso",
+      "summary": "De Tomaso Automobili Ltd. is an Italian car-manufacturing company. It was founded in 1959 by the Argentine Alejandro de Tomaso in Modena. It originally produced various sports prototypes and auto racing vehicles, including a Formula One car for Frank Williams Racing Cars in 1970. Most of the automaker's funding came from Amory Haskell Jr.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Detomaso_automobili_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/De_Tomaso"
+    }
+  },
+  {
+    "id": "de_tomaso-osca",
+    "name": "De Tomaso-Osca",
+    "nationality": "Italian",
+    "wikiTitle": "De_Tomaso",
+    "wiki": {
+      "title": "De Tomaso",
+      "summary": "De Tomaso Automobili Ltd. is an Italian car-manufacturing company. It was founded in 1959 by the Argentine Alejandro de Tomaso in Modena. It originally produced various sports prototypes and auto racing vehicles, including a Formula One car for Frank Williams Racing Cars in 1970. Most of the automaker's funding came from Amory Haskell Jr.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Detomaso_automobili_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/De_Tomaso"
+    }
+  },
+  {
+    "id": "deidt",
+    "name": "Deidt",
+    "nationality": "American",
+    "wikiTitle": "Emil_Diedt",
+    "wiki": {
+      "title": "Emil Diedt",
+      "summary": "Emil Albert Diedt was an American race car builder. He specialized in body-building and metalwork, and his chassis won the Indianapolis 500 in 1947 and 1948 with Mauri Rose, and in 1949 with Bill Holland. Diedt's cars ran with Offenhauser engines, and the three victories were the only major American open-wheel racing (AAA) wins for him.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Indianapolis_Motor_Speedway_Museum_May_2026_38_%28Mauri_Rose%27s_1947-1948_Blue_Crown_Spark_Plug_Special_Deidt%29.jpg/3840px-Indianapolis_Motor_Speedway_Museum_May_2026_38_%28Mauri_Rose%27s_1947-1948_Blue_Crown_Spark_Plug_Special_Deidt%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Emil_Diedt"
+    }
+  },
+  {
+    "id": "del_roy",
+    "name": "Del Roy",
+    "nationality": "American",
+    "wikiTitle": "Frank_DelRoy",
+    "wiki": {
+      "title": "Frank DelRoy",
+      "summary": "Frank Jerry DelRoy was an American auto racing official and race car builder.",
+      "image": null,
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Frank_DelRoy"
+    }
+  },
+  {
+    "id": "derrington",
+    "name": "Derrington",
+    "nationality": "British",
+    "wikiTitle": "Derrington-Francis",
+    "wiki": {
+      "title": "Derrington-Francis",
+      "summary": "Derrington-Francis Racing Team was a short-lived Formula One team from Britain. It was founded by Stirling Moss' former chief mechanic, Alf Francis, and engine tuner Vic Derrington, acquiring an old Automobili Turismo e Sport Tipo 100 car after the ATS operation had closed in 1963. The car, named the Derrington-Francis ATS after the team's founders, featured a spaceframe chassis, a short wheelbase and square-shaped aluminium body panels.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Derrington_Francis-ATS%2C_BRM_Celebration_Day%2C_Bourne%2C_Lincolnshire%2C_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Derrington-Francis"
+    }
+  },
+  {
+    "id": "dunn",
+    "name": "Dunn",
+    "nationality": "American",
+    "wikiTitle": "Dunn_Engineering",
+    "wiki": {
+      "title": "Dunn Engineering",
+      "summary": "Dunn Engineering was an auto racing team which participated in Championship car racing from 1956 through 1964. The team was owned by engineer Harold Dunn, and based in Detroit, Michigan.",
+      "image": null,
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Dunn_Engineering"
+    }
+  },
+  {
+    "id": "eagle",
+    "name": "Eagle",
+    "nationality": "American",
+    "wikiTitle": "All_American_Racers",
+    "wiki": {
+      "title": "All American Racers",
+      "summary": "All American Racers is an American-licensed auto racing team and constructor based in Santa Ana, California. Founded by Dan Gurney and Carroll Shelby in 1964, All American Racers initially participated in American sports car and Champ Car races as well as international Formula One events with cars named Eagle. The Formula One team, based in the United Kingdom and using British-built Weslake engines was named Anglo American Racers. Under team manager Bill Dunne they set up shop in Rye, East Sussex. The team were adjacent to Harry Weslake's engine development plant and half a mile from Elva cars. They participated in 25 Grands Prix, entering a total of 34 cars.",
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/5/55/Anglo_American_Racers_logo.svg/250px-Anglo_American_Racers_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/All_American_Racers"
+    }
+  },
+  {
+    "id": "eagle-climax",
+    "name": "Eagle-Climax",
+    "nationality": "American",
+    "wikiTitle": "All_American_Racers",
+    "wiki": {
+      "title": "All American Racers",
+      "summary": "All American Racers is an American-licensed auto racing team and constructor based in Santa Ana, California. Founded by Dan Gurney and Carroll Shelby in 1964, All American Racers initially participated in American sports car and Champ Car races as well as international Formula One events with cars named Eagle. The Formula One team, based in the United Kingdom and using British-built Weslake engines was named Anglo American Racers. Under team manager Bill Dunne they set up shop in Rye, East Sussex. The team were adjacent to Harry Weslake's engine development plant and half a mile from Elva cars. They participated in 25 Grands Prix, entering a total of 34 cars.",
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/5/55/Anglo_American_Racers_logo.svg/250px-Anglo_American_Racers_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/All_American_Racers"
+    }
+  },
+  {
+    "id": "eagle-weslake",
+    "name": "Eagle-Weslake",
+    "nationality": "American",
+    "wikiTitle": "All_American_Racers",
+    "wiki": {
+      "title": "All American Racers",
+      "summary": "All American Racers is an American-licensed auto racing team and constructor based in Santa Ana, California. Founded by Dan Gurney and Carroll Shelby in 1964, All American Racers initially participated in American sports car and Champ Car races as well as international Formula One events with cars named Eagle. The Formula One team, based in the United Kingdom and using British-built Weslake engines was named Anglo American Racers. Under team manager Bill Dunne they set up shop in Rye, East Sussex. The team were adjacent to Harry Weslake's engine development plant and half a mile from Elva cars. They participated in 25 Grands Prix, entering a total of 34 cars.",
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/5/55/Anglo_American_Racers_logo.svg/250px-Anglo_American_Racers_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/All_American_Racers"
+    }
+  },
+  {
+    "id": "elder",
+    "name": "Elder",
+    "nationality": "American",
+    "wikiTitle": "Edgar_Elder",
+    "wiki": {
+      "title": "Edgar Elder",
+      "summary": "Edgar Elder was an American race car driver and racing car builder. A car built by Elder competed in one FIA World Championship race - the 1959 Indianapolis 500.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/38/Edgar_Elder_1951.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Edgar_Elder"
+    }
+  },
+  {
+    "id": "emeryson",
+    "name": "Emeryson",
+    "nationality": "British",
+    "wikiTitle": "Emeryson",
+    "wiki": {
+      "title": "Emeryson",
+      "summary": "Emeryson was a Formula One constructor briefly in 1956, and then again briefly in 1961 and 1962.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Emeryson_car_badge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Emeryson"
+    }
+  },
+  {
+    "id": "emw",
+    "name": "EMW",
+    "nationality": "East German",
+    "wikiTitle": "Eisenacher_Motorenwerk",
+    "wiki": {
+      "title": "Eisenacher Motorenwerk",
+      "summary": "Eisenacher Motorenwerk (EMW) was an East German manufacturer of automobiles and motorcycles based in Eisenach. EMW also entered Formula One as a constructor in 1953, but participated in only one race, the 1953 German Grand Prix. The car retired after 12 laps with exhaust problems.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Eisenacher_Motorenwerk.svg/960px-Eisenacher_Motorenwerk.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Eisenacher_Motorenwerk"
+    }
+  },
+  {
+    "id": "enb",
+    "name": "ENB",
+    "nationality": "Belgian",
+    "wikiTitle": "Écurie_Nationale_Belge",
+    "wiki": {
+      "title": "Écurie Nationale Belge",
+      "summary": "Écurie Nationale Belge was a Formula One and sportscar racing team in the 1950s and 1960s, which was formed through a merger of Jacques Swaters' Écurie Francorchamps and Johnny Claes' Écurie Belge. However, Écurie Francorchamps remained active independently, entering works and privately owned Ferraris.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3b/1961_Emeryson-Climax_at_the_2018_Historic_Grand_Prix_of_Monaco.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/%C3%89curie_Nationale_Belge"
+    }
+  },
+  {
+    "id": "ensign",
+    "name": "Ensign",
+    "nationality": "British",
+    "wikiTitle": "Ensign_Racing",
+    "wiki": {
+      "title": "Ensign Racing",
+      "summary": "Ensign was a Formula One constructor from Britain. They participated in 133 grands prix, entering a total of 155 cars. Ensign scored 19 championship points and no podium finishes. The best result was a 4th place at the 1981 Brazilian Grand Prix by Marc Surer, who also took fastest lap of the race.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Ensign_team_logo_from_the_N180%2C_Silverstone_Classic%2C_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Ensign_Racing"
+    }
+  },
+  {
+    "id": "epperly",
+    "name": "Epperly",
+    "nationality": "American",
+    "wikiTitle": "Epperly",
+    "wiki": null
+  },
+  {
+    "id": "era",
+    "name": "ERA",
+    "nationality": "British",
+    "wikiTitle": "English_Racing_Automobiles",
+    "wiki": {
+      "title": "English Racing Automobiles",
+      "summary": "English Racing Automobiles (ERA) was a British racing car manufacturer active from 1933 to 1954.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/43/ERA_R6B_Donington_2007.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/English_Racing_Automobiles"
+    }
+  },
+  {
+    "id": "eurobrun",
+    "name": "Euro Brun",
+    "nationality": "Italian",
+    "wikiTitle": "EuroBrun",
+    "wiki": {
+      "title": "EuroBrun",
+      "summary": "EuroBrun Racing was a Swiss-Italian Formula One constructor based in Senago, Milan, Italy. They participated in 46 Grands Prix between 1988 and 1990, with an Italian license, entering a total of 76 cars.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/02/EurobrunER189_RaceHistoryOnTrack_HH2011.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/EuroBrun"
+    }
+  },
+  {
+    "id": "ewing",
+    "name": "Ewing",
+    "nationality": "American",
+    "wikiTitle": "Wayne_Ewing",
+    "wiki": {
+      "title": "Wayne Ewing",
+      "summary": "Albert Wayne Ewing was an American race car builder. Ewing started as engineer on drag-racers, before joining as a metal-working engineer on the Indy car team assembled by A. J. Watson. Ewing occasionally branched out as an independent builder, and his cars competed in several Indianapolis 500s. Notably, Eddie Sachs qualified on the pole for the 1960 Indianapolis 500 driving a Ewing-constructed car.",
+      "image": "https://upload.wikimedia.org/wikipedia/en/1/11/A_J_Watson_Wayne_Ewing.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Wayne_Ewing"
+    }
+  },
+  {
+    "id": "ferguson",
+    "name": "Ferguson",
+    "nationality": "British",
+    "wikiTitle": "Ferguson_Research",
+    "wiki": {
+      "title": "Ferguson Research",
+      "summary": "\n\nHarry Ferguson Research Limited was a British company founded by Harry Ferguson who was mostly known as \"the father of the modern farm tractor\". He was also a pioneer aviator, becoming one of the first to build and fly his own aeroplane in Ireland, and also went on to develop four-wheel drive systems for cars including pioneering their use in Formula One racing cars. The company was based in Siskin Drive, in Coventry, England.",
+      "image": null,
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Ferguson_Research"
+    }
+  },
+  {
+    "id": "ferrari",
+    "name": "Ferrari",
+    "nationality": "Italian",
+    "wikiTitle": "Scuderia_Ferrari",
+    "wiki": {
+      "title": "Scuderia Ferrari",
+      "summary": "Ferrari S.p.A, competing as Scuderia Ferrari HP, is the racing division of luxury Italian auto manufacturer Ferrari and the racing team that competes in Formula One racing. The team is also known by the nickname \"the Prancing Horse\", in reference to their logo. It is the oldest surviving and most successful Formula One team, having competed in every World Championship since 1950.",
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/df/Scuderia_Ferrari_HP_logo_24.svg/960px-Scuderia_Ferrari_HP_logo_24.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Scuderia_Ferrari"
+    }
+  },
+  {
+    "id": "fittipaldi",
+    "name": "Fittipaldi",
+    "nationality": "Brazilian",
+    "wikiTitle": "Fittipaldi_Automotive",
+    "wiki": {
+      "title": "Fittipaldi Automotive",
+      "summary": "Fittipaldi Automotive was a Formula One racing team and constructor that competed from 1975 to 1982. The cars were officially called Copersucar until the end of 1979 and Fittipaldi from the beginning of 1980 onwards. It was the only Formula One team to have been based in Brazil. The team was formed during 1974 by racing driver Wilson Fittipaldi and his younger brother, double world champion Emerson, with money from the Brazilian sugar and alcohol cooperative Copersucar. The team raced under a Brazilian licence. Emerson Fittipaldi became a driver for the team in 1976 after leaving McLaren, but was unable to replicate his earlier success with the family-owned team. Future world champion Keke Rosberg took his first podium finish in Formula One with the team.",
+      "image": null,
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Fittipaldi_Automotive"
+    }
+  },
+  {
+    "id": "fondmetal",
+    "name": "Fondmetal",
+    "nationality": "Italian",
+    "wikiTitle": "Fondmetal",
+    "wiki": {
+      "title": "Fondmetal",
+      "summary": "Fondmetal S.p.A. is an Italian manufacturer of alloy wheels, founded in 1972 by Gabriele Rumi.",
+      "image": "https://upload.wikimedia.org/wikipedia/en/a/a8/Fondmetal.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Fondmetal"
+    }
+  },
+  {
+    "id": "footwork",
+    "name": "Footwork",
+    "nationality": "British",
+    "wikiTitle": "Footwork_Arrows",
+    "wiki": {
+      "title": "Footwork Arrows",
+      "summary": "Footwork Arrows was a British Formula One motor racing team which competed from 1991 to 1996. Japanese businessman Wataru Ohashi, who was the president of Footwork Express Co., Ltd., a Japanese logistics company, began investing heavily in the Arrows team in 1990, the deal including requiring the cars to display the Footwork logo prominently. The team was officially renamed Footwork in 1991, and secured a deal to race with Porsche engines. Results were poorer than expected, and after just six races, Footwork dropped the Porsche engines and continued with Hart-built Ford engines.",
+      "image": "https://upload.wikimedia.org/wikipedia/en/3/36/Footwork_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Footwork_Arrows"
+    }
+  },
+  {
+    "id": "force_india",
+    "name": "Force India",
+    "nationality": "Indian",
+    "wikiTitle": "Racing_Point_Force_India",
+    "wiki": {
+      "title": "Racing Point Force India",
+      "summary": "Racing Point Force India Formula One Team was the title under which Racing Point UK made a late entry into the 2018 Formula One World Championship. The team used the constructor name \"Force India\", competed under a British licence and was based in Silverstone, United Kingdom.",
+      "image": null,
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Racing_Point_Force_India"
+    }
+  },
+  {
+    "id": "forti",
+    "name": "Forti",
+    "nationality": "Italian",
+    "wikiTitle": "Forti",
+    "wiki": {
+      "title": "Forti",
+      "summary": "Forti Corse, commonly known as Forti, was an Italian motor racing team chiefly known for its brief and unsuccessful involvement in Formula One in the mid-1990s. It was established in the late 1970s and competed in lower formulae for two decades. The team's successes during this period included four Drivers' Championships in Italian Formula Three during the 1980s, and race wins in the International Formula 3000 championship, in which it competed from 1987 to 1994. From 1992, team co-founder Guido Forti developed a relationship with the wealthy Brazilian businessman Abílio dos Santos Diniz that gave Diniz's racing driver son, Pedro, a permanent seat in the team and the outfit a sufficiently high budget to consider entering Formula One.",
+      "image": "https://upload.wikimedia.org/wikipedia/en/a/a8/Forti_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Forti"
+    }
+  },
+  {
+    "id": "frazer_nash",
+    "name": "Frazer Nash",
+    "nationality": "British",
+    "wikiTitle": "Frazer_Nash",
+    "wiki": null
+  },
+  {
+    "id": "fry",
+    "name": "Fry",
+    "nationality": "British",
+    "wikiTitle": "Fry_(racing_team)",
+    "wiki": null
+  },
+  {
+    "id": "gilby",
+    "name": "Gilby",
+    "nationality": "British",
+    "wikiTitle": "Gilby",
+    "wiki": null
+  },
+  {
+    "id": "gordini",
+    "name": "Gordini",
+    "nationality": "French",
+    "wikiTitle": "Gordini",
+    "wiki": null
+  },
+  {
+    "id": "haas",
+    "name": "Haas F1 Team",
+    "nationality": "American",
+    "wikiTitle": "Haas_F1_Team",
+    "wiki": null
+  },
+  {
+    "id": "hall",
+    "name": "Hall",
+    "nationality": "American",
+    "wikiTitle": "Hall_(constructor)",
+    "wiki": null
+  },
+  {
+    "id": "hesketh",
+    "name": "Hesketh",
+    "nationality": "British",
+    "wikiTitle": "Hesketh_Racing",
+    "wiki": {
+      "title": "Hesketh Racing",
+      "summary": "Hesketh Racing was a Formula One constructor from the United Kingdom, which competed from 1973 to 1978. The team competed in 52 World Championship Grands Prix, winning one and achieving eight further podium finishes. Its best placing in the World Constructors' Championship was fourth in 1975. Hesketh gave James Hunt his Formula One debut, and he brought the team most of its success, and only win. Alan Jones also began his Formula One career in a privately entered Hesketh.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/79/Hesketh_%22teddy_bear%22_logo_used_in_1974_and_1975.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Hesketh_Racing"
+    }
+  },
+  {
+    "id": "hill",
+    "name": "Embassy Hill",
+    "nationality": "British",
+    "wikiTitle": "Embassy_Hill",
+    "wiki": {
+      "title": "Embassy Hill",
+      "summary": "Embassy Racing With Graham Hill, commonly abbreviated to Embassy Hill, was a short-lived Formula One team started by two-time Formula One World Champion Graham Hill. The team debuted in 1973 with a customer Shadow DN1 car, and began racing as a constructor with its own chassis in 1975. The team had limited success in three seasons of racing, but everything was cut short by the death of Hill, Tony Brise and some of the team's top personnel in the crash of a light aircraft in the autumn before the 1976 season. The team was sponsored by Imperial Tobacco's Embassy cigarette brand and ran under various names during its time.",
+      "image": null,
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Embassy_Hill"
+    }
+  },
+  {
+    "id": "honda",
+    "name": "Honda",
+    "nationality": "Japanese",
+    "wikiTitle": "Honda_in_Formula_One",
+    "wiki": {
+      "title": "Honda in Formula One",
+      "summary": "The Japanese automotive manufacturer Honda has participated in Formula One, as an engine manufacturer and team owner, for various periods since 1964. Since 2015, they have been active as engine manufacturers of the RA Series Hybrid power units which were in use for Red Bull Racing from 2019 till 2025 despite formal retreat of Honda after 2021. Since 2026, the Honda engines power Aston Martin.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Honda_new_h_mark.svg/1920px-Honda_new_h_mark.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Honda_in_Formula_One"
+    }
+  },
+  {
+    "id": "hrt",
+    "name": "HRT",
+    "nationality": "Spanish",
+    "wikiTitle": "HRT_Formula_1_Team",
+    "wiki": {
+      "title": "HRT Formula 1 Team",
+      "summary": "HRT Formula 1 Team, formerly known as Campos Meta 1 and Hispania Racing, was a Spanish Formula One team founded by former driver Adrián Campos. It was sold to José Ramón Carabante before its debut in 2010, and then to investment group Thesan Capital in July 2011. It was the first Spanish team to race in Formula One; a previous effort known as \"Bravo F1\" failed to enter the sport in 1993.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/HRT_F1_TEAM_2012.svg/1920px-HRT_F1_TEAM_2012.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/HRT_Formula_1_Team"
+    }
+  },
+  {
+    "id": "hwm",
+    "name": "HWM",
+    "nationality": "British",
+    "wikiTitle": "Hersham_and_Walton_Motors",
+    "wiki": {
+      "title": "Hersham and Walton Motors",
+      "summary": "Hersham and Walton Motors (HWM) is the world's longest established Aston Martin business, having acquired the franchise in 1951. As a racing car constructor, HWM competed in Formula One and Formula Two, and in sports car racing.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/HWM_badge%2C_Shelsey_Walsh_2025.jpg/3840px-HWM_badge%2C_Shelsey_Walsh_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Hersham_and_Walton_Motors"
+    }
+  },
+  {
+    "id": "iso_marlboro",
+    "name": "Iso Marlboro",
+    "nationality": "British",
+    "wikiTitle": "Frank_Williams_Racing_Cars",
+    "wiki": {
+      "title": "Frank Williams Racing Cars",
+      "summary": "Frank Williams Racing Cars was a British Formula One team and constructor.",
+      "image": "https://upload.wikimedia.org/wikipedia/en/3/3b/Frank_Williams_Racing_Cars_Historical_logo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Frank_Williams_Racing_Cars"
+    }
+  },
+  {
+    "id": "jaguar",
+    "name": "Jaguar",
+    "nationality": "British",
+    "wikiTitle": "Jaguar_Racing",
+    "wiki": null
+  },
+  {
+    "id": "jbw",
+    "name": "JBW",
+    "nationality": "British",
+    "wikiTitle": "JBW",
+    "wiki": {
+      "title": "JBW",
+      "summary": "JBW Cars was a British racing car manufacturer in the late 1950s, who were a Formula One constructor from 1959 to 1961.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ad/JBW_Type_1_at_Goodwood_Revival_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/JBW"
+    }
+  },
+  {
+    "id": "jordan",
+    "name": "Jordan",
+    "nationality": "Irish",
+    "wikiTitle": "Jordan_Grand_Prix",
+    "wiki": {
+      "title": "Jordan Grand Prix",
+      "summary": "Jordan Grand Prix was a Formula One constructor that competed from 1991 to 2005. The team was named after Irish businessman and founder Eddie Jordan (1948–2025) and was based at Silverstone, England, but raced with an Irish licence.",
+      "image": null,
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Jordan_Grand_Prix"
+    }
+  },
+  {
+    "id": "kauhsen",
+    "name": "Kauhsen",
+    "nationality": "German",
+    "wikiTitle": "Kauhsen",
+    "wiki": {
+      "title": "Kauhsen",
+      "summary": "Kauhsen was a Formula One constructor from Germany, founded by former sportscar driver Willi Kauhsen.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9c/1975_Monza_1000Kms_-_WKRT%27s_Alfa_Romeo_33TT12_with_Autodelta_mechanics.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Kauhsen"
+    }
+  },
+  {
+    "id": "klenk",
+    "name": "Klenk",
+    "nationality": "German",
+    "wikiTitle": "Klenk",
+    "wiki": {
+      "title": "Klenk",
+      "summary": "The Klenk-Meteor was a racing car which competed in the 1954 German Grand Prix. The car was based on the established German marque of Veritas which was active between 1948 and 1953. Veritas is chiefly remembered as a manufacturer of sports cars and successful Formula Two racing cars. The company closed when its founder, Ernst Loof, became ill. He subsequently died in 1956. The Klenk-Meteor entered for the 1954 German Grand Prix was essentially a Veritas Formula Two car from the previous year. The car was owned and prepared by the noted German racing driver Hans Klenk who intended to race it himself in the Grand Prix. However, Klenk's career as a racing driver came to an end when he suffered injuries in an accident while working as a test driver for Mercedes-Benz. The car was driven in the Grand Prix by another German, Theo Helfrich. He retired on lap 8 with engine failure.",
+      "image": null,
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Klenk"
+    }
+  },
+  {
+    "id": "kojima",
+    "name": "Kojima",
+    "nationality": "Japanese",
+    "wikiTitle": "Kojima_Engineering",
+    "wiki": {
+      "title": "Kojima Engineering",
+      "summary": "Kojima Engineering was a Japanese Formula One constructor who entered cars in the Japanese Grand Prix in 1976 and 1977.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Kojima_Engineering_%28Japan%29_1976-1977.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Kojima_Engineering"
+    }
+  },
+  {
+    "id": "kurtis_kraft",
+    "name": "Kurtis Kraft",
+    "nationality": "American",
+    "wikiTitle": "Kurtis_Kraft",
+    "wiki": {
+      "title": "Kurtis Kraft",
+      "summary": "Kurtis Kraft  was an American designer and builder of race cars. The company built midget cars, quartermidgets, sports cars, sprint cars, Bonneville cars, and USAC Championship cars. It was founded by Frank Kurtis when he built his own midget car chassis in the late 1930s.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/83/Kurtis_Kraft_car_badge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Kurtis_Kraft"
+    }
+  },
+  {
+    "id": "kuzma",
+    "name": "Kuzma",
+    "nationality": "American",
+    "wikiTitle": "Eddie_Kuzma",
+    "wiki": {
+      "title": "Eddie Kuzma",
+      "summary": "Edward Leo Kuzma was an American race car builder. He constructed Troy Ruttman's winning car for the 1952 Indianapolis 500.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Kuzma-Offy_sprint_car.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Eddie_Kuzma"
+    }
+  },
+  {
+    "id": "lago",
+    "name": "Talbot-Lago",
+    "nationality": "French",
+    "wikiTitle": "Talbot-Lago",
+    "wiki": {
+      "title": "Talbot-Lago",
+      "summary": "Talbot-Lago was a French automobile manufacturer based in Suresnes, Hauts de Seine, outside Paris. The company was owned and managed by Antonio Lago, an Italian engineer that acquired rights to the Talbot brand name after the demise of Darracq London's subsidiary Automobiles Talbot France in 1936.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Talbot_brand_logo_1954.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Talbot-Lago"
+    }
+  },
+  {
+    "id": "lambo",
+    "name": "Lambo",
+    "nationality": "Italian",
+    "wikiTitle": "Modena_(racing_team)",
+    "wiki": {
+      "title": "Modena (racing team)",
+      "summary": "Modena Team SpA was a Formula One team from Italy that contested a single season in 1991. The team had a rather confused history, and is often referred to as the \"Lambo\" or Lamborghini team because of its connections to the Italian automotive manufacturer. It competed in 16 World Championship Grands Prix but scored no Championship points. Its best result was seventh in the 1991 United States Grand Prix.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Lambo_291_V12_%2822527014528%29.jpg/3840px-Lambo_291_V12_%2822527014528%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Modena_(racing_team)"
+    }
+  },
+  {
+    "id": "lancia",
+    "name": "Lancia",
+    "nationality": "Italian",
+    "wikiTitle": "Scuderia_Lancia",
+    "wiki": null
+  },
+  {
+    "id": "langley",
+    "name": "Langley",
+    "nationality": "American",
+    "wikiTitle": "Langley_(constructor)",
+    "wiki": null
+  },
+  {
+    "id": "larrousse",
+    "name": "Larrousse",
+    "nationality": "French",
+    "wikiTitle": "Larrousse",
+    "wiki": null
+  },
+  {
+    "id": "lds",
+    "name": "LDS",
+    "nationality": "South African",
+    "wikiTitle": "LDS_(automobile)",
+    "wiki": null
+  },
+  {
+    "id": "lds-alfa_romeo",
+    "name": "LDS-Alfa Romeo",
+    "nationality": "South African",
+    "wikiTitle": "LDS_(automobile)",
+    "wiki": null
+  },
+  {
+    "id": "lds-climax",
+    "name": "LDS-Climax",
+    "nationality": "South African",
+    "wikiTitle": "LDS_(automobile)",
+    "wiki": null
+  },
+  {
+    "id": "lec",
+    "name": "LEC",
+    "nationality": "British",
+    "wikiTitle": "LEC_Refrigeration_Racing",
+    "wiki": null
+  },
+  {
+    "id": "lesovsky",
+    "name": "Lesovsky",
+    "nationality": "American",
+    "wikiTitle": "Lesovsky",
+    "wiki": null
+  },
+  {
+    "id": "leyton",
+    "name": "Leyton House",
+    "nationality": "British",
+    "wikiTitle": "Leyton_House_Racing",
+    "wiki": null
+  },
+  {
+    "id": "life",
+    "name": "Life",
+    "nationality": "Italian",
+    "wikiTitle": "Life_Racing_Engines",
+    "wiki": null
+  },
+  {
+    "id": "ligier",
+    "name": "Ligier",
+    "nationality": "French",
+    "wikiTitle": "Ligier",
+    "wiki": null
+  },
+  {
+    "id": "lola",
+    "name": "Lola",
+    "nationality": "British",
+    "wikiTitle": "MasterCard_Lola",
+    "wiki": null
+  },
+  {
+    "id": "lotus-borgward",
+    "name": "Lotus-Borgward",
+    "nationality": "British",
+    "wikiTitle": "Team_Lotus",
+    "wiki": null
+  },
+  {
+    "id": "lotus-brm",
+    "name": "Lotus-BRM",
+    "nationality": "British",
+    "wikiTitle": "Team_Lotus",
+    "wiki": null
+  },
+  {
+    "id": "lotus-climax",
+    "name": "Lotus-Climax",
+    "nationality": "British",
+    "wikiTitle": "Team_Lotus",
+    "wiki": null
+  },
+  {
+    "id": "lotus-ford",
+    "name": "Lotus-Ford",
+    "nationality": "British",
+    "wikiTitle": "Team_Lotus",
+    "wiki": null
+  },
+  {
+    "id": "lotus-maserati",
+    "name": "Lotus-Maserati",
+    "nationality": "British",
+    "wikiTitle": "Team_Lotus",
+    "wiki": null
+  },
+  {
+    "id": "lotus-pw",
+    "name": "Lotus-Pratt &amp; Whitney",
+    "nationality": "British",
+    "wikiTitle": "Team_Lotus",
+    "wiki": null
+  },
+  {
+    "id": "lotus_f1",
+    "name": "Lotus F1",
+    "nationality": "British",
+    "wikiTitle": "Lotus_F1",
+    "wiki": null
+  },
+  {
+    "id": "lotus_racing",
+    "name": "Lotus",
+    "nationality": "Malaysian",
+    "wikiTitle": "Lotus_Racing",
+    "wiki": null
+  },
+  {
+    "id": "lyncar",
+    "name": "Lyncar",
+    "nationality": "British",
+    "wikiTitle": "Lyncar",
+    "wiki": null
+  },
+  {
+    "id": "maki",
+    "name": "Maki",
+    "nationality": "Japanese",
+    "wikiTitle": "Maki_Engineering",
+    "wiki": null
+  },
+  {
+    "id": "manor",
+    "name": "Manor Marussia",
+    "nationality": "British",
+    "wikiTitle": "Manor_Motorsport",
+    "wiki": {
+      "title": "Manor Motorsport",
+      "summary": "Manor Motorsport Ltd, currently trading as Manor Endurance Racing Ltd is a British motor racing company that was formed in 1990 by former single-seater champion John Booth. Manor has participated as a team in many motorsport disciplines since its inception, including Formula One.",
+      "image": "https://upload.wikimedia.org/wikipedia/en/d/df/Manor_Motorsport_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Manor_Motorsport"
+    }
+  },
+  {
+    "id": "march",
+    "name": "March",
+    "nationality": "British",
+    "wikiTitle": "March_Engineering",
+    "wiki": {
+      "title": "March Engineering",
+      "summary": "March Engineering was a British racing car constructor and team based in Bicester, Oxfordshire, United Kingdom. Although only moderately successful in Formula One, March racing cars enjoyed much better success in other categories of competition, including Formula Two, Formula Three, IndyCar and IMSA GTP sportscar racing.",
+      "image": null,
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/March_Engineering"
+    }
+  },
+  {
+    "id": "march-alfa_romeo",
+    "name": "March-Alfa Romeo",
+    "nationality": "British",
+    "wikiTitle": "March_Engineering",
+    "wiki": {
+      "title": "March Engineering",
+      "summary": "March Engineering was a British racing car constructor and team based in Bicester, Oxfordshire, United Kingdom. Although only moderately successful in Formula One, March racing cars enjoyed much better success in other categories of competition, including Formula Two, Formula Three, IndyCar and IMSA GTP sportscar racing.",
+      "image": null,
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/March_Engineering"
+    }
+  },
+  {
+    "id": "march-ford",
+    "name": "March-Ford",
+    "nationality": "British",
+    "wikiTitle": "March_Engineering",
+    "wiki": null
+  },
+  {
+    "id": "marchese",
+    "name": "Marchese",
+    "nationality": "American",
+    "wikiTitle": "Carl_Marchese",
+    "wiki": null
+  },
+  {
+    "id": "martini",
+    "name": "Martini",
+    "nationality": "French",
+    "wikiTitle": "Automobiles_Martini",
+    "wiki": {
+      "title": "Automobiles Martini",
+      "summary": "Automobiles Martini is a constructor of Formula racing cars from France, founded by Renato \"Tico\" Martini in 1965, when Martini and partner Bill Knight founded the Winfield Racing School at the Magny-Cours circuit, in France. Martini's first car was the MW1 in 1967, a single seater for the racing driving school, from which was derived a Formula Three car, MW1A built in 1968.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Martini_MK12_F1800.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Automobiles_Martini"
+    }
+  },
+  {
+    "id": "marussia",
+    "name": "Marussia",
+    "nationality": "Russian",
+    "wikiTitle": "Marussia_F1",
+    "wiki": null
+  },
+  {
+    "id": "maserati",
+    "name": "Maserati",
+    "nationality": "Italian",
+    "wikiTitle": "Maserati",
+    "wiki": {
+      "title": "Maserati",
+      "summary": "Maserati S.p.A. is an Italian luxury car manufacturer. Established on 1 December 1914 in Bologna, Italy, the company's headquarters are now in Modena, and its emblem is a trident. The company has been owned by Stellantis since 2021.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Maserati_Mod%C3%A8ne_0002.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Maserati"
+    }
+  },
+  {
+    "id": "matra",
+    "name": "Matra",
+    "nationality": "French",
+    "wikiTitle": "Matra",
+    "wiki": {
+      "title": "Matra",
+      "summary": "Matra was a major French industrial conglomerate. Its business activities covered a wide range of industries, notably aerospace, defence, automotive, motorsports, transport and telecommunications.",
+      "image": null,
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Matra"
+    }
+  },
+  {
+    "id": "matra-ford",
+    "name": "Matra-Ford",
+    "nationality": "French",
+    "wikiTitle": "Matra",
+    "wiki": {
+      "title": "Matra",
+      "summary": "Matra was a major French industrial conglomerate. Its business activities covered a wide range of industries, notably aerospace, defence, automotive, motorsports, transport and telecommunications.",
+      "image": null,
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Matra"
+    }
+  },
+  {
+    "id": "mbm",
+    "name": "MBM",
+    "nationality": "Swiss",
+    "wikiTitle": "Monteverdi_(automobile)",
+    "wiki": null
+  },
+  {
+    "id": "mcguire",
+    "name": "McGuire",
+    "nationality": "Australian",
+    "wikiTitle": "McGuire_(Formula_One)",
+    "wiki": null
+  },
+  {
+    "id": "mclaren",
+    "name": "McLaren",
+    "nationality": "British",
+    "wikiTitle": "McLaren",
+    "wiki": {
+      "title": "McLaren",
+      "summary": "McLaren Racing Limited, currently competing in Formula One as McLaren Mastercard F1 Team, is a British motor racing team based at the McLaren Technology Centre in Woking, Surrey, England. The team is a subsidiary of the McLaren Group, wholly owned by Mumtalakat Holding Company.",
+      "image": "https://upload.wikimedia.org/wikipedia/en/0/03/McLarenF1Team.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/McLaren"
+    }
+  },
+  {
+    "id": "mclaren-alfa_romeo",
+    "name": "McLaren-Alfa Romeo",
+    "nationality": "British",
+    "wikiTitle": "McLaren",
+    "wiki": {
+      "title": "McLaren",
+      "summary": "McLaren Racing Limited, currently competing in Formula One as McLaren Mastercard F1 Team, is a British motor racing team based at the McLaren Technology Centre in Woking, Surrey, England. The team is a subsidiary of the McLaren Group, wholly owned by Mumtalakat Holding Company.",
+      "image": "https://upload.wikimedia.org/wikipedia/en/0/03/McLarenF1Team.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/McLaren"
+    }
+  },
+  {
+    "id": "mclaren-brm",
+    "name": "McLaren-BRM",
+    "nationality": "British",
+    "wikiTitle": "McLaren",
+    "wiki": {
+      "title": "McLaren",
+      "summary": "McLaren Racing Limited, currently competing in Formula One as McLaren Mastercard F1 Team, is a British motor racing team based at the McLaren Technology Centre in Woking, Surrey, England. The team is a subsidiary of the McLaren Group, wholly owned by Mumtalakat Holding Company.",
+      "image": "https://upload.wikimedia.org/wikipedia/en/0/03/McLarenF1Team.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/McLaren"
+    }
+  },
+  {
+    "id": "mclaren-ford",
+    "name": "McLaren-Ford",
+    "nationality": "British",
+    "wikiTitle": "McLaren",
+    "wiki": {
+      "title": "McLaren",
+      "summary": "McLaren Racing Limited, currently competing in Formula One as McLaren Mastercard F1 Team, is a British motor racing team based at the McLaren Technology Centre in Woking, Surrey, England. The team is a subsidiary of the McLaren Group, wholly owned by Mumtalakat Holding Company.",
+      "image": "https://upload.wikimedia.org/wikipedia/en/0/03/McLarenF1Team.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/McLaren"
+    }
+  },
+  {
+    "id": "mclaren-seren",
+    "name": "McLaren-Serenissima",
+    "nationality": "British",
+    "wikiTitle": "McLaren",
+    "wiki": {
+      "title": "McLaren",
+      "summary": "McLaren Racing Limited, currently competing in Formula One as McLaren Mastercard F1 Team, is a British motor racing team based at the McLaren Technology Centre in Woking, Surrey, England. The team is a subsidiary of the McLaren Group, wholly owned by Mumtalakat Holding Company.",
+      "image": "https://upload.wikimedia.org/wikipedia/en/0/03/McLarenF1Team.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/McLaren"
+    }
+  },
+  {
+    "id": "mercedes",
+    "name": "Mercedes",
+    "nationality": "German",
+    "wikiTitle": "Mercedes-Benz_in_Formula_One",
+    "wiki": {
+      "title": "Mercedes-Benz in Formula One",
+      "summary": "Mercedes-Benz, a German automotive brand of the Mercedes-Benz Group, has been involved in Formula One as both team owner and engine manufacturer for various periods since 1954. The current Mercedes-Benz Grand Prix Limited, competing as Mercedes-AMG Petronas Formula One Team, is based in Brackley, England, and holds a German racing licence. An announcement was made in December 2020 that Ineos planned to take a one third equal ownership stake alongside the Mercedes-Benz Group and Toto Wolff; this came into effect on 25 January 2022. Mercedes-branded teams are often referred to by the nickname, the \"Silver Arrows\".",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Mercedes-AMG_Petronas_F1_Team_logo_%282026%29.svg/500px-Mercedes-AMG_Petronas_F1_Team_logo_%282026%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_in_Formula_One"
+    }
+  },
+  {
+    "id": "merzario",
+    "name": "Merzario",
+    "nationality": "Italian",
+    "wikiTitle": "Merzario",
+    "wiki": null
+  },
+  {
+    "id": "meskowski",
+    "name": "Meskowski",
+    "nationality": "American",
+    "wikiTitle": "Meskowski",
+    "wiki": null
+  },
+  {
+    "id": "mf1",
+    "name": "MF1",
+    "nationality": "Russian",
+    "wikiTitle": "Midland_F1_Racing",
+    "wiki": {
+      "title": "Midland F1 Racing",
+      "summary": "Midland F1 Racing was a Formula One constructor and racing team which competed in the 2006 Formula One World Championship with drivers Christijan Albers and Tiago Monteiro. The team was created by the renaming of Jordan Grand Prix after its purchase by Canadian businessman, and owner of the Midland Group, Alex Shnaider. The team was licensed as the first Russian Formula One team, although it continued to be based in the United Kingdom, at Jordan's Silverstone factory. Towards the end of the 2006 season, the team was sold to Spyker Cars N.V.; the team raced in its last three Grands Prix under the official name Spyker MF1 Racing. In 2007, the team competed as Spyker F1, and in 2008 was sold to Indian businessman Vijay Mallya and was renamed to Force India.",
+      "image": "https://upload.wikimedia.org/wikipedia/en/c/c7/Midland_F1_Racing_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Midland_F1_Racing"
+    }
+  },
+  {
+    "id": "milano",
+    "name": "Milano",
+    "nationality": "Italian",
+    "wikiTitle": "Scuderia_Milano",
+    "wiki": null
+  },
+  {
+    "id": "minardi",
+    "name": "Minardi",
+    "nationality": "Italian",
+    "wikiTitle": "Minardi",
+    "wiki": null
+  },
+  {
+    "id": "moda",
+    "name": "Andrea Moda",
+    "nationality": "Italian",
+    "wikiTitle": "Andrea_Moda_Formula",
+    "wiki": null
+  },
+  {
+    "id": "moore",
+    "name": "Moore",
+    "nationality": "American",
+    "wikiTitle": "Lou_Moore",
+    "wiki": null
+  },
+  {
+    "id": "nichels",
+    "name": "Nichels",
+    "nationality": "American",
+    "wikiTitle": "Nichels",
+    "wiki": null
+  },
+  {
+    "id": "olson",
+    "name": "Olson",
+    "nationality": "American",
+    "wikiTitle": "Olson_(constructor)",
+    "wiki": null
+  },
+  {
+    "id": "onyx",
+    "name": "Onyx",
+    "nationality": "British",
+    "wikiTitle": "Onyx_Grand_Prix",
+    "wiki": null
+  },
+  {
+    "id": "osca",
+    "name": "OSCA",
+    "nationality": "Italian",
+    "wikiTitle": "O.S.C.A.",
+    "wiki": null
+  },
+  {
+    "id": "osella",
+    "name": "Osella",
+    "nationality": "Italian",
+    "wikiTitle": "Osella",
+    "wiki": null
+  },
+  {
+    "id": "pacific",
+    "name": "Pacific",
+    "nationality": "British",
+    "wikiTitle": "Pacific_Racing",
+    "wiki": null
+  },
+  {
+    "id": "pankratz",
+    "name": "Pankratz",
+    "nationality": "American",
+    "wikiTitle": "Pankratz",
+    "wiki": null
+  },
+  {
+    "id": "parnelli",
+    "name": "Parnelli",
+    "nationality": "American",
+    "wikiTitle": "Vel's_Parnelli_Jones_Racing",
+    "wiki": null
+  },
+  {
+    "id": "pawl",
+    "name": "Pawl",
+    "nationality": "American",
+    "wikiTitle": "Pawl_(constructor)",
+    "wiki": null
+  },
+  {
+    "id": "penske",
+    "name": "Penske",
+    "nationality": "American",
+    "wikiTitle": "Team_Penske",
+    "wiki": null
+  },
+  {
+    "id": "phillips",
+    "name": "Phillips",
+    "nationality": "American",
+    "wikiTitle": "Phillips_(constructor)",
+    "wiki": null
+  },
+  {
+    "id": "politoys",
+    "name": "Politoys",
+    "nationality": "British",
+    "wikiTitle": "Frank_Williams_Racing_Cars",
+    "wiki": {
+      "title": "Frank Williams Racing Cars",
+      "summary": "Frank Williams Racing Cars was a British Formula One team and constructor.",
+      "image": "https://upload.wikimedia.org/wikipedia/en/3/3b/Frank_Williams_Racing_Cars_Historical_logo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Frank_Williams_Racing_Cars"
+    }
+  },
+  {
+    "id": "porsche",
+    "name": "Porsche",
+    "nationality": "German",
+    "wikiTitle": "Porsche_in_motorsport",
+    "wiki": null
+  },
+  {
+    "id": "prost",
+    "name": "Prost",
+    "nationality": "French",
+    "wikiTitle": "Prost_Grand_Prix",
+    "wiki": null
+  },
+  {
+    "id": "protos",
+    "name": "Protos",
+    "nationality": "British",
+    "wikiTitle": "Protos_(constructor)",
+    "wiki": null
+  },
+  {
+    "id": "racing_point",
+    "name": "Racing Point",
+    "nationality": "British",
+    "wikiTitle": "Racing_Point_F1_Team",
+    "wiki": null
+  },
+  {
+    "id": "rae",
+    "name": "Rae",
+    "nationality": "American",
+    "wikiTitle": "Johnny_Rae_(motorsport)",
+    "wiki": null
+  },
+  {
+    "id": "ram",
+    "name": "RAM",
+    "nationality": "British",
+    "wikiTitle": "RAM_Racing",
+    "wiki": null
+  },
+  {
+    "id": "rb",
+    "name": "RB F1 Team",
+    "nationality": "Italian",
+    "wikiTitle": "Racing_Bulls",
+    "wiki": null
+  },
+  {
+    "id": "re",
+    "name": "RE",
+    "nationality": "Rhodesian",
+    "wikiTitle": "Realpha",
+    "wiki": null
+  },
+  {
+    "id": "rebaque",
+    "name": "Rebaque",
+    "nationality": "Mexican",
+    "wikiTitle": "Rebaque",
+    "wiki": null
+  },
+  {
+    "id": "red_bull",
+    "name": "Red Bull",
+    "nationality": "Austrian",
+    "wikiTitle": "Red_Bull_Racing",
+    "wiki": {
+      "title": "Red Bull Racing",
+      "summary": "Red Bull Racing Limited, currently competing as Oracle Red Bull Racing and also known simply as Red Bull or RBR, is a Formula One racing team, competing under an Austrian racing licence and based in England. It is one of two Formula One teams owned by conglomerate Red Bull GmbH, the other being Racing Bulls. The Red Bull Racing team was managed by Christian Horner from its formation in 2005 until 2025, when he departed the team and was replaced by Laurent Mekies.",
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/fa/Red_Bull_Racing_Logo_2026.svg/500px-Red_Bull_Racing_Logo_2026.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Red_Bull_Racing"
+    }
+  },
+  {
+    "id": "renault",
+    "name": "Renault",
+    "nationality": "French",
+    "wikiTitle": "Renault_in_Formula_One",
+    "wiki": null
+  },
+  {
+    "id": "rial",
+    "name": "Rial",
+    "nationality": "German",
+    "wikiTitle": "Rial_Racing",
+    "wiki": null
+  },
+  {
+    "id": "sauber",
+    "name": "Sauber",
+    "nationality": "Swiss",
+    "wikiTitle": "Sauber_Motorsport",
+    "wiki": null
+  },
+  {
+    "id": "scarab",
+    "name": "Scarab",
+    "nationality": "American",
+    "wikiTitle": "Scarab_(constructor)",
+    "wiki": null
+  },
+  {
+    "id": "schroeder",
+    "name": "Schroeder",
+    "nationality": "American",
+    "wikiTitle": "Gordon_Schroeder",
+    "wiki": null
+  },
+  {
+    "id": "scirocco",
+    "name": "Scirocco",
+    "nationality": "British",
+    "wikiTitle": "Scirocco-Powell",
+    "wiki": null
+  },
+  {
+    "id": "shadow",
+    "name": "Shadow",
+    "nationality": "British",
+    "wikiTitle": "Shadow_Racing_Cars",
+    "wiki": null
+  },
+  {
+    "id": "shadow-ford",
+    "name": "Shadow-Ford",
+    "nationality": "British",
+    "wikiTitle": "Shadow_Racing_Cars",
+    "wiki": null
+  },
+  {
+    "id": "shadow-matra",
+    "name": "Shadow-Matra",
+    "nationality": "British",
+    "wikiTitle": "Shadow_Racing_Cars",
+    "wiki": {
+      "title": "Shadow Racing Cars",
+      "summary": "Shadow Racing Cars was a Formula One and sports car racing team and constructor.",
+      "image": "https://upload.wikimedia.org/wikipedia/en/c/c4/UOP_Shadow_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Shadow_Racing_Cars"
+    }
+  },
+  {
+    "id": "shannon",
+    "name": "Shannon",
+    "nationality": "British",
+    "wikiTitle": "Shannon_Racing_Cars",
+    "wiki": null
+  },
+  {
+    "id": "sherman",
+    "name": "Sherman",
+    "nationality": "American",
+    "wikiTitle": "Roy_Sherman",
+    "wiki": null
+  },
+  {
+    "id": "simca",
+    "name": "Simca",
+    "nationality": "French",
+    "wikiTitle": "Simca",
+    "wiki": {
+      "title": "Simca",
+      "summary": "Simca was a French automaker, founded in November 1934 by Fiat S.p.A. and directed from July 1935 to May 1963 by the Italian Henri Pigozzi. Simca was affiliated with Fiat and, after Simca bought Ford's French subsidiary, became increasingly controlled by Chrysler. In 1970, Simca became a brand of Chrysler's European business, ending its period as an independent company. Simca disappeared in 1978, when Chrysler divested its European operations to another French automaker, PSA Peugeot Citroën. PSA replaced the Simca brand with Talbot after a short period when some models were badged as Simca-Talbots.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Simca_logo_1970.svg/1920px-Simca_logo_1970.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Simca"
+    }
+  },
+  {
+    "id": "simtek",
+    "name": "Simtek",
+    "nationality": "British",
+    "wikiTitle": "Simtek",
+    "wiki": {
+      "title": "Simtek",
+      "summary": "Simtek was an engineering consultancy firm and Formula One racing team. The Formula One (F1) engineering consultancy arm, Simtek Research, was founded in 1989 by Max Mosley and Nick Wirth. It originally was involved in many areas of Formula One, including wind tunnel construction and chassis building for third parties. Simtek Grand Prix, the racing team, was launched in 1993 and competed in the 1994 and 1995 seasons, achieving a best result of ninth place. With large debts and a lack of sponsorship money, Simtek went into voluntary liquidation in June 1995.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Simtek_logo.svg/960px-Simtek_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Simtek"
+    }
+  },
+  {
+    "id": "snowberger",
+    "name": "Snowberger",
+    "nationality": "American",
+    "wikiTitle": "Russ_Snowberger",
+    "wiki": {
+      "title": "Russ Snowberger",
+      "summary": "Russell Neighbors Snowberger was an American racing driver and owner active from the 1920s through the 1950s. After his lengthy Indianapolis career, Snowberger continued his affiliation with the \"500\" by sponsoring entries throughout the 1950s.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Dawson%2C_Snowberger%2C_Aspen%2C_Gleason%2C_Winnai%2C_Keech%2C_Desmond%2C_Pugh_LCCN2016842223.jpg/3840px-Dawson%2C_Snowberger%2C_Aspen%2C_Gleason%2C_Winnai%2C_Keech%2C_Desmond%2C_Pugh_LCCN2016842223.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Russ_Snowberger"
+    }
+  },
+  {
+    "id": "spirit",
+    "name": "Spirit",
+    "nationality": "British",
+    "wikiTitle": "Spirit_Racing",
+    "wiki": {
+      "title": "Spirit Racing",
+      "summary": "Spirit Racing was a racing car constructor and racing team from the United Kingdom. Founded in 1981, it participated in the 1982 European Formula Two Championship, moved to Formula One in 1983, then competing in the 1988 F3000 season before finally folding at the end of that year. In 26 F1 races, its best finish was seventh at the 1983 Dutch Grand Prix.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Spirit_101_at_Silverstone_Classic_2011_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Spirit_Racing"
+    }
+  },
+  {
+    "id": "spyker",
+    "name": "Spyker",
+    "nationality": "Dutch",
+    "wikiTitle": "Spyker_F1",
+    "wiki": {
+      "title": "Spyker F1",
+      "summary": "The Spyker F1 Team, known as the Etihad Aldar Spyker F1 Team for sponsorship reasons, was a Formula One team that competed in the 2007 Formula One World Championship with a Dutch licence. It was created by Spyker Cars after their buyout of the short-lived Midland F1 team. The change to the Spyker name was accompanied by a switch in racing livery from the red, grey and white previously used by Midland, to an orange and silver scheme—already seen on the Spyker Spyder GT2-R—orange being the national colour and the auto racing colour of the Netherlands. At the end of the 2007 season, the team was sold to Vijay Mallya and renamed Force India.",
+      "image": null,
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Spyker_F1"
+    }
+  },
+  {
+    "id": "spyker_mf1",
+    "name": "Spyker MF1",
+    "nationality": "Dutch",
+    "wikiTitle": "Midland_F1_Racing",
+    "wiki": {
+      "title": "Midland F1 Racing",
+      "summary": "Midland F1 Racing was a Formula One constructor and racing team which competed in the 2006 Formula One World Championship with drivers Christijan Albers and Tiago Monteiro. The team was created by the renaming of Jordan Grand Prix after its purchase by Canadian businessman, and owner of the Midland Group, Alex Shnaider. The team was licensed as the first Russian Formula One team, although it continued to be based in the United Kingdom, at Jordan's Silverstone factory. Towards the end of the 2006 season, the team was sold to Spyker Cars N.V.; the team raced in its last three Grands Prix under the official name Spyker MF1 Racing. In 2007, the team competed as Spyker F1, and in 2008 was sold to Indian businessman Vijay Mallya and was renamed to Force India.",
+      "image": "https://upload.wikimedia.org/wikipedia/en/c/c7/Midland_F1_Racing_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Midland_F1_Racing"
+    }
+  },
+  {
+    "id": "stebro",
+    "name": "Stebro",
+    "nationality": "Canadian",
+    "wikiTitle": "Stebro",
+    "wiki": {
+      "title": "Stebro",
+      "summary": "Stebro was a Canadian constructor of Formula Junior racing cars. The team, founded by John Stevens and Peter Broeker, also competed in one Formula One race, the 1963 United States Grand Prix, where their one car finished in seventh place.",
+      "image": null,
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Stebro"
+    }
+  },
+  {
+    "id": "stevens",
+    "name": "Stevens",
+    "nationality": "American",
+    "wikiTitle": "Myron_Stevens",
+    "wiki": null
+  },
+  {
+    "id": "stewart",
+    "name": "Stewart",
+    "nationality": "British",
+    "wikiTitle": "Stewart_Grand_Prix",
+    "wiki": null
+  },
+  {
+    "id": "super_aguri",
+    "name": "Super Aguri",
+    "nationality": "Japanese",
+    "wikiTitle": "Super_Aguri_F1",
+    "wiki": null
+  },
+  {
+    "id": "surtees",
+    "name": "Surtees",
+    "nationality": "British",
+    "wikiTitle": "Surtees",
+    "wiki": null
+  },
+  {
+    "id": "sutton",
+    "name": "Sutton",
+    "nationality": "American",
+    "wikiTitle": "Sutton_(constructor)",
+    "wiki": {
+      "title": "Sutton (constructor)",
+      "summary": "Sutton was an American racing car constructor which participated in a single FIA World Championship race - the 1959 Indianapolis 500. They scored no championship points.",
+      "image": null,
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Sutton_(constructor)"
+    }
+  },
+  {
+    "id": "team_lotus",
+    "name": "Team Lotus",
+    "nationality": "British",
+    "wikiTitle": "Team_Lotus",
+    "wiki": {
+      "title": "Team Lotus",
+      "summary": "Team Lotus was the motorsport sister company of English sports car manufacturer Lotus Cars. The team ran cars in many motorsport categories including Formula One, Formula Two, Formula Ford, Formula Junior, IndyCar, and sports car racing. Under the direction of founder and chief designer Colin Chapman, Lotus was responsible for many innovative and experimental developments in critical motorsport, in both technical and commercial arenas. More than thirty years after its last race, Team Lotus remained one of the most successful racing teams of all time, winning seven Formula One Constructors' Championships, six Drivers' Championships, and the Indianapolis 500 in the United States between 1962 and 1978.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/Senna_Brands_1986.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Team_Lotus"
+    }
+  },
+  {
+    "id": "tec-mec",
+    "name": "Tec-Mec",
+    "nationality": "Italian",
+    "wikiTitle": "Tec-Mec",
+    "wiki": {
+      "title": "Tec-Mec",
+      "summary": "Tec-Mec was a Formula One constructor from Italy. Founded by former Maserati designer Valerio Colotti in 1958, they participated in a single Grand Prix, scoring no World Championship points.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/12/Tec-Mec_badge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Tec-Mec"
+    }
+  },
+  {
+    "id": "tecno",
+    "name": "Tecno",
+    "nationality": "Italian",
+    "wikiTitle": "Tecno",
+    "wiki": null
+  },
+  {
+    "id": "theodore",
+    "name": "Theodore",
+    "nationality": "Hong Kong",
+    "wikiTitle": "Theodore_Racing",
+    "wiki": null
+  },
+  {
+    "id": "token",
+    "name": "Token",
+    "nationality": "British",
+    "wikiTitle": "Token_Racing",
+    "wiki": null
+  },
+  {
+    "id": "toleman",
+    "name": "Toleman",
+    "nationality": "British",
+    "wikiTitle": "Toleman",
+    "wiki": null
+  },
+  {
+    "id": "tomaso",
+    "name": "De Tomaso",
+    "nationality": "Italian",
+    "wikiTitle": "De_Tomaso",
+    "wiki": {
+      "title": "De Tomaso",
+      "summary": "De Tomaso Automobili Ltd. is an Italian car-manufacturing company. It was founded in 1959 by the Argentine Alejandro de Tomaso in Modena. It originally produced various sports prototypes and auto racing vehicles, including a Formula One car for Frank Williams Racing Cars in 1970. Most of the automaker's funding came from Amory Haskell Jr.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Detomaso_automobili_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/De_Tomaso"
+    }
+  },
+  {
+    "id": "toro_rosso",
+    "name": "Toro Rosso",
+    "nationality": "Italian",
+    "wikiTitle": "Scuderia_Toro_Rosso",
+    "wiki": null
+  },
+  {
+    "id": "toyota",
+    "name": "Toyota",
+    "nationality": "Japanese",
+    "wikiTitle": "Toyota_Racing",
+    "wiki": null
+  },
+  {
+    "id": "trevis",
+    "name": "Trevis",
+    "nationality": "American",
+    "wikiTitle": "Trevis",
+    "wiki": null
+  },
+  {
+    "id": "trojan",
+    "name": "Trojan",
+    "nationality": "British",
+    "wikiTitle": "Trojan–Tauranac_Racing",
+    "wiki": null
+  },
+  {
+    "id": "turner",
+    "name": "Turner",
+    "nationality": "American",
+    "wikiTitle": "Turner_(constructor)",
+    "wiki": null
+  },
+  {
+    "id": "tyrrell",
+    "name": "Tyrrell",
+    "nationality": "British",
+    "wikiTitle": "Tyrrell_Racing",
+    "wiki": null
+  },
+  {
+    "id": "vanwall",
+    "name": "Vanwall",
+    "nationality": "British",
+    "wikiTitle": "Vanwall",
+    "wiki": null
+  },
+  {
+    "id": "veritas",
+    "name": "Veritas",
+    "nationality": "German",
+    "wikiTitle": "Veritas_(automobile)",
+    "wiki": null
+  },
+  {
+    "id": "vhristensen",
+    "name": "Christensen",
+    "nationality": "American",
+    "wikiTitle": "Christensen_(constructor)",
+    "wiki": null
+  },
+  {
+    "id": "virgin",
+    "name": "Virgin",
+    "nationality": "British",
+    "wikiTitle": "Virgin_Racing",
+    "wiki": null
+  },
+  {
+    "id": "watson",
+    "name": "Watson",
+    "nationality": "American",
+    "wikiTitle": "A._J._Watson",
+    "wiki": null
+  },
+  {
+    "id": "wetteroth",
+    "name": "Wetteroth",
+    "nationality": "American",
+    "wikiTitle": "Wetteroth",
+    "wiki": null
+  },
+  {
+    "id": "williams",
+    "name": "Williams",
+    "nationality": "British",
+    "wikiTitle": "Williams_Racing",
+    "wiki": null
+  },
+  {
+    "id": "wolf",
+    "name": "Wolf",
+    "nationality": "Canadian",
+    "wikiTitle": "Walter_Wolf_Racing",
+    "wiki": null
+  },
+  {
+    "id": "zakspeed",
+    "name": "Zakspeed",
+    "nationality": "German",
+    "wikiTitle": "Zakspeed",
+    "wiki": null
+  }
+]

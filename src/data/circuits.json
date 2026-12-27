@@ -1,0 +1,1124 @@
+[
+  {
+    "id": "adelaide",
+    "name": "Adelaide Street Circuit",
+    "locality": "Adelaide",
+    "country": "Australia",
+    "lat": "-34.9272",
+    "lng": "138.617",
+    "wikiTitle": "Adelaide_Street_Circuit",
+    "wiki": null
+  },
+  {
+    "id": "ain-diab",
+    "name": "Ain Diab",
+    "locality": "Casablanca",
+    "country": "Morocco",
+    "lat": "33.5786",
+    "lng": "-7.6875",
+    "wikiTitle": "Ain-Diab_Circuit",
+    "wiki": null
+  },
+  {
+    "id": "aintree",
+    "name": "Aintree",
+    "locality": "Liverpool",
+    "country": "UK",
+    "lat": "53.4769",
+    "lng": "-2.94056",
+    "wikiTitle": "Aintree_Motor_Racing_Circuit",
+    "wiki": {
+      "title": "Aintree Motor Racing Circuit",
+      "summary": "Aintree Motor Racing Circuit is a 3.000 mi (4.828 km) motor-racing circuit in the village of Aintree, Metropolitan Borough of Sefton, Merseyside, England. The circuit is within the Aintree Racecourse, and used the same grandstands as horse racing. It was built in 1954 as the \"Goodwood of the North\", because the two venues had so many things in common. The track was well-surfaced and relatively flat, ranging from 49 to 98 ft in elevation.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Circuit_Aintree.svg/500px-Circuit_Aintree.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Aintree_Motor_Racing_Circuit"
+    }
+  },
+  {
+    "id": "albert_park",
+    "name": "Albert Park Grand Prix Circuit",
+    "locality": "Melbourne",
+    "country": "Australia",
+    "lat": "-37.8497",
+    "lng": "144.968",
+    "wikiTitle": "Albert_Park_Circuit",
+    "wiki": {
+      "title": "Albert Park Circuit",
+      "summary": "The Albert Park Circuit is a motorsport street circuit around Albert Park Lake in the suburb of Albert Park in Melbourne. It is used annually as a circuit for the Formula One Australian Grand Prix, the supporting Supercars Championship Melbourne SuperSprint and other associated support races. The circuit has an FIA Grade 1 licence.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Albert_Park_Circuit_2021.svg/1920px-Albert_Park_Circuit_2021.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Albert_Park_Circuit"
+    }
+  },
+  {
+    "id": "americas",
+    "name": "Circuit of the Americas",
+    "locality": "Austin",
+    "country": "USA",
+    "lat": "30.1328",
+    "lng": "-97.6411",
+    "wikiTitle": "Circuit_of_the_Americas",
+    "wiki": null
+  },
+  {
+    "id": "anderstorp",
+    "name": "Scandinavian Raceway",
+    "locality": "Anderstorp",
+    "country": "Sweden",
+    "lat": "57.2653",
+    "lng": "13.6042",
+    "wikiTitle": "Anderstorp_Raceway",
+    "wiki": null
+  },
+  {
+    "id": "avus",
+    "name": "AVUS",
+    "locality": "Berlin",
+    "country": "Germany",
+    "lat": "52.4806",
+    "lng": "13.2514",
+    "wikiTitle": "AVUS",
+    "wiki": {
+      "title": "AVUS",
+      "summary": "The Automobil-Verkehrs- und Übungsstraße, known as AVUS, is a public road in Berlin, Germany. Opened in 1921, it was also used as a motor racing circuit until 1998. Today, the AVUS forms the northern part of the Bundesautobahn 115. It hosted several pre-World War II races and one Formula One World Championship race - the 1959 German Grand Prix.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Circuit_AVUS.svg/960px-Circuit_AVUS.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/AVUS"
+    }
+  },
+  {
+    "id": "bahrain",
+    "name": "Bahrain International Circuit",
+    "locality": "Sakhir",
+    "country": "Bahrain",
+    "lat": "26.0325",
+    "lng": "50.5106",
+    "wikiTitle": "Bahrain_International_Circuit",
+    "wiki": null
+  },
+  {
+    "id": "baku",
+    "name": "Baku City Circuit",
+    "locality": "Baku",
+    "country": "Azerbaijan",
+    "lat": "40.3725",
+    "lng": "49.8533",
+    "wikiTitle": "Baku_City_Circuit",
+    "wiki": {
+      "title": "Baku City Circuit",
+      "summary": "The Baku City Circuit is a motor racing street circuit located in Baku, Azerbaijan, constructed near Baku Boulevard. A lap of the circuit is 6.003 km (3.730 mi), making it the fourth-longest circuit on the Formula One calendar. The inaugural Formula One race at the circuit was the 2016 European Grand Prix and its support events. A year later, in 2017, the circuit held the inaugural Azerbaijan Grand Prix. The event is organised by Baku City Circuit Operation Company.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Baku_Formula_One_circuit_map.svg/3840px-Baku_Formula_One_circuit_map.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Baku_City_Circuit"
+    }
+  },
+  {
+    "id": "boavista",
+    "name": "Circuito da Boavista",
+    "locality": "Oporto",
+    "country": "Portugal",
+    "lat": "41.1705",
+    "lng": "-8.67325",
+    "wikiTitle": "Circuito_da_Boavista",
+    "wiki": {
+      "title": "Circuito da Boavista",
+      "summary": "Circuito da Boavista is a street circuit in Porto, Portugal, which was used twice for the Formula One Portuguese Grand Prix. The original course began at the harbor-front \"Esplanada do Rio de Janeiro\", continued on \"Avenida da Boavista\",, and then twisted its way through small neighborhoods back to the start-finish line.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/24/Boavista2.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Circuito_da_Boavista"
+    }
+  },
+  {
+    "id": "brands_hatch",
+    "name": "Brands Hatch",
+    "locality": "Kent",
+    "country": "UK",
+    "lat": "51.3569",
+    "lng": "0.263056",
+    "wikiTitle": "Brands_Hatch",
+    "wiki": {
+      "title": "Brands Hatch",
+      "summary": "Brands Hatch is a motor racing circuit in West Kingsdown, Kent, England. Originally used as a grasstrack motorcycle circuit on farmland, it hosted 12 runnings of the British Grand Prix between 1964 and 1986 and currently hosts many British and International racing events. The venue is owned and operated by Jonathan Palmer's MotorSport Vision organisation.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Logo_Brands_Hatch_Circuit.svg/960px-Logo_Brands_Hatch_Circuit.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Brands_Hatch"
+    }
+  },
+  {
+    "id": "bremgarten",
+    "name": "Circuit Bremgarten",
+    "locality": "Bern",
+    "country": "Switzerland",
+    "lat": "46.9589",
+    "lng": "7.40194",
+    "wikiTitle": "Circuit_Bremgarten",
+    "wiki": {
+      "title": "Circuit Bremgarten",
+      "summary": "The Circuit Bremgarten was a 7.280 km (4.524 mi) motorsport race track in Bern, Switzerland, which formerly hosted the Swiss Grand Prix from 1933 to 1954 and the Swiss motorcycle Grand Prix in 1949 and from 1951 until 1954. Additional Bern Grands Prix were run for Voiturette, Formula Two and sportscars.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Circuit_Bremgarten.svg/500px-Circuit_Bremgarten.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Circuit_Bremgarten"
+    }
+  },
+  {
+    "id": "buddh",
+    "name": "Buddh International Circuit",
+    "locality": "Uttar Pradesh",
+    "country": "India",
+    "lat": "28.3487",
+    "lng": "77.5331",
+    "wikiTitle": "Buddh_International_Circuit",
+    "wiki": null
+  },
+  {
+    "id": "catalunya",
+    "name": "Circuit de Barcelona-Catalunya",
+    "locality": "Barcelona",
+    "country": "Spain",
+    "lat": "41.57",
+    "lng": "2.26111",
+    "wikiTitle": "Circuit_de_Barcelona-Catalunya",
+    "wiki": null
+  },
+  {
+    "id": "charade",
+    "name": "Charade Circuit",
+    "locality": "Clermont-Ferrand",
+    "country": "France",
+    "lat": "45.7472",
+    "lng": "3.03889",
+    "wikiTitle": "Circuit_de_Charade",
+    "wiki": null
+  },
+  {
+    "id": "dallas",
+    "name": "Fair Park",
+    "locality": "Dallas",
+    "country": "USA",
+    "lat": "32.7774",
+    "lng": "-96.7587",
+    "wikiTitle": "Fair_Park",
+    "wiki": null
+  },
+  {
+    "id": "detroit",
+    "name": "Detroit Street Circuit",
+    "locality": "Detroit",
+    "country": "USA",
+    "lat": "42.3298",
+    "lng": "-83.0401",
+    "wikiTitle": "Detroit_street_circuit",
+    "wiki": null
+  },
+  {
+    "id": "dijon",
+    "name": "Dijon-Prenois",
+    "locality": "Dijon",
+    "country": "France",
+    "lat": "47.3625",
+    "lng": "4.89913",
+    "wikiTitle": "Dijon-Prenois",
+    "wiki": null
+  },
+  {
+    "id": "donington",
+    "name": "Donington Park",
+    "locality": "Castle Donington",
+    "country": "UK",
+    "lat": "52.8306",
+    "lng": "-1.37528",
+    "wikiTitle": "Donington_Park",
+    "wiki": {
+      "title": "Donington Park",
+      "summary": "Donington Park is a motorsport circuit located near Castle Donington in Leicestershire, England. The circuit business is now owned by Jonathan Palmer's MotorSport Vision organisation, and the surrounding Donington Park Estate, still owned by the Wheatcroft family, is currently under lease by MotorSport Vision until 2038. It has a capacity of 120,000, and is also the venue of the Download Festival.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Donington_circuit.svg/1920px-Donington_circuit.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Donington_Park"
+    }
+  },
+  {
+    "id": "essarts",
+    "name": "Rouen-Les-Essarts",
+    "locality": "Rouen",
+    "country": "France",
+    "lat": "49.3306",
+    "lng": "1.00458",
+    "wikiTitle": "Rouen-Les-Essarts",
+    "wiki": {
+      "title": "Rouen-Les-Essarts",
+      "summary": "Rouen-Les-Essarts was a 5.543 km (3.444 mi) motor racing circuit in Orival, near Rouen, France.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Rouen-Les-Essarts.svg/1280px-Rouen-Les-Essarts.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Rouen-Les-Essarts"
+    }
+  },
+  {
+    "id": "estoril",
+    "name": "Autódromo do Estoril",
+    "locality": "Estoril",
+    "country": "Portugal",
+    "lat": "38.7506",
+    "lng": "-9.39417",
+    "wikiTitle": "Circuito_do_Estoril",
+    "wiki": {
+      "title": "Circuito do Estoril",
+      "summary": "The Circuito do Estoril or Autódromo do Estoril, officially known as Autódromo Fernanda Pires da Silva, is a motorsport race track on the Portuguese Riviera, outside of Lisbon, owned by state-run holding management company Parpública. Its length is 4.182 km (2.599 mi). It was the home of the Formula One Portuguese Grand Prix from 1984 to 1996.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Estoril_track_map.svg/1920px-Estoril_track_map.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Circuito_do_Estoril"
+    }
+  },
+  {
+    "id": "fuji",
+    "name": "Fuji Speedway",
+    "locality": "Oyama",
+    "country": "Japan",
+    "lat": "35.3717",
+    "lng": "138.927",
+    "wikiTitle": "Fuji_Speedway",
+    "wiki": null
+  },
+  {
+    "id": "galvez",
+    "name": "Autódromo Juan y Oscar Gálvez",
+    "locality": "Buenos Aires",
+    "country": "Argentina",
+    "lat": "-34.6943",
+    "lng": "-58.4593",
+    "wikiTitle": "Autódromo_Oscar_y_Juan_Gálvez",
+    "wiki": {
+      "title": "Autódromo Oscar y Juan Gálvez",
+      "summary": "The Autódromo de Buenos Aires Oscar y Juan Gálvez is a 45,000 capacity motor racing circuit in Buenos Aires, Argentina built in 1952 under president Juan Perón, named Autódromo 17 de Octubre after the date of Loyalty Day until Perón's overthrow. It was later renamed after Argentinian racing driver brothers, Juan Gálvez (1916–1963) and Oscar Alfredo Gálvez (1913–1989).",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Aut%C3%B3dromo_Oscar_y_Juan_G%C3%A1lvez_Detalles.svg/3840px-Aut%C3%B3dromo_Oscar_y_Juan_G%C3%A1lvez_Detalles.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Aut%C3%B3dromo_Oscar_y_Juan_G%C3%A1lvez"
+    }
+  },
+  {
+    "id": "george",
+    "name": "Prince George Circuit",
+    "locality": "Eastern Cape Province",
+    "country": "South Africa",
+    "lat": "-33.0486",
+    "lng": "27.8736",
+    "wikiTitle": "Prince_George_Circuit",
+    "wiki": {
+      "title": "Prince George Circuit",
+      "summary": "Prince George Circuit is a race circuit in East London in Eastern Cape Province, South Africa. On this course the South African Grand Prix was hosted in 1934, and 1936 to 1939 when racing was halted due to World War II, and then in 1960–1966.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Prince_George_Circuit.svg/1280px-Prince_George_Circuit.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Prince_George_Circuit"
+    }
+  },
+  {
+    "id": "hockenheimring",
+    "name": "Hockenheimring",
+    "locality": "Hockenheim",
+    "country": "Germany",
+    "lat": "49.3278",
+    "lng": "8.56583",
+    "wikiTitle": "Hockenheimring",
+    "wiki": {
+      "title": "Hockenheimring",
+      "summary": "The Hockenheimring, officially Hockenheimring Baden-Württemberg, is a motor racing circuit situated in the Rhine valley near the town of Hockenheim in Baden-Württemberg, Germany, located on the Bertha Benz Memorial Route. Amongst other motor racing events, it has hosted the German Grand Prix, most recently in 2019. The circuit is nearly flat. The circuit has an FIA Grade 1 licence.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Hockenheim2012.svg/1280px-Hockenheim2012.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Hockenheimring"
+    }
+  },
+  {
+    "id": "hungaroring",
+    "name": "Hungaroring",
+    "locality": "Budapest",
+    "country": "Hungary",
+    "lat": "47.5789",
+    "lng": "19.2486",
+    "wikiTitle": "Hungaroring",
+    "wiki": {
+      "title": "Hungaroring",
+      "summary": "The Hungaroring is a 4.381 km (2.722 mi) motorsport racetrack in Mogyoród, Pest County, Hungary, where the Formula One Hungarian Grand Prix is held. In 1986, it became the location of the first Formula One Grand Prix behind the Iron Curtain. Bernie Ecclestone wanted a race in the USSR, but a Hungarian friend recommended Budapest. They wanted a street circuit similar to the Circuit de Monaco to be built in the Népliget – Budapest's largest park – but the government decided to build a new circuit just outside the city near a major highway. Construction works started on 1 October 1985. It was built in eight months, less time than any other Formula One circuit. The first race was held on 24 March 1986, in memory of János Drapál, the first Hungarian who won motorcycle Grand Prix races.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Hungaroring2026.svg/960px-Hungaroring2026.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Hungaroring"
+    }
+  },
+  {
+    "id": "imola",
+    "name": "Autodromo Enzo e Dino Ferrari",
+    "locality": "Imola",
+    "country": "Italy",
+    "lat": "44.3439",
+    "lng": "11.7167",
+    "wikiTitle": "Imola_Circuit",
+    "wiki": {
+      "title": "Imola Circuit",
+      "summary": "The Imola Circuit, officially called Autodromo Internazionale Enzo e Dino Ferrari, is a 4.909 km (3.050 mi) motor racing circuit. It is located in the town of Imola, in the Emilia-Romagna region of Italy, 40 km (25 mi) east of Bologna. Initially used for motorcycle racing, the first race at Imola was held in 1953. The circuit has an FIA Grade One licence. The circuit is named after the founder of the Ferrari car company, Enzo Ferrari (1898–1988), and his son Alfredo \"Dino\" Ferrari (1932–1956). It was called the Autodromo di Imola from 1953 to 1956 and the Autodromo Dino Ferrari from 1957 to 1988.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Imola_2009.svg/1920px-Imola_2009.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Imola_Circuit"
+    }
+  },
+  {
+    "id": "indianapolis",
+    "name": "Indianapolis Motor Speedway",
+    "locality": "Indianapolis",
+    "country": "USA",
+    "lat": "39.795",
+    "lng": "-86.2347",
+    "wikiTitle": "Indianapolis_Motor_Speedway",
+    "wiki": {
+      "title": "Indianapolis Motor Speedway",
+      "summary": "The Indianapolis Motor Speedway is a motor racing circuit located in Speedway, Indiana, United States, an enclave suburb of Indianapolis, Indiana. It is the home of the Indianapolis 500 and the Brickyard 400, and formerly the home of the United States Grand Prix and the Indianapolis motorcycle Grand Prix. It is located six miles (9.7 km) west of Downtown Indianapolis.",
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/fa/Indianapolis_Motor_Speedway_logo.svg/250px-Indianapolis_Motor_Speedway_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Indianapolis_Motor_Speedway"
+    }
+  },
+  {
+    "id": "interlagos",
+    "name": "Autódromo José Carlos Pace",
+    "locality": "São Paulo",
+    "country": "Brazil",
+    "lat": "-23.7036",
+    "lng": "-46.6997",
+    "wikiTitle": "Interlagos_Circuit",
+    "wiki": {
+      "title": "Interlagos Circuit",
+      "summary": "The Autódromo José Carlos Pace, better known as Interlagos, is a 4.309 km (2.677 mi) motorsport circuit located in the city of São Paulo, Brazil. It was inaugurated on 12 May 1940, by the federal intervener of the state of São Paulo, Adhemar de Barros. In 1985, the circuit was renamed to honor the Formula 1 driver José Carlos Pace, who died in a plane crash in 1977. It is also his final resting place since 2024. It runs counterclockwise. The facilities also include a kart circuit named after Ayrton Senna.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Aut%C3%B3dromo_Jos%C3%A9_Carlos_Pace_%28AKA_Interlagos%29_track_map.svg/1920px-Aut%C3%B3dromo_Jos%C3%A9_Carlos_Pace_%28AKA_Interlagos%29_track_map.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Interlagos_Circuit"
+    }
+  },
+  {
+    "id": "istanbul",
+    "name": "Istanbul Park",
+    "locality": "Istanbul",
+    "country": "Turkey",
+    "lat": "40.9517",
+    "lng": "29.405",
+    "wikiTitle": "Istanbul_Park",
+    "wiki": {
+      "title": "Istanbul Park",
+      "summary": "Istanbul Park, also known as the TOSFED İstanbul Park for marketing purposes, is a motor sports race track in the Tuzla district of Istanbul, Turkey. Designed by Hermann Tilke, it opened on 19–21 August 2005. It has been called \"the best race track in the world\" by former Formula One Chief Executive Bernie Ecclestone, who held the managing rights of the circuit between 2007 and 2011.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Istanbul_park.svg/1920px-Istanbul_park.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Istanbul_Park"
+    }
+  },
+  {
+    "id": "jacarepagua",
+    "name": "Autódromo Internacional Nelson Piquet",
+    "locality": "Rio de Janeiro",
+    "country": "Brazil",
+    "lat": "-22.9756",
+    "lng": "-43.395",
+    "wikiTitle": "Autódromo_Internacional_Nelson_Piquet",
+    "wiki": {
+      "title": "Autódromo Internacional Nelson Piquet",
+      "summary": "The Autódromo Internacional Nelson Piquet, also known as Jacarepaguá after the neighbourhood in which it was located, and also as the Autódromo Riocentro, was a motorsport circuit in Rio de Janeiro, Brazil. Opened in January 1978, a few weeks before the 1978 Brazilian Grand Prix, it hosted the Formula One Brazilian Grand Prix on ten occasions, and was also used for CART, motorcycle racing and stock car racing. In 2012, it was demolished to make way for facilities to be used at the 2016 Summer Olympics.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Jacarepagu%C3%A1-short_circuit.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Aut%C3%B3dromo_Internacional_Nelson_Piquet"
+    }
+  },
+  {
+    "id": "jarama",
+    "name": "Jarama",
+    "locality": "Madrid",
+    "country": "Spain",
+    "lat": "40.6171",
+    "lng": "-3.58558",
+    "wikiTitle": "Circuito_del_Jarama",
+    "wiki": {
+      "title": "Circuito del Jarama",
+      "summary": "The Circuito de Madrid Jarama - RACE, formerly known as Circuito del Jarama and Circuito Permanente del Jarama, is a motorsport racetrack located in San Sebastián de los Reyes, 32 km (20 mi) north of Madrid. It was home to the Spanish Grand Prix nine times between 1968 and 1981, and the Spanish motorcycle Grand Prix 15 times between 1969 and 1988.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Circuito_Permanente_del_Jarama.svg/1920px-Circuito_Permanente_del_Jarama.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Circuito_del_Jarama"
+    }
+  },
+  {
+    "id": "jeddah",
+    "name": "Jeddah Corniche Circuit",
+    "locality": "Jeddah",
+    "country": "Saudi Arabia",
+    "lat": "21.6319",
+    "lng": "39.1044",
+    "wikiTitle": "Jeddah_Corniche_Circuit",
+    "wiki": {
+      "title": "Jeddah Corniche Circuit",
+      "summary": "The Jeddah Corniche Circuit is a motor racing street circuit in Jeddah, Saudi Arabia. It currently hosts the Formula One Saudi Arabian Grand Prix since 2021, and the Formula E Jeddah ePrix since 2025. The circuit is located on the Jeddah Corniche adjoining the Red Sea.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Jeddah_Corniche_Circuit_Logo.svg/330px-Jeddah_Corniche_Circuit_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Jeddah_Corniche_Circuit"
+    }
+  },
+  {
+    "id": "jerez",
+    "name": "Circuito de Jerez",
+    "locality": "Jerez de la Frontera",
+    "country": "Spain",
+    "lat": "36.7083",
+    "lng": "-6.03417",
+    "wikiTitle": "Circuito_de_Jerez",
+    "wiki": {
+      "title": "Circuito de Jerez",
+      "summary": "Circuito de Jerez – Ángel Nieto is a 4.428 km (2.751 mi) racing circuit located close to the city of Jerez de la Frontera, 90 km (56 mi) south of Seville and deep within the sherry-producing region in the south of Spain. The project was led by the Spanish engineer Manuel Medina Lara, based on a preliminary idea from Alessandro Rocci.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Circuito_de_Jerez_v2.svg/1280px-Circuito_de_Jerez_v2.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Circuito_de_Jerez"
+    }
+  },
+  {
+    "id": "kyalami",
+    "name": "Kyalami",
+    "locality": "Midrand",
+    "country": "South Africa",
+    "lat": "-25.9894",
+    "lng": "28.0767",
+    "wikiTitle": "Kyalami",
+    "wiki": {
+      "title": "Kyalami",
+      "summary": "Kyalami Grand Prix Circuit is a 4.529 km (2.814 mi) motor racing circuit located in Midrand, Gauteng, South Africa, just north of Johannesburg. The name Kyalami also commonly refers to the suburb where the race track is located. The circuit has been used for Grand Prix and Formula One races and has hosted the South African Grand Prix twenty times. Among the Formula One races held at the track the 1977 South African Grand Prix stands out, as it is principally remembered for the fatal accident that claimed the lives of race marshal Frederick Jansen van Vuuren and driver Tom Pryce. In recent years, the area surrounding the circuit has developed into a residential and commercial suburb of Johannesburg. More recently, Kyalami has played host to five rounds of the Superbike World Championship from 1998 to 2002 and later in 2009 and 2010, the season finale of the Superstars Series in 2009 and 2010, and the South African round of the 2008–09 A1 Grand Prix season. International racing returned to the circuit in November 2019, when it hosted the 2019 Kyalami 9 Hours, serving as the season finale of the 2019 Intercontinental GT Challenge.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/92/Kyalami_16.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Kyalami"
+    }
+  },
+  {
+    "id": "las_vegas",
+    "name": "Las Vegas Street Circuit",
+    "locality": "Nevada",
+    "country": "USA",
+    "lat": "36.1162",
+    "lng": "-115.174",
+    "wikiTitle": "Las_Vegas_Strip_Circuit",
+    "wiki": {
+      "title": "Las Vegas Strip Circuit",
+      "summary": "The Las Vegas Strip Circuit is a street circuit around parts of the Las Vegas Strip in Paradise, Nevada, immediately adjacent to Las Vegas, Nevada. It winds through the streets of the city and comprises the Las Vegas Strip, a section of Las Vegas Boulevard that is home to the city's major hotels and casinos. It incorporates some of the most notable landmarks of the city, including MSG Sphere, Caesars Palace, Bellagio, and Paris Las Vegas.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/2023_Las_Vegas_street_circuit.svg/1280px-2023_Las_Vegas_street_circuit.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Las_Vegas_Strip_Circuit"
+    }
+  },
+  {
+    "id": "lemans",
+    "name": "Le Mans",
+    "locality": "Le Mans",
+    "country": "France",
+    "lat": "47.95",
+    "lng": "0.224231",
+    "wikiTitle": "Circuit_de_la_Sarthe",
+    "wiki": {
+      "title": "Circuit de la Sarthe",
+      "summary": "The Circuit de la Sarthe, known for its Circuit des 24 Heures du Mans variation after the 24-hour semi-permanent circuit, located in Le Mans, Sarthe, France, is a permanent auto sport circuit. It is the host of the 24 Hours of Le Mans auto race and widely known as the site of the 1955 Le Mans disaster, the deadliest event in motorsport history.",
+      "image": "https://upload.wikimedia.org/wikipedia/en/b/bc/Circuit_des_24_Heures_du_Mans_logo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Circuit_de_la_Sarthe"
+    }
+  },
+  {
+    "id": "long_beach",
+    "name": "Long Beach",
+    "locality": "California",
+    "country": "USA",
+    "lat": "33.7651",
+    "lng": "-118.189",
+    "wikiTitle": "Long_Beach,_California",
+    "wiki": {
+      "title": "Long Beach, California",
+      "summary": "Long Beach is a coastal city in southeastern Los Angeles County, California, United States. It is the 44th-most populous city in the United States, with a population of 450,469 as of 2025. A charter city, Long Beach is the 7th-most populous city in California, the 2nd-most populous city in Los Angeles County, and the largest city in California that is not a county seat.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Long_beach3_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Long_Beach%2C_California"
+    }
+  },
+  {
+    "id": "losail",
+    "name": "Lusail International Circuit",
+    "locality": "Lusail",
+    "country": "Qatar",
+    "lat": "25.49",
+    "lng": "51.4542",
+    "wikiTitle": "Lusail_International_Circuit",
+    "wiki": {
+      "title": "Lusail International Circuit",
+      "summary": "The Lusail International Circuit is a motor racing circuit located just outside the city of Lusail, north of Doha, Qatar. The track is 5.419 km (3.367 mi) in length, with a main straight of 1.068 km (0.664 mi). The circuit has an FIA Grade 1 license. It is surrounded by artificial grass intended to stop the sand encroaching on the track.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Lusail_International_Circuit_2023.svg/1280px-Lusail_International_Circuit_2023.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Lusail_International_Circuit"
+    }
+  },
+  {
+    "id": "madring",
+    "name": "Madring",
+    "locality": "Madrid",
+    "country": "Spain",
+    "lat": "40.46528",
+    "lng": "-3.61528",
+    "wikiTitle": "Madring",
+    "wiki": null
+  },
+  {
+    "id": "magny_cours",
+    "name": "Circuit de Nevers Magny-Cours",
+    "locality": "Magny Cours",
+    "country": "France",
+    "lat": "46.8642",
+    "lng": "3.16361",
+    "wikiTitle": "Circuit_de_Nevers_Magny-Cours",
+    "wiki": null
+  },
+  {
+    "id": "marina_bay",
+    "name": "Marina Bay Street Circuit",
+    "locality": "Marina Bay",
+    "country": "Singapore",
+    "lat": "1.2914",
+    "lng": "103.864",
+    "wikiTitle": "Marina_Bay_Street_Circuit",
+    "wiki": {
+      "title": "Marina Bay Street Circuit",
+      "summary": "The Marina Bay Street Circuit is a street circuit around Marina Bay, Singapore, encompassing the planning areas of Downtown Core and Kallang.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Marina_Bay_circuit_2023.svg/960px-Marina_Bay_circuit_2023.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Marina_Bay_Street_Circuit"
+    }
+  },
+  {
+    "id": "miami",
+    "name": "Miami International Autodrome",
+    "locality": "Miami",
+    "country": "USA",
+    "lat": "25.9581",
+    "lng": "-80.2389",
+    "wikiTitle": "Miami_International_Autodrome",
+    "wiki": {
+      "title": "Miami International Autodrome",
+      "summary": "The Miami International Autodrome is a purpose-built temporary circuit around Hard Rock Stadium and its private facilities in Miami Gardens, Florida, United States. The track is 3.363 mi (5.412 km) long and features 19 corners with an average speed in a Formula One car of around 139 mph (224 km/h) in qualifying. The track was designed by Formula One track designers, Apex Circuit Design, for the Miami Grand Prix, which was added to the Formula One calendar for the 2022 World Championship. The circuit is primarily used for Formula One events; Formula E began to use a modified layout of the circuit for the Miami ePrix from the 2025–26 season onward.",
+      "image": "https://upload.wikimedia.org/wikipedia/en/4/45/Miami_International_Autodrome_Logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Miami_International_Autodrome"
+    }
+  },
+  {
+    "id": "monaco",
+    "name": "Circuit de Monaco",
+    "locality": "Monte Carlo",
+    "country": "Monaco",
+    "lat": "43.7347",
+    "lng": "7.42056",
+    "wikiTitle": "Circuit_de_Monaco",
+    "wiki": null
+  },
+  {
+    "id": "monsanto",
+    "name": "Monsanto Park Circuit",
+    "locality": "Lisbon",
+    "country": "Portugal",
+    "lat": "38.7197",
+    "lng": "-9.20306",
+    "wikiTitle": "Circuito_de_Monsanto",
+    "wiki": null
+  },
+  {
+    "id": "montjuic",
+    "name": "Montjuïc",
+    "locality": "Barcelona",
+    "country": "Spain",
+    "lat": "41.3664",
+    "lng": "2.15167",
+    "wikiTitle": "Montjuïc_circuit",
+    "wiki": null
+  },
+  {
+    "id": "monza",
+    "name": "Autodromo Nazionale di Monza",
+    "locality": "Monza",
+    "country": "Italy",
+    "lat": "45.6156",
+    "lng": "9.28111",
+    "wikiTitle": "Monza_Circuit",
+    "wiki": {
+      "title": "Monza Circuit",
+      "summary": "The Monza Circuit, officially called the Autodromo Nazionale di Monza, is a 5.793 km (3.600 mi) race track near the city of Monza, north of Milan, in Italy. Built in 1922, it was the world's fourth purpose-built motor racing circuit after Aspendale, Brooklands and Indianapolis, and the oldest in mainland Europe. The circuit's biggest event is the Italian Grand Prix. With the exception of the 1980 running when the track was closed while undergoing refurbishment, the race has been hosted there since 1949, being one of only three other tracks, to consistently feature on the Formula One calendar since its inaugural season. The circuit is also known as \"the Temple of Speed\" due to its long straights and high-speed corners.",
+      "image": "https://upload.wikimedia.org/wikipedia/en/f/f1/Autodromo_Nazionale_Monza_circuit_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Monza_Circuit"
+    }
+  },
+  {
+    "id": "mosport",
+    "name": "Mosport International Raceway",
+    "locality": "Ontario",
+    "country": "Canada",
+    "lat": "44.0481",
+    "lng": "-78.6756",
+    "wikiTitle": "Canadian_Tire_Motorsport_Park",
+    "wiki": {
+      "title": "Canadian Tire Motorsport Park",
+      "summary": "Canadian Tire Motorsport Park is a multi-track motorsport venue that is located north of Orono in Clarington, Ontario, Canada, which is approximately 75 km (47 mi) east of Toronto. The facility features a 3.957 km (2.459 mi), 10-turn road course; a 2.900 km (1.802 mi) advance driver and race driver training facility with a 0.402 km (0.250 mi) skid pad and a 1.500 km (0.932 mi) kart track. The name \"Mosport\", a portmanteau of Motor Sport, came from the enterprise formed to build the track.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Mosport-CTMP.svg/1920px-Mosport-CTMP.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Canadian_Tire_Motorsport_Park"
+    }
+  },
+  {
+    "id": "mugello",
+    "name": "Autodromo Internazionale del Mugello",
+    "locality": "Mugello",
+    "country": "Italy",
+    "lat": "43.9975",
+    "lng": "11.3719",
+    "wikiTitle": "Mugello_Circuit",
+    "wiki": null
+  },
+  {
+    "id": "nivelles",
+    "name": "Nivelles-Baulers",
+    "locality": "Brussels",
+    "country": "Belgium",
+    "lat": "50.6211",
+    "lng": "4.32694",
+    "wikiTitle": "Nivelles-Baulers",
+    "wiki": {
+      "title": "Nivelles-Baulers",
+      "summary": "Nivelles-Baulers was a 2.314 mi (3.724 km) race track in Nivelles /Nijvel near Brussels, Belgium.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Circuit_Nivelles-Baulers.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Nivelles-Baulers"
+    }
+  },
+  {
+    "id": "nurburgring",
+    "name": "Nürburgring",
+    "locality": "Nürburg",
+    "country": "Germany",
+    "lat": "50.3356",
+    "lng": "6.9475",
+    "wikiTitle": "Nürburgring",
+    "wiki": {
+      "title": "Nürburgring",
+      "summary": "The Nürburgring is a 150,000-person capacity motorsports complex located in the town of Nürburg, Rhineland-Palatinate, Germany. It features a Grand Prix race track built in 1984, and a long Nordschleife configuration, built in the 1920s, around the village and medieval castle of Nürburg in the Eifel mountains. The north loop is 20.830 km (12.943 mi) long and contains more than 300 metres of elevation change from its lowest to highest points. Scottish racing driver Jackie Stewart famously nicknamed the track \"the Green Hell\".",
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/49/Nurburgring.svg/250px-Nurburgring.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/N%C3%BCrburgring"
+    }
+  },
+  {
+    "id": "okayama",
+    "name": "Okayama International Circuit",
+    "locality": "Okayama",
+    "country": "Japan",
+    "lat": "34.915",
+    "lng": "134.221",
+    "wikiTitle": "Okayama_International_Circuit",
+    "wiki": {
+      "title": "Okayama International Circuit",
+      "summary": "Okayama International Circuit (岡山国際サーキット), formerly known as TI Circuit Aida (TIサーキット英田) before 2005, is a 3.703 km (2.301 mi) private motorsport race track in Mimasaka, Okayama Prefecture, Japan. TI was the abbreviation of \"Tanaka International\" after the name of the golf club owner, Hajime Tanaka, though the name of the circuit was officially \"TI Circuit Aida\".",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Circuit_TI_%28Aida%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Okayama_International_Circuit"
+    }
+  },
+  {
+    "id": "pedralbes",
+    "name": "Circuit de Pedralbes",
+    "locality": "Barcelona",
+    "country": "Spain",
+    "lat": "41.3903",
+    "lng": "2.11667",
+    "wikiTitle": "Pedralbes_Circuit",
+    "wiki": {
+      "title": "Pedralbes Circuit",
+      "summary": "The Pedralbes Circuit was a 6.333 km (3.935 mi) street racing course in Barcelona, Catalonia, Spain.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/59/Circuit_Pedralbes.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Pedralbes_Circuit"
+    }
+  },
+  {
+    "id": "pescara",
+    "name": "Pescara Circuit",
+    "locality": "Pescara",
+    "country": "Italy",
+    "lat": "42.475",
+    "lng": "14.1508",
+    "wikiTitle": "Pescara_Circuit",
+    "wiki": {
+      "title": "Pescara Circuit",
+      "summary": "The Pescara Circuit was a 25.801 km (16.032 mi) race course made up entirely of public roads near Pescara, Italy, that hosted the Coppa Acerbo auto race. Pescara is the longest circuit to ever host a Formula One Grand Prix, but was used only once, for the 1957 Pescara Grand Prix, in which Scuderia Ferrari remained absent.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Circuito_di_Pescara.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Pescara_Circuit"
+    }
+  },
+  {
+    "id": "phoenix",
+    "name": "Phoenix street circuit",
+    "locality": "Phoenix",
+    "country": "USA",
+    "lat": "33.4479",
+    "lng": "-112.075",
+    "wikiTitle": "Phoenix_street_circuit",
+    "wiki": {
+      "title": "Phoenix Street Circuit",
+      "summary": "The Formula One United States Grand Prix was held on the Phoenix Street Circuit in Phoenix, Arizona, from 1989 to 1991. It was held in downtown by the Phoenix Civic Plaza and the America West Arena, prior to the introduction of the state's baseball stadium, Bank One Ballpark. The United States Grand Prix lasted in Phoenix for three years, but was dropped without explanation by Formula One management. There were no further Formula One races in the US until the Indianapolis Motor Speedway first held a Grand Prix in 2000.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Phoenix_Grand_Prix_Route_-_1991.svg/1920px-Phoenix_Grand_Prix_Route_-_1991.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Phoenix_Street_Circuit"
+    }
+  },
+  {
+    "id": "portimao",
+    "name": "Autódromo Internacional do Algarve",
+    "locality": "Portimão",
+    "country": "Portugal",
+    "lat": "37.227",
+    "lng": "-8.6267",
+    "wikiTitle": "Algarve_International_Circuit",
+    "wiki": {
+      "title": "Algarve International Circuit",
+      "summary": "The Algarve International Circuit, also known as the Portimão Circuit, is a 4.653 km (2.891 mi) race circuit located in Portimão, Algarve region, Portugal. The development includes a karting track, off-road track, technology park, five-star hotel, sports complex and apartments.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Aut%C3%B3dromo_do_Algarve_F1_Sectors.svg/1280px-Aut%C3%B3dromo_do_Algarve_F1_Sectors.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Algarve_International_Circuit"
+    }
+  },
+  {
+    "id": "red_bull_ring",
+    "name": "Red Bull Ring",
+    "locality": "Spielberg",
+    "country": "Austria",
+    "lat": "47.2197",
+    "lng": "14.7647",
+    "wikiTitle": "Red_Bull_Ring",
+    "wiki": {
+      "title": "Red Bull Ring",
+      "summary": "The Red Bull Ring is a 4.326 km (2.688 mi) motorsport race track in Spielberg, Styria, Austria. The race circuit was founded as Österreichring and hosted the Austrian Grand Prix for 18 consecutive years, from 1970 to 1987. It was later shortened, rebuilt and renamed the A1-Ring, and it hosted the Austrian Grand Prix again from 1997 to 2003.",
+      "image": "https://upload.wikimedia.org/wikipedia/en/8/86/Logo_for_Red_Bull_Ring.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Red_Bull_Ring"
+    }
+  },
+  {
+    "id": "reims",
+    "name": "Reims-Gueux",
+    "locality": "Reims",
+    "country": "France",
+    "lat": "49.2542",
+    "lng": "3.93083",
+    "wikiTitle": "Reims-Gueux",
+    "wiki": {
+      "title": "Reims-Gueux",
+      "summary": "Reims-Gueux was a motor racing circuit made up of rural public roads, located in Gueux, 8 km (5.0 mi) west of Reims in the Champagne region of north-eastern France, established in 1926 as the second venue of the Grand Prix de la Marne. The triangular layout of public roads formed three sectors between the villages of Thillois and Gueux over the La Garenne / Gueux intersection of Route nationale 31. The circuit became known to be among the fastest of the era for its two long straights allowing maximum straight-line speed, resulting in many famous slipstream battles.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Circuit-Reims-1954.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Reims-Gueux"
+    }
+  },
+  {
+    "id": "ricard",
+    "name": "Circuit Paul Ricard",
+    "locality": "Le Castellet",
+    "country": "France",
+    "lat": "43.2506",
+    "lng": "5.79167",
+    "wikiTitle": "Circuit_Paul_Ricard",
+    "wiki": {
+      "title": "Circuit Paul Ricard",
+      "summary": "The Circuit Paul Ricard is a French motorsport race track located in Le Castellet, Var, near Marseille. It was built in 1969 with finance from pastis magnate Paul Ricard, who wanted to experience the challenge of building a racetrack. The circuit hosted the Formula One French Grand Prix intermittently from 1971 to 2022, and the French motorcycle Grand Prix intermittently from 1973 to 1999. It currently hosts the Bol d'Or motorcycle race since 2015, and rounds of the European Le Mans Series and GT World Challenge Europe Endurance Cup.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Le_Castellet_2019_all_layouts.svg/3840px-Le_Castellet_2019_all_layouts.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Circuit_Paul_Ricard"
+    }
+  },
+  {
+    "id": "riverside",
+    "name": "Riverside International Raceway",
+    "locality": "California",
+    "country": "USA",
+    "lat": "33.937",
+    "lng": "-117.273",
+    "wikiTitle": "Riverside_International_Raceway",
+    "wiki": {
+      "title": "Riverside International Raceway",
+      "summary": "Riverside International Raceway was an auto racing complex in Moreno Valley, California, within Riverside County. The complex throughout its history featured multiple layouts, including various road course layouts, oval layouts, and a dragstrip. From its opening in 1957 until its closure in 1989, the facility hosted numerous major racing events, including Formula One, NASCAR, and IMSA GT Championship events. The track since its closure has been demolished, with a majority of the former track site now occupied by a shopping district highlighted by the Moreno Valley Mall.",
+      "image": "https://upload.wikimedia.org/wikipedia/en/f/f3/RIRLogo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Riverside_International_Raceway"
+    }
+  },
+  {
+    "id": "rodriguez",
+    "name": "Autódromo Hermanos Rodríguez",
+    "locality": "Mexico City",
+    "country": "Mexico",
+    "lat": "19.4042",
+    "lng": "-99.0907",
+    "wikiTitle": "Autódromo_Hermanos_Rodríguez",
+    "wiki": {
+      "title": "Autódromo Hermanos Rodríguez",
+      "summary": "The Autódromo Hermanos Rodríguez is a 4.304 km (2.674 mi) motorsport race track in Mexico City, Mexico, named after the racing drivers Ricardo Rodríguez (1942–1962) and Pedro Rodríguez (1940–1971). The circuit got its current name in 1979 after Ricardo Rodríguez died in practice for the non-Championship 1962 Mexican Grand Prix and his brother Pedro was also killed behind the wheel nine years later. Since 2015, the track has once again hosted the Formula One Mexican Grand Prix, an event it previously hosted in two separate periods on a different layout, the last occasion of which was in 1992. Since 2021 the event has been held under the name \"Mexico City Grand Prix\".",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Aut%C3%B3dromo_Hermanos_Rodr%C3%ADguez_2015.svg/960px-Aut%C3%B3dromo_Hermanos_Rodr%C3%ADguez_2015.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Aut%C3%B3dromo_Hermanos_Rodr%C3%ADguez"
+    }
+  },
+  {
+    "id": "sebring",
+    "name": "Sebring International Raceway",
+    "locality": "Florida",
+    "country": "USA",
+    "lat": "27.4547",
+    "lng": "-81.3483",
+    "wikiTitle": "Sebring_International_Raceway",
+    "wiki": {
+      "title": "Sebring International Raceway",
+      "summary": "Sebring International Raceway is a road course auto racing facility in the southeastern United States, located near Sebring, Florida.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Sebring_International_Raceway.svg/1280px-Sebring_International_Raceway.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Sebring_International_Raceway"
+    }
+  },
+  {
+    "id": "sepang",
+    "name": "Sepang International Circuit",
+    "locality": "Kuala Lumpur",
+    "country": "Malaysia",
+    "lat": "2.76083",
+    "lng": "101.738",
+    "wikiTitle": "Sepang_International_Circuit",
+    "wiki": {
+      "title": "Sepang International Circuit",
+      "summary": "Sepang International Circuit, known as Petronas Sepang International Circuit for commercial reasons, is a 5.543 km (3.444 mi) motorsport race track in Sepang, Selangor, Malaysia. It is located approximately 45 km (28 mi) south of Kuala Lumpur, close to Kuala Lumpur International Airport. It hosted the Formula One Malaysian Grand Prix from 1999 to 2017 and a relocated Bahrain Grand Prix in 2026, and is also the venue for the Malaysian Motorcycle Grand Prix, the Malaysia Merdeka Endurance Race, and other major motorsport events.",
+      "image": "https://upload.wikimedia.org/wikipedia/en/d/da/Petronas_Sepang_International_Circuit_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Sepang_International_Circuit"
+    }
+  },
+  {
+    "id": "shanghai",
+    "name": "Shanghai International Circuit",
+    "locality": "Shanghai",
+    "country": "China",
+    "lat": "31.3389",
+    "lng": "121.22",
+    "wikiTitle": "Shanghai_International_Circuit",
+    "wiki": {
+      "title": "Shanghai International Circuit",
+      "summary": "The Shanghai International Circuit, a.k.a. SAIC Shanghai International Circuit for sponsorship purposes, is a motorsport race track, situated in the Jiading, Shanghai, China. The circuit is best known as the venue for the annual Chinese Grand Prix which was hosted from 2004 to 2019, and from 2024 onwards. Besides Chinese Grand Prix, the circuit also hosts Shanghai ePrix starting from 2024.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Shanghai_International_Racing_Circuit_track_map.svg/1280px-Shanghai_International_Racing_Circuit_track_map.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Shanghai_International_Circuit"
+    }
+  },
+  {
+    "id": "silverstone",
+    "name": "Silverstone Circuit",
+    "locality": "Silverstone",
+    "country": "UK",
+    "lat": "52.0786",
+    "lng": "-1.01694",
+    "wikiTitle": "Silverstone_Circuit",
+    "wiki": {
+      "title": "Silverstone Circuit",
+      "summary": "The Silverstone Circuit is a motor racing circuit in England, near the Northamptonshire villages Silverstone and Whittlebury. It is the home of the British Grand Prix, which it first hosted as the 1948 British Grand Prix. The 1950 British Grand Prix at Silverstone was the first race in the newly created World Championship of Drivers. The race rotated between Silverstone, Aintree and Brands Hatch from 1955 to 1986, but settled permanently at the Silverstone track in 1987. The circuit also hosts the British round of the MotoGP series.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Circuit_Silverstone_2011.svg/960px-Circuit_Silverstone_2011.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Silverstone_Circuit"
+    }
+  },
+  {
+    "id": "sochi",
+    "name": "Sochi Autodrom",
+    "locality": "Sochi",
+    "country": "Russia",
+    "lat": "43.4057",
+    "lng": "39.9578",
+    "wikiTitle": "Sochi_Autodrom",
+    "wiki": {
+      "title": "Sirius Autodrom",
+      "summary": "The Sirius Autodrom, known before 2024 as Sochi Autodrom and originally as the Sochi International Street Circuit and the Sochi Olympic Park Circuit, is a 2.313 km (1.437 mi) permanent race track in the settlement of Sirius next to the Black Sea resort city of Sochi in Krasnodar Krai, Russia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Sirius_track.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Sirius_Autodrom"
+    }
+  },
+  {
+    "id": "spa",
+    "name": "Circuit de Spa-Francorchamps",
+    "locality": "Spa",
+    "country": "Belgium",
+    "lat": "50.4372",
+    "lng": "5.97139",
+    "wikiTitle": "Circuit_de_Spa-Francorchamps",
+    "wiki": {
+      "title": "Circuit de Spa-Francorchamps",
+      "summary": "The Circuit de Spa-Francorchamps, informally referred to as Spa, is a 7.004 km (4.352 mi) motor-racing circuit located in Francorchamps, Stavelot, Wallonia, Belgium, about 8 km (5.0 mi) southeast of Spa. It is the current venue of the Formula One Belgian Grand Prix, hosting its first Grand Prix in 1925, also hosting an F1 race in the first ever F1 season with the 1950 Belgian Grand Prix, and has held a Grand Prix every year since 1985 except 2003 and 2006.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Spa-Francorchamps_of_Belgium.svg/1920px-Spa-Francorchamps_of_Belgium.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Circuit_de_Spa-Francorchamps"
+    }
+  },
+  {
+    "id": "suzuka",
+    "name": "Suzuka Circuit",
+    "locality": "Suzuka",
+    "country": "Japan",
+    "lat": "34.8431",
+    "lng": "136.541",
+    "wikiTitle": "Suzuka_International_Racing_Course",
+    "wiki": {
+      "title": "Suzuka Circuit",
+      "summary": "The Suzuka International Racing Course , a.k.a. the Suzuka Circuit , is a 5.807 km (3.608 mi) long motorsport race track located in Ino, Suzuka City, Mie Prefecture, Japan, and operated by Honda Mobilityland, a subsidiary of Honda Motor Co, Ltd. It has a capacity of 155,000. It is most well known for its use in the international Formula One and Japanese Super Formula championships.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Suzuka_circuit_map--2005.svg/1280px-Suzuka_circuit_map--2005.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Suzuka_Circuit"
+    }
+  },
+  {
+    "id": "tremblant",
+    "name": "Circuit Mont-Tremblant",
+    "locality": "Quebec",
+    "country": "Canada",
+    "lat": "46.1877",
+    "lng": "-74.6099",
+    "wikiTitle": "Circuit_Mont-Tremblant",
+    "wiki": {
+      "title": "Circuit Mont-Tremblant",
+      "summary": "Circuit Mont-Tremblant is a 4.218 km (2.621 mi) road racing circuit located in Mont-Tremblant, Quebec, approximately 130 km (81 mi) north of Montreal, Canada. It is the second-oldest racing circuit in the country. Originally known as Circuit Mont-Tremblant–St-Jovite, the venue was renamed in the 1970s. Situated near the Mont-Tremblant ski resort, the circuit features a twisting fifteen-corner layout that follows the natural topography and elevation changes of the surrounding terrain.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Circuit_Mont-Tremblant_Track_Map.svg/960px-Circuit_Mont-Tremblant_Track_Map.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Circuit_Mont-Tremblant"
+    }
+  },
+  {
+    "id": "valencia",
+    "name": "Valencia Street Circuit",
+    "locality": "Valencia",
+    "country": "Spain",
+    "lat": "39.4589",
+    "lng": "-0.331667",
+    "wikiTitle": "Valencia_Street_Circuit",
+    "wiki": {
+      "title": "Valencia Street Circuit",
+      "summary": "The Valencia Street Circuit was a street circuit in Valencia, Spain which hosted the Formula One European Grand Prix for five years (2008–2012). The first Formula One race meeting on the circuit was held over the 23–24 August 2008 weekend, with Felipe Massa winning the main event, the European Grand Prix, after starting from pole position. The circuit used the roads skirting the city's harbour and America's Cup port area – including a section over a 140-metre-long (460 ft) swing bridge – and also included some roads designed exclusively for racing purposes by the German architect Hermann Tilke, who also designed the infrastructure buildings for the circuit. The 2012 edition took place on 24 June and was the last to go under the name of the European Grand Prix until 2016, when the Baku City Circuit used the title for one year. The circuit has been left abandoned after a deal fell through to alternate this venue with Catalunya in Barcelona to host the Spanish Grand Prix.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Circuit_Valencia_street.svg/500px-Circuit_Valencia_street.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Valencia_Street_Circuit"
+    }
+  },
+  {
+    "id": "vegas",
+    "name": "Las Vegas Strip Street Circuit",
+    "locality": "Las Vegas",
+    "country": "USA",
+    "lat": "36.1147",
+    "lng": "-115.173",
+    "wikiTitle": "Las_Vegas_Grand_Prix",
+    "wiki": {
+      "title": "Las Vegas Grand Prix",
+      "summary": "The Las Vegas Grand Prix is a motor racing event that forms part of the Formula One World Championship, taking place in Paradise, Nevada, in the United States. It is conducted as a night race on a temporary street circuit that includes parts of the Las Vegas Strip. The first race was held on November 18, 2023. Formula One and Las Vegas have signed an agreement to host the race through 2037.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/2023_Las_Vegas_street_circuit.svg/1280px-2023_Las_Vegas_street_circuit.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Las_Vegas_Grand_Prix"
+    }
+  },
+  {
+    "id": "villeneuve",
+    "name": "Circuit Gilles Villeneuve",
+    "locality": "Montreal",
+    "country": "Canada",
+    "lat": "45.5",
+    "lng": "-73.5228",
+    "wikiTitle": "Circuit_Gilles_Villeneuve",
+    "wiki": {
+      "title": "Circuit Gilles Villeneuve",
+      "summary": "The Circuit Gilles Villeneuve, also spelled Circuit Gilles-Villeneuve, is a 4.361 km (2.710 mi) motor racing circuit on Notre Dame Island in Montreal, Quebec, Canada. It is the venue for the FIA Formula One Canadian Grand Prix. It has previously hosted the World Sportscar Championship, the Champ Car World Series, the NASCAR Pinty’s Series, the NASCAR Nationwide Series, and the Grand-Am Rolex Sports Car Series.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/%C3%8Ele_Notre-Dame_%28Circuit_Gilles_Villeneuve%29.svg/1920px-%C3%8Ele_Notre-Dame_%28Circuit_Gilles_Villeneuve%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Circuit_Gilles_Villeneuve"
+    }
+  },
+  {
+    "id": "watkins_glen",
+    "name": "Watkins Glen",
+    "locality": "New York State",
+    "country": "USA",
+    "lat": "42.3369",
+    "lng": "-76.9272",
+    "wikiTitle": "Watkins_Glen_International",
+    "wiki": null
+  },
+  {
+    "id": "yas_marina",
+    "name": "Yas Marina Circuit",
+    "locality": "Abu Dhabi",
+    "country": "UAE",
+    "lat": "24.4672",
+    "lng": "54.6031",
+    "wikiTitle": "Yas_Marina_Circuit",
+    "wiki": {
+      "title": "Yas Marina Circuit",
+      "summary": "The Yas Marina Circuit is a 5.281 km (3.281 mi) motorsport circuit situated on Yas Island in Abu Dhabi, United Arab Emirates. The circuit was designed by Hermann Tilke. It has hosted the season-ending Formula One Abu Dhabi Grand Prix since 2009. Yas Marina was the second of four Formula One tracks in the Middle East, with the first being in Bahrain and subsequent tracks in Qatar and Saudi Arabia.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Yas_Marina_Circuit.png/3840px-Yas_Marina_Circuit.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Yas_Marina_Circuit"
+    }
+  },
+  {
+    "id": "yeongam",
+    "name": "Korean International Circuit",
+    "locality": "Yeongam County",
+    "country": "Korea",
+    "lat": "34.7333",
+    "lng": "126.417",
+    "wikiTitle": "Korea_International_Circuit",
+    "wiki": null
+  },
+  {
+    "id": "zandvoort",
+    "name": "Circuit Park Zandvoort",
+    "locality": "Zandvoort",
+    "country": "Netherlands",
+    "lat": "52.3888",
+    "lng": "4.54092",
+    "wikiTitle": "Circuit_Zandvoort",
+    "wiki": {
+      "title": "Circuit Zandvoort",
+      "summary": "The Circuit Zandvoort, known for sponsorship reasons as the Mascot Circuit Zandvoort, previously known as the Circuit Park Zandvoort until 2017, is a 4.259 km (2.646 mi) motorsport race track located in the dunes north of Zandvoort, Netherlands, near the North Sea coast line and 35 km (22 mi) west of Amsterdam. It returned to the Formula One calendar in 2021 as the location of the revived Dutch Grand Prix. This partnership with Formula One ended in 2026. The circuit has been named as the \"Mascot Circuit Zandvoort\" for at least three years since July 2025. It is popularly referred to as The Roller coaster in the Dunes by Formula One racing fans. This iconic nickname was given for the track's unique characteristics, where the track winds and rises and falls through the coastal dunes of the North Sea. The combination of extreme banked corners—such as Tarzan and Hugenholtz—and rapid elevation changes give racers a thrilling rollercoaster ride.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Zandvoort_Circuit.png/3840px-Zandvoort_Circuit.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Circuit_Zandvoort"
+    }
+  },
+  {
+    "id": "zeltweg",
+    "name": "Zeltweg",
+    "locality": "Styria",
+    "country": "Austria",
+    "lat": "47.2039",
+    "lng": "14.7478",
+    "wikiTitle": "Zeltweg_Air_Base",
+    "wiki": null
+  },
+  {
+    "id": "zolder",
+    "name": "Zolder",
+    "locality": "Heusden-Zolder",
+    "country": "Belgium",
+    "lat": "50.9894",
+    "lng": "5.25694",
+    "wikiTitle": "Circuit_Zolder",
+    "wiki": {
+      "title": "Circuit Zolder",
+      "summary": "The Circuit Zolder, also known as Circuit Terlamen, is an undulating 4.011 km (2.492 mi) motorsport race track in Heusden-Zolder, Belgium.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Zolder.svg/1920px-Zolder.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageCaption": null,
+      "url": "https://en.wikipedia.org/wiki/Circuit_Zolder"
+    }
+  }
+]

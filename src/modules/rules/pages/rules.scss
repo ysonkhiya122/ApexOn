@@ -1,3 +1,147 @@
 .f1-rules {
   /* Rules modular layout specifics */
+
+  &__infographic {
+    border: 1px solid #1e293b;
+  }
+
+  /* ===== Points allocation bar chart ===== */
+  &__points-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 0.5rem;
+
+    @media (min-width: 640px) {
+      grid-template-columns: repeat(10, 1fr);
+    }
+  }
+
+  &__points-cell {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.25rem;
+    padding: 0.5rem 0.25rem;
+    border-radius: 0.5rem;
+    background: rgba(15, 23, 42, 0.4);
+  }
+
+  &__points-bar {
+    width: 100%;
+    height: 2.5rem;
+    border-radius: 0.25rem;
+    min-height: 2.5rem;
+  }
+
+  &__points-pos {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: #64748b;
+    font-family: monospace;
+  }
+
+  &__points-val {
+    font-size: 0.85rem;
+    font-weight: 800;
+    color: #f1f5f9;
+  }
+
+  &__points-note {
+    text-align: center;
+    font-weight: 600;
+    color: #dc2626;
+  }
+
+  /* ===== Tire compounds ===== */
+  &__tires-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+
+    @media (min-width: 640px) {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+
+  &__tire-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.25rem;
+    padding: 1.25rem 1rem;
+    border-radius: 0.75rem;
+    background: rgba(15, 23, 42, 0.4);
+    border: 1px solid #1e293b;
+  }
+
+  &__tire-dot {
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 9999px;
+    margin-bottom: 0.5rem;
+    border: 2px solid rgba(255, 255, 255, 0.1);
+  }
+
+  &__tire-name {
+    font-size: 1rem;
+    font-weight: 800;
+    color: #f1f5f9;
+  }
+
+  &__tire-grip {
+    font-size: 0.7rem;
+    color: #94a3b8;
+  }
+
+  &__tire-wear {
+    font-size: 0.7rem;
+    color: #64748b;
+  }
+
+  /* ===== Race weekend ===== */
+  &__weekend-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+  }
+
+  &__weekend-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 1.5rem 1rem;
+    border-radius: 0.75rem;
+    background: rgba(15, 23, 42, 0.4);
+    border: 1px solid #1e293b;
+    text-align: center;
+  }
+
+  &__weekend-day {
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: #dc2626;
+  }
+
+  &__weekend-sessions {
+    font-size: 0.8rem;
+    color: #cbd5e1;
+    font-weight: 600;
+  }
+
+  /* ===== Rule cards ===== */
+  &__rule-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 0.5rem;
+    background: rgba(220, 38, 38, 0.1);
+    border: 1px solid rgba(220, 38, 38, 0.2);
+    color: #dc2626;
+    flex-shrink: 0;
+  }
 }

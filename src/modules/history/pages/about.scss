@@ -1,3 +1,20 @@
+.about-page {
+  // Main page wrapper — uses Tailwind utilities inline
+}
+
+.about-stats {
+  &__item {
+    transition:
+      border-color 0.3s ease,
+      transform 0.3s ease;
+
+    &:hover {
+      border-color: #334155;
+      transform: translateY(-2px);
+    }
+  }
+}
+
 .f1-about {
   /* Timeline node styling extensions */
 }

@@ -104,6 +104,9 @@ export const Header: React.FC = () => {
                 className={`f1-header__chevron ${championshipOpen ? 'f1-header__chevron--open' : ''}`}
               />
             </button>
+            {/* Transparent hover bridge so the menu stays open while the cursor
+                travels from the trigger into the dropdown menu. */}
+            <div className="f1-header__hover-bridge" aria-hidden />
             <div className={`f1-header__menu ${championshipOpen ? 'f1-header__menu--open' : ''}`}>
               {championshipNav.map((item) => {
                 const Icon = item.icon;
@@ -138,6 +141,7 @@ export const Header: React.FC = () => {
                 className={`f1-header__chevron ${moreOpen ? 'f1-header__chevron--open' : ''}`}
               />
             </button>
+            <div className="f1-header__hover-bridge" aria-hidden />
             <div className={`f1-header__menu ${moreOpen ? 'f1-header__menu--open' : ''}`}>
               {moreNav.map((item) => {
                 const Icon = item.icon;

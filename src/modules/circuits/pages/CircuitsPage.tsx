@@ -16,6 +16,7 @@ import { useDebounce } from '@/hooks/useDebounce';
 import { Search, Filter, ArrowUpDown, X, MapPin } from 'lucide-react';
 import './circuits.scss';
 import { CURRENT_SEASON_TOKEN } from '../../../utils/season';
+import { getCircuitEnrichment } from '../../../utils/enrichmentData';
 
 export const CircuitsPage: React.FC = () => {
   const dispatch = useAppDispatch();
@@ -182,15 +183,20 @@ export const CircuitsPage: React.FC = () => {
       ) : (
         <>
           <div className="circuits-page__grid">
-            {paginatedCircuits.map((circuit: any) => (
-              <CircuitCard
-                key={circuit.circuitId}
-                circuitId={circuit.circuitId}
-                circuitName={circuit.circuitName}
-                location={circuit.Location}
-                url={circuit.url}
-              />
-            ))}
+            {paginatedCircuits.map((circuit: any) => {
+              const enrichment = getCircuitEnrichment(circuit.circuitId);
+              return (
+                <CircuitCard
+                  key={circuit.circuitId}
+                  circuitId={circuit.circuitId}
+                  circuitName={circuit.circuitName}
+                  location={circuit.Location}
+                  url={circuit.url}
+                  summary={enrichment?.wiki?.summary ?? null}
+                  image={enrichment?.wiki?.image ?? null}
+                />
+              );
+            })}
           </div>
 
           {totalPages > 1 && (

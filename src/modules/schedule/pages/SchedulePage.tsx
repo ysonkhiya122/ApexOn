@@ -1,13 +1,14 @@
 import React from 'react';
 import { useGetScheduleQuery } from '../../../store/services/jolpicaService';
 import { useAppDispatch, useAppSelector } from '../../../store/hooks';
-import { seasonOptions } from '../../../utils/season';
+import { seasonOptions, isUpcomingSeason } from '../../../utils/season';
 import { setSelectedYear } from '../../../store/slices/filtersSlice';
 
 import { DropdownFilter } from '@/components/molecules/dropdown-filter';
 import { Skeleton } from '@/components/atoms/skeleton';
+import { EmptyState } from '@/components/atoms/EmptyState';
 import { Badge } from '@/components/atoms/badge';
-import { Calendar, MapPin, ExternalLink } from 'lucide-react';
+import { Calendar, MapPin, ExternalLink, CalendarDays } from 'lucide-react';
 import './schedule.scss';
 
 export const SchedulePage: React.FC = () => {
@@ -17,6 +18,7 @@ export const SchedulePage: React.FC = () => {
   const { data, isLoading, isError } = useGetScheduleQuery(selectedYear);
 
   const yearOptions = seasonOptions();
+  const upcoming = isUpcomingSeason(selectedYear);
 
   const races = data || [];
 
@@ -46,6 +48,12 @@ export const SchedulePage: React.FC = () => {
             <Skeleton key={idx} className="h-44 w-full rounded-xl" />
           ))}
         </div>
+      ) : upcoming ? (
+        <EmptyState
+          icon={CalendarDays}
+          title={`${selectedYear} season upcoming`}
+          description="The race calendar for this season has not been released yet. Select the current season to view the active schedule."
+        />
       ) : isError ? (
         <div className="text-center py-12 border border-slate-800 rounded-xl bg-slate-900/20">
           <p className="text-rose-400 font-semibold">

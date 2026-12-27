@@ -94,12 +94,28 @@
     }
   }
 
+  &__avatar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.75rem;
+    height: 1.75rem;
+    border-radius: 9999px;
+    background: rgba(15, 23, 42, 0.6);
+    border: 1px solid #334155;
+    font-size: 0.875rem;
+    margin-right: 0.75rem;
+    vertical-align: middle;
+    flex-shrink: 0;
+  }
+
   &__name {
-    display: block;
+    display: inline;
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;
     max-width: 16rem;
+    vertical-align: middle;
   }
 
   &__points {

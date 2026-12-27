@@ -173,11 +173,21 @@
     }
   }
 
+  &__hover-bridge {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    width: 12rem;
+    height: 0.5rem;
+    /* Transparent bridge fills the gap between the trigger and the menu so the
+       cursor can travel from one to the other without leaving the dropdown and
+       triggering onMouseLeave. */
+  }
+
   &__menu {
     position: absolute;
     top: 100%;
     right: 0;
-    margin-top: 0.5rem;
     min-width: 12rem;
     padding: 0.5rem;
     border: 1px solid #334155;

@@ -1,6 +1,8 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { Trophy, Award, Medal } from 'lucide-react';
+import { Avatar } from '@/components/atoms/Avatar';
+import { LazyImage } from '@/components/atoms/LazyImage';
 import { FavoriteButton } from '@/components/atoms/FavoriteButton';
 import './driver-card.scss';
 
@@ -15,6 +17,7 @@ interface DriverCardProps {
   podiums?: number;
   points?: number;
   permanentNumber?: number;
+  image?: string;
 }
 
 export const DriverCard: React.FC<DriverCardProps> = ({
@@ -27,12 +30,26 @@ export const DriverCard: React.FC<DriverCardProps> = ({
   wins = 0,
   podiums = 0,
   points = 0,
-  permanentNumber,
+  image,
 }) => {
+  const fullName = `${givenName} ${familyName}`;
+
   return (
     <Link to={`/drivers/${driverId}`} className="driver-card">
       <div className="driver-card__header">
-        {permanentNumber && <div className="driver-card__number">{permanentNumber}</div>}
+        {image ? (
+          <div className="driver-card__avatar-wrap">
+            <LazyImage
+              src={image}
+              alt={fullName}
+              className="driver-card__avatar-image"
+              aspectRatio="1 / 1"
+              placeholderColor="rgba(15, 23, 42, 0.6)"
+            />
+          </div>
+        ) : (
+          <Avatar name={fullName} nationality={nationality} size={48} />
+        )}
         <div className="driver-card__names">
           <h3 className="driver-card__name">
             <span className="driver-card__given-name">{givenName}</span>{' '}

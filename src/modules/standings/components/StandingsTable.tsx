@@ -1,28 +1,30 @@
 import React from 'react';
 import { Trophy, Award } from 'lucide-react';
+import { nationalityFlag, initials } from '@/utils/flags';
 import './standings-table.scss';
 
 interface DriverStandingsEntry {
-  position: string;
-  points: string;
-  wins: string;
-  Driver?: {
-    givenName: string;
-    familyName: string;
+  position: number;
+  points: number;
+  wins: number;
+  driver?: {
+    firstName: string;
+    lastName: string;
+    fullName?: string;
     nationality?: string;
+    code?: string;
+    number?: number;
   };
-  Constructors?: Array<{
-    name: string;
-    nationality?: string;
-  }>;
+  team?: string;
 }
 
 interface ConstructorStandingsEntry {
-  position: string;
-  points: string;
-  wins: string;
-  Constructor: {
+  position: number;
+  points: number;
+  wins: number;
+  team?: {
     name: string;
+    fullName?: string;
     nationality?: string;
   };
 }
@@ -59,8 +61,11 @@ export const StandingsTable: React.FC<StandingsTableProps> = ({ type, standings 
           </tr>
         </thead>
         <tbody className="standings-table__body">
-          {standings.map((entry: any, idx: number) => {
-            const position = parseInt(entry.position, 10);
+          {standings.map((entry, idx) => {
+            const position =
+              typeof entry.position === 'number'
+                ? entry.position
+                : parseInt(String(entry.position), 10);
             return (
               <tr key={idx} className="standings-table__row">
                 <td
@@ -75,20 +80,9 @@ export const StandingsTable: React.FC<StandingsTableProps> = ({ type, standings 
                   )}
                 </td>
                 {type === 'drivers' ? (
-                  <>
-                    <td className="standings-table__td standings-table__td--driver">
-                      <span className="standings-table__name">
-                        {entry.Driver?.givenName} {entry.Driver?.familyName}
-                      </span>
-                    </td>
-                    <td className="standings-table__td standings-table__td--team">
-                      {entry.Constructors?.[0]?.name}
-                    </td>
-                  </>
+                  <DriverRow entry={entry as DriverStandingsEntry} />
                 ) : (
-                  <td className="standings-table__td standings-table__td--constructor">
-                    <span className="standings-table__name">{entry.Constructor?.name}</span>
-                  </td>
+                  <ConstructorRow entry={entry as ConstructorStandingsEntry} />
                 )}
                 <td className="standings-table__td standings-table__td--points">
                   <span className="standings-table__points">{entry.points}</span>
@@ -102,3 +96,26 @@ export const StandingsTable: React.FC<StandingsTableProps> = ({ type, standings 
     </div>
   );
 };
+
+const DriverRow: React.FC<{ entry: DriverStandingsEntry }> = ({ entry }) => (
+  <>
+    <td className="standings-table__td standings-table__td--driver">
+      <span className="standings-table__avatar" aria-hidden>
+        {nationalityFlag(entry.driver?.nationality || '')}
+      </span>
+      <span className="standings-table__name">
+        {entry.driver?.firstName} {entry.driver?.lastName}
+      </span>
+    </td>
+    <td className="standings-table__td standings-table__td--team">{entry.team}</td>
+  </>
+);
+
+const ConstructorRow: React.FC<{ entry: ConstructorStandingsEntry }> = ({ entry }) => (
+  <td className="standings-table__td standings-table__td--constructor">
+    <span className="standings-table__avatar" aria-hidden>
+      {initials(entry.team?.name || '')}
+    </span>
+    <span className="standings-table__name">{entry.team?.name}</span>
+  </td>
+);
